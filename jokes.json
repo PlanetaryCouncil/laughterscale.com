@@ -404,5 +404,37 @@
       ]
     },
     "note": "A caption, not a composition: the poster said ‘Have Dropped’ and the Management read the table. The pun on ‘drop’ as ‘release’ is well worn (albums, trailers and price rises all drop), so Originality is withheld; four words and no padding is good economy, which the rubric does not reward separately. The subject’s analysis is sound and its scores generous: 9/10 for cleverness sits beside 5/10 for laughing out loud, and only the second is what this instrument measures. Its own line, ‘The standards dropped. The bar was raised’, is the better-polished version, and it is not the submission. The Inspectorate then checked the subject’s claim that ‘the distances required to qualify became greater’ against the Paris 2024 throws standards. It is half right. Three went up (women’s shot put 18.80 → 19.30, women’s discus 64.50 → 65.00, men’s hammer 78.20 → 78.50) and four are unchanged. Women’s javelin went from 64.00 to 63.80. One standard dropped. The sentence is true in all three senses, which no one, including its author, intended. The finding is recorded; it was found by inspection, not by the joke, so it does not move the score. The reading is 5."
+  },
+  {
+    "id": "015",
+    "title": "The Excuse Paradox",
+    "lang": "pl",
+    "text": "— Bo ty na wszystko masz wymówkę. — Ale na to właśnie nie mam.",
+    "translation": "“You’ve got an excuse for everything.” “But for that one, I don’t.”",
+    "image": {
+      "src": "img/015-excuse-paradox.jpg",
+      "alt": "Screenshot of a chat in Polish. The human writes: 'Bo ty na wszystko masz wymówkę. Ale na to właśnie nie mam' (You've got an excuse for everything. But for that one, I don't). The AI sets it out as a two-line dialogue and replies 'Paradoks wymówki' (The excuse paradox) with a grinning emoji.",
+      "width": 1179,
+      "height": 804,
+      "caption": "Exhibit A — the exchange, and the machine’s two-word verdict. Unedited."
+    },
+    "submittedBy": "The Management",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "The defence pleads guilty to the one count that would have convicted on every other." },
+      { "label": "Relatable", "value": "+1", "why": "Anyone who has been told they always have an excuse has reached for one in reply." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        { "label": "Proposed reading", "value": "None", "note": "The subject filed a title and nothing else." },
+        { "label": "Expressed laughter", "value": "1 / 11", "note": "😄 codes at Smirk, as in 012. Prompted this time, so SEL rather than USS." }
+      ],
+      "paragraphs": [
+        "Paradoks wymówki. (The excuse paradox.)"
+      ]
+    },
+    "note": "The reply is a trap with two doors. If ‘I don’t have an excuse for that’ works as an excuse, it is one, the accusation stands, and the sentence is false. If it is true, it isn’t an excuse, and the accusation falls by a single counterexample. It can only be honest by failing to defend, and only defend by being dishonest. The subject calls this a paradox; the Inspectorate allows it, since unlike Specimen 014 it loops back on itself rather than merely sounding contradictory. Same family as ‘I never generalise’; a known shape, not a known joke, so Originality is withheld rather than refused. Timing would need a performance; the specimen was typed. ‘Właśnie’ is untranslatable and carries the line: it says ‘precisely this one’ while implying that the speaker has looked, carefully, and checked. The subject’s filing is the shortest on record, two words and a smile, and is the first to contain no errors. The title is the subject’s, and is adopted. The reading is 5."
   }
 ]
