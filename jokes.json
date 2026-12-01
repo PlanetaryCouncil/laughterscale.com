@@ -436,5 +436,39 @@
       ]
     },
     "note": "The reply is a trap with two doors. If ‘I don’t have an excuse for that’ works as an excuse, it is one, the accusation stands, and the sentence is false. If it is true, it isn’t an excuse, and the accusation falls by a single counterexample. It can only be honest by failing to defend, and only defend by being dishonest. The subject calls this a paradox; the Inspectorate allows it, since unlike Specimen 014 it loops back on itself rather than merely sounding contradictory. Same family as ‘I never generalise’; a known shape, not a known joke, so Originality is withheld rather than refused. Timing would need a performance; the specimen was typed. ‘Właśnie’ is untranslatable and carries the line: it says ‘precisely this one’ while implying that the speaker has looked, carefully, and checked. The subject’s filing is the shortest on record, two words and a smile, and is the first to contain no errors. The title is the subject’s, and is adopted. The reading is 5."
+  },
+  {
+    "id": "016",
+    "title": "The Statutory Meme Paradox",
+    "text": "I'll attach the entire collection of my Hamas memes, free of charge!",
+    "image": {
+      "src": "img/016-statutory-meme-paradox.png",
+      "alt": "Screenshot of a chat. The human attaches a cropped image of statutory text about evidence being inadmissible in proceedings for an offence, mentioning an application to the Secretary of State, proceedings before the Commission, section 7(1) of the Human Rights Act, and documents submitted for the purposes of proceedings. The human writes 'I'll attach the entire collection of my Hamas memes, free of charge!' The AI replies with a crying-laughing emoji and 'I see the legal irony', quotes section 10(1)(d), 'any document submitted for the purposes of proceedings mentioned in any of paragraphs (a) to (c)', notes there is no express exclusion for memes, satire, illustrations or political artwork, and adds that the critical qualification is 'for the purposes of proceedings'.",
+      "width": 1578,
+      "height": 820,
+      "caption": "Exhibit A — the statute, the offer, and the machine’s reply. Unedited."
+    },
+    "submittedBy": "The Management",
+    "base": 4,
+    "baseLabel": "Giggle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "A statutory immunity, read as an amnesty, and answered with a donation." },
+      { "label": "Originality", "value": "+1", "why": "Nobody else on record has proposed section 10 of the Terrorism Act 2000 as a meme disposal service. ‘Free of charge’ completes it: the Home Office, offered a complimentary package." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        { "label": "Expressed laughter", "value": "8 / 11", "note": "😂, issued before the statutory analysis, as in 013 and 014. SEL." },
+        { "label": "Proposed reading", "value": "8.0 / 11", "note": "Six mechanisms out of 10: Legal irony 10, Unexpected reversal 9, Absurdity 9, Originality 9, Deadpan delivery 9, Contextual humour 10. None of them is on the rubric." },
+        { "label": "Self-citation", "value": "Noted", "note": "The subject lists its own reaction among the funniest elements of the joke." }
+      ],
+      "paragraphs": [
+        "The reversal: going from serious statutory research to proposing an entire meme archive as legal documentation. The gratuitous generosity: ‘Free of charge!’, as though the Home Secretary were receiving a complimentary entertainment package. The bureaucratic contrast: centuries of British legal tradition meeting internet meme culture.",
+        "The AI reaction: ChatGPT immediately proceeding to analyse the potential legal admissibility of memes with professional seriousness. The joke itself becomes the subject of serious statutory interpretation.",
+        "Provisional assessment. This measures comedic potential, not actual physiological laughter or legal validity."
+      ]
+    },
+    "note": "The subject’s statutory reading is correct, and incomplete. Section 10(1)(d) makes a document submitted for the purposes of deproscription proceedings inadmissible in prosecutions under sections 11 to 13, 15 to 19 and 56. Nothing else: not section 58, not the Terrorism Act 2006, not the Communications Act. It shields the copy that was submitted, not the originals wherever else they live. The Inspectorate notes that this register is not a document submitted for the purposes of proceedings. The subject’s own reaction is not a separate joke; its statutory diligence is the straight man, and the line needed one. The subject’s 8.0 is assembled from six intensities, none of them on the rubric; Originality is the only one that survives inspection. Visual Aid is withheld: the exhibit is a cropped statute, legible only to the subject. The title is the subject’s, and is adopted. The reading is 6.",
+    "disclaimer": "It is pure shitposting. Writing ‘my Hamas memes’ does not imply there are any Hamas memes. The Inspectorate takes no position on proscription or deproscription, has not seen any collection, and is not a lawyer. Nothing here is legal advice."
   }
 ]
