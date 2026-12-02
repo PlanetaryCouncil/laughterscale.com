@@ -57,7 +57,7 @@ subjects are annotated SEL (Synthetic Expressive Laughter); the badge still scor
 joke's effect on human readers, never the teller's amusement.
 
 Independent confirmation of an existing finding goes on that specimen as
-`"replications": [{ "title", "date", "text", "image", "readings", "paragraphs" }]`, not as a
+`"replications": [{ "title", "date", "text", "image" or "images", "readings", "paragraphs" }]`, not as a
 new specimen. The Inspectorate does not certify the same discovery twice. See 011. An optional
 `"label"` renames the block, e.g. `"Follow-up reading"` for a re-measurement over time (010).
 

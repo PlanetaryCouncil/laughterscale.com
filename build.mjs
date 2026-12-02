@@ -87,7 +87,7 @@ const jokeCard = (joke) => {
         ${(joke.replications ?? []).map((r) => `<aside class="submission replication">
           <div class="submission-head"><b>${esc(r.label ?? 'Replication')}.</b> ${esc(r.title)}, ${esc(r.date)}.</div>
           <blockquote>${esc(r.text)}</blockquote>
-          ${exhibit(r.image)}
+          ${[].concat(r.image ?? [], r.images ?? []).map(exhibit).join('')}
           <dl class="readings">${r.readings.map((x) => `<div><dt>${esc(x.label)}</dt><dd><span>${esc(x.value)}</span> ${esc(x.note)}</dd></div>`).join('')}</dl>
           ${r.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
         </aside>`).join('')}
