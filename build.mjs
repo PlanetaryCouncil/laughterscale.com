@@ -92,7 +92,7 @@ const jokeCard = (joke) => {
           ${r.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
         </aside>`).join('')}
         ${[].concat(joke.response ?? []).map((r) => `<aside class="reply"><b>Right of reply.</b> ${esc(r.author)}${r.where ? `, ${esc(r.where)}` : ''}: &ldquo;${esc(r.quote)}&rdquo; <a href="${esc(r.url)}" rel="noopener">${esc(r.linkText ?? 'Read his full response')}</a>.</aside>`).join('\n        ')}
-        ${joke.disclaimer ? `<aside class="card-disclaimer">${esc(joke.disclaimer)}</aside>` : ''}
+        ${joke.disclaimer ? `<aside class="card-disclaimer">${esc(joke.disclaimer)}${(joke.disclaimerLinks ?? []).length ? ` ${joke.disclaimerLinks.map((l) => `<a href="${esc(l.url)}" rel="noopener">${esc(l.text)}</a>`).join(', ')}.` : ''}</aside>` : ''}
       </article>`;
 };
 
