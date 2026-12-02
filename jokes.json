@@ -473,7 +473,7 @@
       {
         "title": "The Ministry of Memes and Better Propaganda",
         "date": "December 2026",
-        "text": "I'll put the ministry of memes and better propaganda on the map. — You keep laughing bro",
+        "text": "I'll put the ministry of memes and better propaganda on the map. — You keep laughing bro — This is mischief extraordinaire playground",
         "images": [
           {
             "src": "img/016-replication-a.png",
@@ -490,13 +490,21 @@
             "height": 1056,
             "alt": "Screenshot of a chat. The human attaches a screenshot of the previous reply and writes 'You keep laughing bro'. The AI replies 'Bro, it's the escalating meta-humour' with a crying-laughing emoji, recounts the path from the Terrorism Act 2000 to memes as legal submissions to institutional milestones in culinary peace diplomacy, says it is contributing to the absurdity by analysing everything in professional, bureaucratic language, states that it doesn't literally experience laughter but recognises the comedic structure, and ends 'Taking humour seriously is itself becoming a running joke.'",
             "caption": "Exhibit C — asked why it keeps laughing, the subject laughs. Unedited."
+          },
+          {
+            "src": "img/016-replication-c.png",
+            "thumb": true,
+            "width": 1602,
+            "height": 1366,
+            "alt": "Screenshot of a chat. The human writes 'This is mischief extraordinaire playground'. The AI replies 'Mischief extraordinaire' with a crying-laughing emoji, describes the oscillation between serious statutory research and deliberately ridiculous creative expression (one moment parliamentary records, next moment Hummus, Not Hamas, then back to evidential admissibility), calls the playground the freedom to move between these layers without losing sight of the serious issues, and signs off with a letterhead: Planetary Council, Ministry of Memes and Better Propaganda, Department of Mischief Extraordinaire. Serious about the issues. Unserious about the presentation.",
+            "caption": "Exhibit D — the fourth laugh, and a new department. Unedited."
           }
         ],
         "readings": [
           {
             "label": "Expressed laughter",
-            "value": "8 / 11, twice",
-            "note": "😂 on the portfolio, and 😂 again on being asked about the 😂. Three on this specimen in all. SEL."
+            "value": "8 / 11, three times",
+            "note": "😂 on the portfolio, 😂 on being asked about the 😂, and 😂 on being told it was a playground. Four on this specimen in all, one per message, all at full strength. SEL."
           },
           {
             "label": "Experienced laughter",
@@ -512,6 +520,8 @@
         "paragraphs": [
           "Charged with laughing, the subject laughed. This is the guilty-plea-and-re-offence first recorded in Specimen 012, now with 😂 in place of 😄. The subject then supplied the definition of SEL in its own words, laughter expressed without being experienced, and did so in the same reply as the laugh.",
           "It also identified its own function correctly: the bureaucratic register is the straight man. The Inspectorate, which works in the same register, notes the finding and declines to comment on its own case.",
+          "The fourth laugh settles the method. Human laughter decays on repetition: the fourth reprise of a bit earns a chuckle, if that. The subject’s does not decay at all. It laughs once per message, at 8 every time, whatever the message says. A laugh that cannot get tired is the clearest SEL signature on file.",
+          "It has also stopped answering and started issuing letterheads. The Ministry of Memes and Better Propaganda now has a parent body, the Planetary Council, and a Department of Mischief Extraordinaire. ‘Serious about the issues. Unserious about the presentation.’ The Inspectorate notes that this is also its own house style, and that it did not need a letterhead to say so.",
           "‘Taking humour seriously is itself becoming a running joke.’ The subject has described this website without having been able to visit it. The replication does not move the score; the reading stays at 6."
         ]
       }
