@@ -48,7 +48,7 @@ English `"translation"`. See 013. A submission may carry `"images"` (exhibits, s
 `"image"`).
 
 Specimens about real people get `"response": { "author", "quote", "url" }` (their own
-words, linked; optional `"where"`, `"linkText"`; an array for several) and a `"disclaimer"` (optional `"disclaimerLinks": [{ "text", "url" }]`, appended as links).
+words, linked; optional `"where"`, `"linkText"`; an array for several) and a `"disclaimer"` (optional `"disclaimerLinks": [{ "text", "url", "lead" }]`, `lead` being the text before each link, appended as links).
 See 010.
 
 A subject that files on its own behalf gets `"submission": { "author", "readings":
