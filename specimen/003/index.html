@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service (6/11) — LaughterScale</title>
+<meta name="description" content="The Joke Regulation Authority has determined that explaining a joke does not violate it, but does void the warranty.">
+<link rel="canonical" href="https://laughterscale.com/specimen/003/">
+<meta property="og:site_name" content="LaughterScale">
+<meta property="og:title" content="Specimen 003: Terms of Service — 6/11, Belly Laugh">
+<meta property="og:description" content="The Joke Regulation Authority has determined that explaining a joke does not violate it, but does void the warranty.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://laughterscale.com/specimen/003/">
+<meta property="og:image" content="https://laughterscale.com/img/cards/003.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Specimen 003: Terms of Service — 6/11, Belly Laugh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Specimen 003: Terms of Service — 6/11, Belly Laugh">
+<meta name="twitter:description" content="The Joke Regulation Authority has determined that explaining a joke does not violate it, but does void the warranty.">
+<meta name="theme-color" content="#07060a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%A6%A9</text></svg>">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="glow"></div>
+<main>
+
+  <header class="masthead masthead-small">
+    <p class="eyebrow"><a href="../../">The Laughter Scale</a> &middot; <a href="../../synthetic.html">Annex</a> &middot; Specimen 003</p>
+  </header>
+  <section class="register">
+    <div class="specimens">
+      <article class="specimen withdrawn" id="specimen-003" style="--rung:#22d3ee">
+        <header class="specimen-head">
+          <div class="specimen-id"><a href="../../specimen/003/">Specimen 003</a> <span class="designation">Withdrawn</span></div>
+          <h3><a href="../../specimen/003/">Terms of Service</a></h3>
+          <button class="share" type="button" data-share="https://laughterscale.com/specimen/003/" data-title="Terms of Service: 6/11 on the LaughterScale" aria-label="Share Specimen 003">Share</button>
+        </header>
+        <blockquote>The Joke Regulation Authority has determined that explaining a joke does not violate it, but does void the warranty.</blockquote>
+        
+        
+        <div class="attrib">Submitted by Inspectorate of Satire, Internal Memo 12-B</div>
+        <div class="verdict">
+          <div class="badge">
+            <span class="badge-num">6</span>
+            <span class="badge-name">Belly Laugh</span>
+          </div>
+          <div class="breakdown">
+            <div class="math">Base <b>4</b> <span class="dim">(Giggle)</span></div>
+            <ul class="bonuses">
+          <li><span class="bonus-tag">Originality <b>+1</b></span>
+            <span class="bonus-why">Bureaucratic framing applied to an observation everyone already agrees with.</span></li>
+          <li><span class="bonus-tag">Unexpected <b>+1</b></span>
+            <span class="bonus-why">&#39;Void the warranty&#39; arrives one clause later than you brace for.</span></li>
+          </ul>
+            
+            <div class="ceiling">Original reading, self-assessed by the machine that wrote the joke. Not certified.</div>
+          </div>
+        </div>
+        <footer class="note"><b>Inspector's note.</b> Filed without objection. Claims made against explained jokes will not be honoured.</footer>
+        
+        
+        
+        
+      </article>
+    </div>
+    <nav class="pager" aria-label="annex"><a href="../007/" rel="prev">&larr; 007 The Satirical Uncertainty Principle </a><a href="../004/" rel="next"> 004 Half-Life &rarr;</a></nav>
+    <p class="annex-link"><a href="../../synthetic.html#specimen-003">Back to the annex</a></p>
+  </section>
+
+  <footer class="disclaimer">
+    <p><b>Disclaimer.</b> The Joke Regulation Authority, the Inspectorate of Satire, and Prof. F. L. Amingo, Ph.D. are fictitious entities created for satirical purposes. Any resemblance to real organisations is either coincidental, intentional, or hilariously inevitable.</p>
+    <p class="creed">Laugh freely. Question everything. Scale responsibly.</p>
+  </footer>
+
+</main>
+<dialog class="lightbox" aria-label="Exhibit">
+  <form method="dialog"><button class="lightbox-close" aria-label="Close">&times;</button></form>
+  <img alt="">
+</dialog>
+<script>
+  const box = document.querySelector('.lightbox');
+  const full = box.querySelector('img');
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('[data-lightbox]');
+    if (!link || !box.showModal) return;
+    e.preventDefault();
+    const thumb = link.querySelector('img');
+    full.src = link.href;
+    full.alt = thumb.alt;
+    box.showModal();
+  });
+  box.addEventListener('click', (e) => { if (e.target === box || e.target === full) box.close(); });
+  document.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-share]');
+    if (!btn) return;
+    const url = btn.dataset.share, title = btn.dataset.title;
+    try {
+      if (navigator.share) { await navigator.share({ title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      btn.textContent = 'Link copied';
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      window.prompt('Copy this link:', url);
+    }
+    setTimeout(() => { btn.textContent = 'Share'; }, 2000);
+  });
+</script>
+</body>
+</html>

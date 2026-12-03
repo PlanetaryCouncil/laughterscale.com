@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration Standard (1/11) — LaughterScale</title>
+<meta name="description" content="Why did the chicken cross the road? To get to the other side.">
+<link rel="canonical" href="https://laughterscale.com/specimen/002/">
+<meta property="og:site_name" content="LaughterScale">
+<meta property="og:title" content="Specimen 002: Calibration Standard — 1/11, Smirk">
+<meta property="og:description" content="Why did the chicken cross the road? To get to the other side.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://laughterscale.com/specimen/002/">
+<meta property="og:image" content="https://laughterscale.com/img/cards/002.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Specimen 002: Calibration Standard — 1/11, Smirk">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Specimen 002: Calibration Standard — 1/11, Smirk">
+<meta name="twitter:description" content="Why did the chicken cross the road? To get to the other side.">
+<meta name="theme-color" content="#07060a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%A6%A9</text></svg>">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<div class="glow"></div>
+<main>
+
+  <header class="masthead masthead-small">
+    <p class="eyebrow"><a href="../../">The Laughter Scale</a> &middot; Register &middot; Specimen 002</p>
+  </header>
+  <section class="register">
+    <div class="specimens">
+      <article class="specimen" id="specimen-002" style="--rung:#ffa53d">
+        <header class="specimen-head">
+          <div class="specimen-id"><a href="../../specimen/002/">Specimen 002</a> <span class="designation">Lower Reference</span></div>
+          <h3><a href="../../specimen/002/">Calibration Standard</a></h3>
+          <button class="share" type="button" data-share="https://laughterscale.com/specimen/002/" data-title="Calibration Standard: 1/11 on the LaughterScale" aria-label="Share Specimen 002">Share</button>
+        </header>
+        <blockquote>Why did the chicken cross the road? To get to the other side.</blockquote>
+        
+        
+        <div class="attrib">Submitted by Unattributed (pre-1847)</div>
+        <div class="verdict">
+          <div class="badge">
+            <span class="badge-num">1</span>
+            <span class="badge-name">Smirk</span>
+          </div>
+          <div class="breakdown">
+            <div class="math">Base <b>1</b> <span class="dim">(Smirk)</span></div>
+            <div class="dim">No bonuses awarded.</div>
+            
+            
+          </div>
+        </div>
+        <footer class="note"><b>Inspector's note.</b> Retained permanently as the Inspectorate&#39;s reference specimen. Every instrument requires a known quantity to calibrate against, and this one has not moved in one hundred and seventy years. Do not laugh at it. If you laugh at it, the instrument is broken and must be recertified.</footer>
+        
+        
+        
+        
+      </article>
+    </div>
+    <nav class="pager" aria-label="register"><a href="../018/" rel="prev">&larr; 018 The Weasel Caveat </a><span></span></nav>
+    <p class="annex-link"><a href="../../#specimen-002">Back to the register</a></p>
+  </section>
+
+  <footer class="disclaimer">
+    <p><b>Disclaimer.</b> The Joke Regulation Authority, the Inspectorate of Satire, and Prof. F. L. Amingo, Ph.D. are fictitious entities created for satirical purposes. Any resemblance to real organisations is either coincidental, intentional, or hilariously inevitable.</p>
+    <p class="creed">Laugh freely. Question everything. Scale responsibly.</p>
+  </footer>
+
+</main>
+<dialog class="lightbox" aria-label="Exhibit">
+  <form method="dialog"><button class="lightbox-close" aria-label="Close">&times;</button></form>
+  <img alt="">
+</dialog>
+<script>
+  const box = document.querySelector('.lightbox');
+  const full = box.querySelector('img');
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('[data-lightbox]');
+    if (!link || !box.showModal) return;
+    e.preventDefault();
+    const thumb = link.querySelector('img');
+    full.src = link.href;
+    full.alt = thumb.alt;
+    box.showModal();
+  });
+  box.addEventListener('click', (e) => { if (e.target === box || e.target === full) box.close(); });
+  document.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-share]');
+    if (!btn) return;
+    const url = btn.dataset.share, title = btn.dataset.title;
+    try {
+      if (navigator.share) { await navigator.share({ title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      btn.textContent = 'Link copied';
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      window.prompt('Copy this link:', url);
+    }
+    setTimeout(() => { btn.textContent = 'Share'; }, 2000);
+  });
+</script>
+</body>
+</html>

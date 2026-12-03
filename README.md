@@ -9,7 +9,8 @@ Joke Regulation Authority, Inspectorate of Satire (fictitious, satirical).
 | --- | --- |
 | `jokes.json` | The corpus. The only file you edit to publish a joke. |
 | `build.mjs` | Generates `index.html` from `jokes.json`. No dependencies. |
-| `index.html`, `synthetic.html` | Generated output. Committed, so the folder deploys as-is. |
+| `index.html`, `synthetic.html`, `specimen/`, `sitemap.xml` | Generated output. Committed, so the folder deploys as-is. |
+| `cards.mjs` | Renders link-preview cards into `img/cards/`. Needs Playwright. |
 | `styles.css` | Hand-written, no build step. |
 
 ## Publishing a joke
@@ -87,6 +88,14 @@ not a position.
   is 1 by design, not by oversight.
 - **Scores are honest.** The bureaucratic voice is a bit; the judgment underneath isn't.
   A register of straight 8s measures nothing.
+
+## Permalinks and previews
+
+Every specimen also gets its own page at `/specimen/<id>/`, built by `build.mjs`, so it can be linked
+directly; on the register each card is anchored as `#specimen-<id>` and carries a Share button.
+`node cards.mjs` renders a 1200x630 preview card per specimen into `img/cards/` (used as the
+`og:image` for X, WhatsApp and the rest) and then reruns the build. It is the one script that needs
+Playwright. Run it after adding or rescoring a specimen, and commit the cards.
 
 ## Preview
 

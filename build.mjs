@@ -1,9 +1,14 @@
 #!/usr/bin/env node
 // Generates index.html from jokes.json. No dependencies: `node build.mjs`.
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
-const SCALE = [
+const SITE = 'https://laughterscale.com';
+// Prefix a site-relative path with the page's way back to the root ('' on the home page, '../../' on a specimen page).
+const at = (root, src) => (/^(https?:|mailto:|data:|#)/.test(src) ? src : root + src);
+const permalink = (joke) => `specimen/${joke.id}/`;
+
+export const SCALE = [
   { n: 0, name: 'Nope', blurb: 'No reaction. Keep going.', color: '#ff6a3d' },
   { n: 1, name: 'Smirk', blurb: 'A tiny twitch of amusement.', color: '#ffa53d' },
   { n: 2, name: 'Chuckle', blurb: 'That was pretty good.', color: '#ffd93d' },
@@ -23,7 +28,7 @@ const esc = (s) =>
 
 // Additive bonuses first, then multipliers — (base + adds) x mults.
 // 11 is conferred, not computed: without Legendary the instrument tops out at 10.
-function score(joke) {
+export function score(joke) {
   const bonuses = joke.bonuses ?? [];
   const adds = bonuses.filter((b) => b.value.startsWith('+'));
   const mults = bonuses.filter((b) => !b.value.startsWith('+'));
@@ -37,16 +42,16 @@ function score(joke) {
 }
 
 // "thumb": true shows a cropped thumbnail; the link opens the full image (in the lightbox when JS runs).
-const exhibit = (img) => {
+const exhibit = (img, root = '') => {
   if (!img) return '';
-  const tag = `<img src="${esc(img.src)}" alt="${esc(img.alt)}" width="${esc(img.width)}" height="${esc(img.height)}" loading="lazy">`;
+  const tag = `<img src="${esc(at(root, img.src))}" alt="${esc(img.alt)}" width="${esc(img.width)}" height="${esc(img.height)}" loading="lazy">`;
   return `<figure class="exhibit${img.thumb ? ' exhibit-thumb' : ''}">
-          ${img.thumb ? `<a href="${esc(img.src)}" data-lightbox aria-label="Enlarge: ${esc(img.caption)}">${tag}</a>` : tag}
-          <figcaption>${esc(img.caption)}${img.thumb ? ' <span class="dim">Click to enlarge.</span>' : ''}</figcaption>
+          ${img.thumb ? `<a href="${esc(at(root, img.src))}" data-lightbox aria-label="Enlarge: ${esc(img.caption)}">${tag}</a>` : tag}
+          <figcaption>${esc(img.caption)}${img.thumb ? ' <span class="dim">Tap to enlarge.</span>' : ''}</figcaption>
         </figure>`;
 };
 
-const jokeCard = (joke) => {
+const jokeCard = (joke, root = '') => {
   const { raw, final, rung, capped, ceiling, formula } = score(joke);
   const adds = (joke.bonuses ?? [])
     .map(
@@ -56,14 +61,16 @@ const jokeCard = (joke) => {
     .join('\n          ');
 
   const designation = joke.withdrawn ? 'Withdrawn' : joke.designation;
-  return `<article class="specimen${joke.withdrawn ? ' withdrawn' : ''}" style="--rung:${rung.color}">
+  const link = at(root, permalink(joke));
+  return `<article class="specimen${joke.withdrawn ? ' withdrawn' : ''}" id="specimen-${esc(joke.id)}" style="--rung:${rung.color}">
         <header class="specimen-head">
-          <div class="specimen-id">Specimen ${esc(joke.id)}${designation ? ` <span class="designation">${esc(designation)}</span>` : ''}</div>
-          <h3>${esc(joke.title)}</h3>
+          <div class="specimen-id"><a href="${esc(link)}">Specimen ${esc(joke.id)}</a>${designation ? ` <span class="designation">${esc(designation)}</span>` : ''}</div>
+          <h3><a href="${esc(link)}">${esc(joke.title)}</a></h3>
+          <button class="share" type="button" data-share="${esc(SITE + '/' + permalink(joke))}" data-title="${esc(`${joke.title}: ${final}/11 on the LaughterScale`)}" aria-label="Share Specimen ${esc(joke.id)}">Share</button>
         </header>
         <blockquote${joke.lang ? ` lang="${esc(joke.lang)}"` : ''}>${esc(joke.text)}</blockquote>
         ${joke.translation ? `<p class="translation"><span class="dim">Translation.</span> ${esc(joke.translation)}</p>` : ''}
-        ${exhibit(joke.image)}
+        ${exhibit(joke.image, root)}
         <div class="attrib">Submitted by ${esc(joke.submittedBy)}</div>
         <div class="verdict">
           <div class="badge">
@@ -82,12 +89,12 @@ const jokeCard = (joke) => {
           <div class="submission-head"><b>Subject's own submission.</b> Filed by ${esc(joke.submission.author)}.</div>
           <dl class="readings">${joke.submission.readings.map((r) => `<div><dt>${esc(r.label)}</dt><dd><span>${esc(r.value)}</span> ${esc(r.note)}</dd></div>`).join('')}</dl>
           ${joke.submission.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
-          ${(joke.submission.images ?? []).map(exhibit).join('')}
+          ${(joke.submission.images ?? []).map((i) => exhibit(i, root)).join('')}
         </aside>` : ''}
         ${(joke.replications ?? []).map((r) => `<aside class="submission replication">
           <div class="submission-head"><b>${esc(r.label ?? 'Replication')}.</b> ${esc(r.title)}, ${esc(r.date)}.</div>
           <blockquote>${esc(r.text)}</blockquote>
-          ${[].concat(r.image ?? [], r.images ?? []).map(exhibit).join('')}
+          ${[].concat(r.image ?? [], r.images ?? []).map((i) => exhibit(i, root)).join('')}
           <dl class="readings">${r.readings.map((x) => `<div><dt>${esc(x.label)}</dt><dd><span>${esc(x.value)}</span> ${esc(x.note)}</dd></div>`).join('')}</dl>
           ${r.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
         </aside>`).join('')}
@@ -103,18 +110,29 @@ const synthetic = rank(jokes.filter((j) => j.withdrawn));
 const best = score(ranked[0]).final;
 const holder = ranked.find((j) => score(j).final === 11);
 
-const page = ({ title, description, body }) => `<!doctype html>
+const page = ({ title, description, body, root = '', path = '', og = {} }) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${description}">
-<meta property="og:title" content="LaughterScale">
-<meta property="og:description" content="Jokes, measured 0 to 11. Officially absurd.">
-<meta property="og:type" content="website">
+<link rel="canonical" href="${SITE}/${path}">
+<meta property="og:site_name" content="LaughterScale">
+<meta property="og:title" content="${esc(og.title ?? 'LaughterScale')}">
+<meta property="og:description" content="${esc(og.description ?? 'Jokes, measured 0 to 11. Officially absurd.')}">
+<meta property="og:type" content="${og.image ? 'article' : 'website'}">
+<meta property="og:url" content="${SITE}/${path}">
+${og.image ? `<meta property="og:image" content="${SITE}/${og.image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(og.title)}">
+<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
+<meta name="twitter:title" content="${esc(og.title ?? 'LaughterScale')}">
+<meta name="twitter:description" content="${esc(og.description ?? 'Jokes, measured 0 to 11. Officially absurd.')}">
+<meta name="theme-color" content="#07060a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%A6%A9</text></svg>">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="${root}styles.css">
 </head>
 <body>
 <div class="glow"></div>
@@ -143,6 +161,20 @@ ${body}
     box.showModal();
   });
   box.addEventListener('click', (e) => { if (e.target === box || e.target === full) box.close(); });
+  document.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-share]');
+    if (!btn) return;
+    const url = btn.dataset.share, title = btn.dataset.title;
+    try {
+      if (navigator.share) { await navigator.share({ title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      btn.textContent = 'Link copied';
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      window.prompt('Copy this link:', url);
+    }
+    setTimeout(() => { btn.textContent = 'Share'; }, 2000);
+  });
 </script>
 </body>
 </html>
@@ -188,7 +220,7 @@ const home = page({
     <h2>The register</h2>
     <p class="lede">Certified specimens, ranked by measured reading. Readings may decrease as you keep measuring.</p>
     <div class="specimens">
-      ${ranked.map(jokeCard).join('\n      ')}
+      ${ranked.map((j) => jokeCard(j)).join('\n      ')}
     </div>
     ${synthetic.length ? `<p class="annex-link"><a href="synthetic.html">Annex: ${synthetic.length} synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>` : ''}
   </section>
@@ -207,6 +239,7 @@ const home = page({
 
 const annex = page({
   title: 'Synthetic Attempts — LaughterScale',
+  path: 'synthetic.html',
   description: 'Jokes written by AI, scored by the same AI, and withdrawn from the LaughterScale register.',
   body: `
   <header class="masthead">
@@ -221,12 +254,59 @@ const annex = page({
     <p class="lede">These specimens were written by the Inspectorate's own instrument, a language model, which then scored them itself and awarded 6s and 7s. On review the Management ruled: <i>&ldquo;AI trying to simulate why something could be funny doesn't work.&rdquo;</i></p>
     <p class="lede">The Inspectorate concurs. A joke built to resemble a joke can carry every mechanism on the bonus sheet and still not make anyone laugh, and a machine that wrote a joke and marked it has no business certifying either. Compare Specimens 011 and 012, where the machine is the subject rather than the author. The specimens are kept below as the record, with their original self-assessed readings. None of them counts.</p>
     <div class="specimens">
-      ${synthetic.map(jokeCard).join('\n      ')}
+      ${synthetic.map((j) => jokeCard(j)).join('\n      ')}
     </div>
     <p class="annex-link"><a href="./">Back to the register</a></p>
   </section>
 `,
 });
+
+// One page per specimen, so each can be linked and previewed on its own.
+const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
+const specimenPage = (joke, list, listName, listHref) => {
+  const { final, rung } = score(joke);
+  const i = list.indexOf(joke);
+  const prev = list[i - 1], next = list[i + 1];
+  const nav = (j, rel) => (j ? `<a href="../${esc(j.id)}/" rel="${rel}">${rel === 'prev' ? '&larr;' : ''} ${esc(j.id)} ${esc(j.title)} ${rel === 'next' ? '&rarr;' : ''}</a>` : '<span></span>');
+  const root = '../../';
+  const card = `img/cards/${joke.id}.png`;
+  return page({
+    title: `${joke.title} (${final}/11) — LaughterScale`,
+    description: clip(joke.translation ?? joke.text, 200),
+    root,
+    path: permalink(joke),
+    og: {
+      title: `Specimen ${joke.id}: ${joke.title} — ${final}/11, ${rung.name}`,
+      description: clip(joke.translation ?? joke.text, 200),
+      image: existsSync(new URL('./' + card, import.meta.url)) ? card : undefined,
+    },
+    body: `
+  <header class="masthead masthead-small">
+    <p class="eyebrow"><a href="${root}">The Laughter Scale</a> &middot; ${joke.withdrawn ? `<a href="${root}synthetic.html">Annex</a>` : 'Register'} &middot; Specimen ${esc(joke.id)}</p>
+  </header>
+  <section class="register">
+    <div class="specimens">
+      ${jokeCard(joke, root)}
+    </div>
+    <nav class="pager" aria-label="${esc(listName)}">${nav(prev, 'prev')}${nav(next, 'next')}</nav>
+    <p class="annex-link"><a href="${root}${listHref}#specimen-${esc(joke.id)}">Back to the ${esc(listName)}</a></p>
+  </section>
+`,
+  });
+};
+for (const [list, name, href] of [[ranked, 'register', ''], [synthetic, 'annex', 'synthetic.html']]) {
+  for (const joke of list) {
+    const dir = new URL(`./${permalink(joke)}`, import.meta.url);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(new URL('index.html', dir), specimenPage(joke, list, name, href));
+  }
+}
+const urls = ['', 'synthetic.html', ...jokes.map(permalink)];
+writeFileSync(new URL('./sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}
+</urlset>
+`);
 
 writeFileSync(new URL('./index.html', import.meta.url), home);
 writeFileSync(new URL('./synthetic.html', import.meta.url), annex);
