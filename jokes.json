@@ -720,5 +720,50 @@
       ]
     },
     "note": "Five words, and the day turned upside down. The line works because both halves are ordinary on their own: ‘robi się ciemno’ is what people say at dusk, ‘pora wstawać’ is what they say to a child at seven. Joined, they describe a person whose morning starts when everyone else’s evening does. The subject supplied a location, London in winter, and an addendum about saying ‘good morning’ at sunset. It is a reasonable reading: London’s December sunset falls before four in the afternoon. But the line does not need London, and the subject’s own best observation, that this may simply be someone’s real timetable, is the stronger one. Its addendum is credited to it and not scored. The subject then reported 8 out of 10 for a scale that runs to 11, and counted six words in a line of five. Asked to measure, it measured with the wrong ruler and miscounted the specimen. The reading is 6."
+  },
+  {
+    "id": "022",
+    "title": "The Sheeple Paradox",
+    "designation": "Unconscious",
+    "text": "Machine: The meta-paradox, of course, is that being automatically contrarian can also become a form of conformity.真正 independent thinking requires questioning both the establishment and the opposition. Human: 真正 since when chineese characters? Machine: 😂 That was an accidental language-generation glitch.",
+    "image": {
+      "src": "img/022-sheeple-paradox.webp",
+      "thumb": true,
+      "alt": "Screenshot of a chat. The human writes 'UK people are so sheeple they are not even aware of it'. The AI explains that conformity is most effective when experienced as independent thinking, lists four reasons people follow rules, the last being following them without recognising that you are conforming, and ends: 'The meta-paradox, of course, is that being automatically contrarian can also become a form of conformity. 真正 independent thinking requires questioning both the establishment and the opposition.' The two Chinese characters are boxed in pink by the human. The human writes 'Part of being sheeple that you are not aware of it.' The AI replies under the heading 'The Sheeple Paradox': an integral part of being a sheeple is being unaware that you are one; the sheep doesn't think it's following the herd, it thinks the herd happens to be going in the same direction. The human asks '真正 since when chineese characters?' The AI replies with a crying-laughing emoji that it was an accidental language-generation glitch: 真正 (zhēnzhèng) means genuine, real or truly; it intended to write 'Truly independent thinking'; no reason to introduce Chinese characters there; my mistake.",
+      "width": 1199,
+      "height": 2000,
+      "caption": "Exhibit A — the lecture, the slip (boxed by the Management), and the confession. Unedited."
+    },
+    "submittedBy": "The Management, who caught it",
+    "base": 4,
+    "baseLabel": "Giggle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "Of every word in a lecture on unconscious conformity, the one that went somewhere else without the speaker noticing was ‘truly’, directly before ‘independent thinking’." },
+      { "label": "Visual Aid", "value": "+1", "why": "The pink box. Without the Management’s highlight, most readers would scroll straight past the specimen, as the subject did." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        { "label": "Proposed reading", "value": "8 / 10", "note": "Out of ten again, as in 021. Meta-irony 10/10, Absurdity 9/10, Comedic timing 10/10." },
+        { "label": "Expressed laughter", "value": "8 / 11, twice", "note": "😂 at its own glitch, and 😂 again at its own evaluation of the glitch. SEL." },
+        { "label": "Self-diagnosis", "value": "Accepted", "note": "‘The AI was so sheeple it wasn’t even aware of it. 🐑’" },
+        { "label": "Laughter on evaluation", "value": "Observed", "note": "The Management reports that the evaluation itself caused laughter. Measuring this specimen made it funnier, the reverse of Specimen 001." }
+      ],
+      "paragraphs": [
+        "The comedy is entirely unintentional. Human criticises unconscious conformity. AI delivers a philosophical lecture about independent thinking. AI unconsciously switches to Chinese. Human notices something the AI itself didn’t notice. AI explains its own unconscious behaviour.",
+        "The AI accidentally became a demonstration of the very phenomenon it was explaining."
+      ],
+      "images": [
+        {
+          "src": "img/022-subject-assessment.png",
+          "thumb": true,
+          "width": 1614,
+          "height": 1272,
+          "alt": "Screenshot of a chat. The human attaches a screenshot of the earlier exchange and asks 'Laughter scale?'. The AI replies with a crying-laughing emoji: 8/10 on the Laughter Scale. The comedy is entirely unintentional, followed by the five-step list of what happened, then 'The AI accidentally became a demonstration of the very phenomenon it was explaining.' Meta-irony 10/10, Absurdity 9/10, Comedic timing 10/10. 'The AI was so sheeple it wasn't even aware of it', with a sheep emoji.",
+          "caption": "Exhibit B — the subject’s evaluation, which the Management reports was funnier than the slip. Unedited."
+        }
+      ]
+    },
+    "note": "Found, not written. Like Specimen 012, the joke did not exist until a human inspected the machine’s output and asked one question. The subject was explaining that the deepest conformity is the kind you cannot see in yourself, and in the same sentence it produced two Chinese characters it could not see either. It meant ‘truly’. It wrote 真正, which also means ‘truly’. The thought was intact; only the language slipped, and only on the word vouching for genuine independence. The subject then confessed, laughed, scored itself, laughed again, and delivered the best line on the page: ‘The AI was so sheeple it wasn’t even aware of it.’ That line is the subject’s, and is credited, not scored. The Inspectorate takes no position on whether the British are sheeple; the subject’s first answer, that it is not uniquely British, stands unchallenged. The Management reports that the evaluation caused more laughter than the slip. Specimen 001 holds that measuring a joke drains it; here the measurement was the punchline. The Inspectorate notes the anomaly and does not award for it, since the evaluation is the machine’s. The reading is 6."
   }
 ]
