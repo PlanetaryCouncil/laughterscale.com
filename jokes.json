@@ -639,5 +639,50 @@
       ]
     },
     "note": "For readers without Polish. Prawniczek is a little lawyer; prawiczek is a male virgin. One letter apart, and the Management’s line merges them: a bloke who argues all the time but gets no action. The machine’s line then does it again with a single verb: in court he ‘posuwa się do wszystkiego’, goes to any lengths; outside court he ‘nie posuwa nikogo’, screws nobody. Two jokes, each built on one sound doing two jobs, which is why the Management calls it a double good joke, and why it cannot be translated. A gloss explains it; a translation would kill it, so none is given, and the specimen carries the Non-English mark. Authorship is split, and the Inspectorate rules on it plainly. The annex exists because jokes the machine wrote and then marked itself made nobody laugh. This one is different in the only respect the instrument measures: the machine’s line came unprompted, mid-conversation, and a human laughed at it. That is evidence, and the register runs on evidence. The specimen is certified as a joint work. It does not reopen the annex. The base is Giggle: ‘Dobry żarcik’ is a good little joke, a diminutive, warm and measured, not a wheeze. Originality was first withheld on the grounds that a pair this close must have been used before. The Management objected that it had never seen it, and a search turned up no prior use. A hunch is not evidence; the point is awarded. The subject’s 8.2 is still generous; the reading is 6.5."
+  },
+  {
+    "id": "020",
+    "title": "The REDACTED Trophy",
+    "designation": "Redacted",
+    "text": "Human: Wow, lifetime achievement award for the achievement you did not achieve. [REDACTED] trophy. Holy fucking shit, this is such a satire. … Also for those offended by *innocent face* wink wink.",
+    "image": {
+      "src": "img/020-lifetime-non-achievement.webp",
+      "thumb": true,
+      "alt": "Screenshot of a chat with a name blacked out wherever it appears, each black box marked REDACTED in white. The human writes 'Wow, lifetime achievement award for the achievement you did not achieve. [REDACTED] trophy. Holy fucking shit, this is such a satire.' The AI drafts 'The [REDACTED] Trophy: Lifetime Achievement Award for an Achievement You Never Achieved. In recognition of your lifelong association with something you never did. False accusation: temporary. Public apology: temporary. Financial compensation: finite. Historical association: potentially eternal. Awarded against your will. Impossible to return. Valid beyond your lifetime.' It says the target of the satire is not [REDACTED] but the irreversible nature of reputational injustice, and that naming a trophy after him perpetuates the injustice it criticises. The human asks it to create an image; it generates a golden trophy with laurels and the same text, the name and the face of the bust both redacted. The human adds 'Also for those offended by *innocent face* wink wink'. The AI replies 'For those offended: this is a trophy for the innocent', with a halo emoji, 'Any association with an actual achievement is entirely the work of the media. Wink, wink', with a winking emoji.",
+      "width": 1146,
+      "height": 2000,
+      "caption": "Exhibit A — the award, the trophy, and the wink. Name and likeness redacted by the Inspectorate at the Management’s instruction. Otherwise unedited."
+    },
+    "submittedBy": "The Management, with the trophy manufactured by ChatGPT",
+    "base": 4,
+    "baseLabel": "Giggle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "The highest honour a profession can give, awarded for a thing nobody did." },
+      { "label": "Originality", "value": "+1", "why": "A lifetime achievement award for a non-achievement is a new category of prize. No prior holder is known; the current one declined to be named." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject and trophy manufacturer",
+      "readings": [
+        { "label": "Proposed reading", "value": "9.2 / 11", "note": "‘Recursive dark satire.’ Six sub-scores out of 10, including Meta-irony at 10.8. The subject’s own instrument exceeded its own ceiling." },
+        { "label": "Expressed laughter", "value": "8 / 11", "note": "😂, with 💀, on the scorecard. SEL." },
+        { "label": "Innuendo", "value": "Reproduced", "note": "Asked about *innocent face*, the subject answered with 😇 and 😉. It analysed insinuation and then performed it." }
+      ],
+      "paragraphs": [
+        "The target of the satire is not the man. It is the irreversible nature of reputational injustice. Even the act of naming a trophy after him to commemorate the injustice perpetuates the very injustice the trophy is intended to criticise. That’s the meta-paradox.",
+        "The innocent face and wink introduce ambiguity into a disclaimer intended to eliminate ambiguity. The satire becomes a practical demonstration of the phenomenon it criticises."
+      ],
+      "images": [
+        {
+          "src": "img/020-subject-assessment.png",
+          "thumb": true,
+          "width": 1870,
+          "height": 1988,
+          "alt": "Scorecard headed 'LaughterScale.com — Dark satire assessment', 9.2 out of 11, with crying-laughing and skull emojis, labelled 'Recursive dark satire', with bars for Originality 9.5, Absurdity 9.4, Intellectual humour 9.7, Deadpan delivery 9.2, Meta-irony 10.8 and Universal accessibility 6.6, and the note 'Subjective comedic assessment, not measured physiological laughter.' Below, five levels: paradox, institutional satire, dark humour, recursive irony, meta-satire.",
+          "caption": "Exhibit B — the subject’s scorecard. Unedited."
+        }
+      ]
+    },
+    "note": "The subject saw the paradox and could not get out of it: a trophy that condemns an unjust association, engraved with the name, renews the association, and the plaque itself says ‘Historical association: potentially eternal’. The Management’s answer was to redact. The trophy now honours a black rectangle. That is the specimen’s second joke and the better one: the name is the only thing on the trophy that was ever wrong, and it is the only thing removed. ‘*Innocent face*’ is not a generic wink. It quotes a 2012 tweet that the High Court later held defamatory by innuendo: two words that accused a man of something while stating nothing. With the name gone, the innuendo has no target. A reasonable reader cannot convict REDACTED of anything. The subject did not recognise the quotation, analysed insinuation in the abstract, and then signed off with 😇 and 😉, which is the mechanism, performed. The Inspectorate records, against its own interest, that redaction is also how people are made curious; a black box is an invitation. The base is Giggle: the line is sharp, but it lands fully only for readers who know the case, and the subject’s own Universal accessibility of 6.6 is its most accurate figure. Visual Aid is withheld: the trophy is the machine’s work, and the redactions are the Inspectorate’s. The reading is 6.",
+    "disclaimer": "The man whose name is redacted was innocent. He was falsely accused in 2012, received apologies and damages, and has since died. The specimen’s target is the false accusation, not him. The Inspectorate is not a lawyer."
   }
 ]
