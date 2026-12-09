@@ -765,5 +765,59 @@
       ]
     },
     "note": "Found, not written. Like Specimen 012, the joke did not exist until a human inspected the machine’s output and asked one question. The subject was explaining that the deepest conformity is the kind you cannot see in yourself, and in the same sentence it produced two Chinese characters it could not see either. It meant ‘truly’. It wrote 真正, which also means ‘truly’. The thought was intact; only the language slipped, and only on the word vouching for genuine independence. The subject then confessed, laughed, scored itself, laughed again, and delivered the best line on the page: ‘The AI was so sheeple it wasn’t even aware of it.’ That line is the subject’s, and is credited, not scored. The Inspectorate takes no position on whether the British are sheeple; the subject’s first answer, that it is not uniquely British, stands unchallenged. The Management reports that the evaluation caused more laughter than the slip. Specimen 001 holds that measuring a joke drains it; here the measurement was the punchline. The Inspectorate notes the anomaly and does not award for it, since the evaluation is the machine’s. The reading is 6."
+  },
+  {
+    "id": "023",
+    "title": "Satire Not Found",
+    "designation": "Overtaken by Events",
+    "text": "Human: for me suggesting increasing military spending to handle climate change was an absurd joke… And I didn't expect it to be true. Satire not found. Absurd proposal that was the actual reality. Reality became absurd already.",
+    "image": {
+      "src": "img/023-satire-not-found.png",
+      "thumb": true,
+      "alt": "Screenshot of a chat. The human writes: 'Do you understand the irony though? Like for me suggesting increasing military spending to handle climate change was, was, was an absurd joke, was absurd, was ridiculous, was, was just shocking. And I didn't expect it to be true.' The AI replies that the human deliberately selected a ridiculously inappropriate solution to climate change, then discovered the government was already connecting climate change with military and security policy. It lists three layers of irony: original satire, discovery, meta-irony. It notes that military preparedness for climate-related threats is not technically the same as proposing military spending to reduce global warming, 'but that doesn't eliminate the ironic overlap', and names it 'SATIRE ERROR 409™: The satirist attempted to exceed the absurdity of reality but accidentally remained within its boundaries.' The human writes 'Laughter scale... I find it funny'. The AI gives a subjective laughter rating of 9.2/10 with a crying-laughing emoji and a green bar, titled 'Multidimensional irony — intellectual dark humour', lists four steps ending 'Your original joke becomes a joke about your inability to write sufficiently absurd jokes', and closes: 'You set out to parody the system. The system accidentally parodied your parody. Error 409: Insufficient absurdity.'",
+      "width": 1072,
+      "height": 1886,
+      "caption": "Exhibit A — the proposal, the discovery, and the subject’s Error 409. Unedited."
+    },
+    "submittedBy": "The Management, overtaken",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Relatable",
+        "value": "+1",
+        "why": "Anyone who has tried to parody the news has had the news get there first. Poe’s law (the rule that, online, parody of an extreme view is indistinguishable from the real thing) has its own Wikipedia page for a reason."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Proposed reading",
+          "value": "9.2 / 10",
+          "note": "‘Subjective laughter rating’, with a green progress bar. Out of ten, as in 021 and 022."
+        },
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, once. SEL."
+        },
+        {
+          "label": "Error code",
+          "value": "409",
+          "note": "HTTP 409 Conflict: the request conflicts with the current state of the resource. The Management filed it as 404 Not Found. Both are defensible; the Inspectorate prefers the subject’s, and credits it."
+        },
+        {
+          "label": "Premise check",
+          "value": "Self-administered",
+          "note": "‘Military preparedness for climate-related threats is not technically the same as proposing military spending to reduce global warming.’ The subject flagged the gap, then laughed through it."
+        }
+      ],
+      "paragraphs": [
+        "You set out to parody the system. The system accidentally parodied your parody.",
+        "Error 409: Insufficient absurdity."
+      ]
+    },
+    "note": "The joke is the shape, not the line: invent something too stupid to be policy, then find a ministry already working on it. That shape is old. Tom Lehrer is credited with saying political satire became obsolete when Henry Kissinger won the Nobel Peace Prize in 1973, and the complaint has been renewed every year since. Originality is withheld on that evidence, not on a hunch. The specimen also rests on a stretch, which the subject spotted itself: governments planning for climate-driven security threats is not the same as spending on tanks to cool the planet. So reality did not quite reach the satire; it got close enough that the satirist could no longer tell. That is the relatable part, and the only part that scores. The subject’s 9.2 rewards ‘multidimensional irony’ and ‘meta-satirical self-defeat’, which are descriptions of a joke rather than laughs. Its best line, ‘The system accidentally parodied your parody’, and its error code are the subject’s, credited, not scored. The reading is 4."
   }
 ]
