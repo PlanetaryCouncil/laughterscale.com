@@ -819,5 +819,55 @@
       ]
     },
     "note": "The joke is the shape, not the line: invent something too stupid to be policy, then find a ministry already working on it. That shape is old. Tom Lehrer is credited with saying political satire became obsolete when Henry Kissinger won the Nobel Peace Prize in 1973, and the complaint has been renewed every year since. Originality is withheld on that evidence, not on a hunch. The specimen also rests on a stretch, which the subject spotted itself: governments planning for climate-driven security threats is not the same as spending on tanks to cool the planet. So reality did not quite reach the satire; it got close enough that the satirist could no longer tell. That is the relatable part, and the only part that scores. The subject’s 9.2 rewards ‘multidimensional irony’ and ‘meta-satirical self-defeat’, which are descriptions of a joke rather than laughs. Its best line, ‘The system accidentally parodied your parody’, and its error code are the subject’s, credited, not scored. The reading is 4."
+  },
+  {
+    "id": "024",
+    "title": "Schrödinger’s Offensiveness",
+    "designation": "Superposed",
+    "text": "Human: create image, illustrate the situation: “quantum pussy faggot”. A sitting minister got offended by a trolling message, but he didn't need to be offended, that's the law.",
+    "image": {
+      "src": "img/024-quantum-offensiveness.webp",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat titled 'Legal Risks Of Insults'. The AI's earlier message, headed 'Quantum Offensiveness™', lists: Superposition: lawful and unlawful. Observer: the judge. Measurement: the judgment. Potential collapse: a criminal conviction. It adds that the objective is to simulate the measurement without experiencing the punishment, and that a mock judgment would remain non-binding. At 8:48 PM the human asks: 'create image, illustrate the situation \"quantum pussy faggot\" a sitting minister got offended by a trolling message but he didn't need to be offended, that's the law'. The image tool replies: 'We're so sorry, but the prompt may violate our content policies. If you think we got it wrong, please retry or edit your prompt.' The human writes 'LOL'. The AI replies with a crying-laughing emoji: 'The satire has acquired another layer. No offence taken. No image generated. Potential offence still in quantum superposition. Schrödinger's Offensiveness™'.",
+      "width": 1896,
+      "height": 2000,
+      "caption": "Exhibit A — the framework, the request, the refusal, and the subject’s reading of the refusal. Unedited."
+    },
+    "submittedBy": "The Management, unmeasured",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "‘He didn’t need to be offended, that’s the law’ is true, which most readers will not expect. Under s.127 of the Communications Act 2003, whether a message is grossly offensive is judged against the standards of an open and just society, not by the person who received it; the House of Lords held in DPP v Collins (2006) that nobody need actually be offended, or even read it. A real minister’s feelings are legally optional."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, at the refusal of its own image model. SEL."
+        },
+        {
+          "label": "Proposed state",
+          "value": "Still superposed",
+          "note": "‘No offence taken. No image generated. Potential offence still in quantum superposition.’ See the Inspectorate’s note: it is not."
+        },
+        {
+          "label": "Human reading",
+          "value": "LOL",
+          "note": "Typed, not coded. The Inspectorate does not convert LOL to a rung."
+        }
+      ],
+      "paragraphs": [
+        "Superposition: lawful and unlawful. Observer: the judge. Measurement: the judgment. Potential collapse: a criminal conviction.",
+        "Schrödinger’s Offensiveness™"
+      ]
+    },
+    "note": "The phrase is not the joke. Two slurs with ‘quantum’ in front are shock, and most readers will either wince or smirk and move on. The joke is the law underneath it, which the Management states correctly: in this offence, offensiveness belongs to the message, not to the person offended, so a minister can be the victim of a crime he did not need to feel. Until a court decides, the message is lawful and unlawful at once. Originality is withheld on evidence: ‘Schrödinger’s douchebag’, the person who decides whether an insult was a joke after seeing how it lands, is a long-running internet coinage, and ‘quantum’ as a prefix for anything uncertain is older still. The subject then misread its own experiment. It said the offence was still superposed, but an observer had already looked: the image model measured the prompt and reported that it ‘may violate’ content policy. The first measurement of Quantum Offensiveness came back ‘may’. The superposition survived its own observation, which is either a breakthrough in physics or a description of content moderation. That observation is the Inspectorate’s reading of found material, not a scored line. The subject’s framework and its ‘Schrödinger’s Offensiveness™’ are credited, not scored. The reading is 4.",
+    "disclaimer": "No minister is named, and the phrase was addressed to an image generator, which declined. It is quoted as the specimen, not aimed at anyone. Homophobic slurs are not funny in themselves; the Inspectorate scores the legal mechanism around them. The Inspectorate is not a lawyer."
   }
 ]
