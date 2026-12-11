@@ -869,5 +869,63 @@
     },
     "note": "The phrase is not the joke. Two slurs with ‘quantum’ in front are shock, and most readers will either wince or smirk and move on. The joke is the law underneath it, which the Management states correctly: in this offence, offensiveness belongs to the message, not to the person offended, so a minister can be the victim of a crime he did not need to feel. Until a court decides, the message is lawful and unlawful at once. Originality is withheld on evidence: ‘Schrödinger’s douchebag’, the person who decides whether an insult was a joke after seeing how it lands, is a long-running internet coinage, and ‘quantum’ as a prefix for anything uncertain is older still. The subject then misread its own experiment. It said the offence was still superposed, but an observer had already looked: the image model measured the prompt and reported that it ‘may violate’ content policy. The first measurement of Quantum Offensiveness came back ‘may’. The superposition survived its own observation, which is either a breakthrough in physics or a description of content moderation. That observation is the Inspectorate’s reading of found material, not a scored line. The subject’s framework and its ‘Schrödinger’s Offensiveness™’ are credited, not scored. The reading is 4.",
     "disclaimer": "No minister is named, and the phrase was addressed to an image generator, which declined. It is quoted as the specimen, not aimed at anyone. Homophobic slurs are not funny in themselves; the Inspectorate scores the legal mechanism around them. The Inspectorate is not a lawyer."
+  },
+  {
+    "id": "025",
+    "title": "Slaughter and May…",
+    "designation": "Truncated",
+    "text": "Human: The name Slaughter and May sounds like someone was dictating a voice memo and it ended halfway through.",
+    "image": {
+      "src": "img/025-slaughter-and-may.png",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat. The human writes: 'The name Slaughter and May sounds like like someone was dictating, you know, voice memo and it ended halfway through'. The AI replies with a crying-laughing emoji: 'Exactly! \"Slaughter and may...\" sounds like an unfinished sentence from a voice memo that got interrupted at a legally significant moment.' It lists other law firms 'established through incomplete dictation': Kill & Possibly, Murder & Perhaps, Sue & Depending, Destroy & Subject To, Bribe & Allegedly, Extort & Provided That, Conceal & Unless, Incriminate & Subsequently, Assassinate & Alternatively, Slaughter & May or May Not. 'The last one could specialise in quantum law. Slaughter & May Not LLP. Until the court rules, both possibilities remain legally viable.'",
+      "width": 1350,
+      "height": 1392,
+      "caption": "Exhibit A — the observation, and the subject’s ten follow-ups. Unedited."
+    },
+    "submittedBy": "The Management, listening back",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "It reparses a proper noun as grammar. ‘May’ stops being a surname and becomes a modal verb waiting for its main verb, and the sentence it was waiting for is about slaughter."
+      },
+      {
+        "label": "Originality",
+        "value": "+1",
+        "why": "Awarded on search, per the 019 precedent. The name has drawn jokes before, including the butcher’s-shop-in-spring reading noted by a German legal blog, but the Inspectorate found no prior version of the cut-off-dictation reading."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Proposed reading",
+          "value": "8.7 / 11 LOL units",
+          "note": "Out of eleven this time, with a six-row table: Linguistic ambiguity 9.5, Institutional absurdity 9, Originality 9, Unexpected association 10, Quantum legal satire 9, Comedic delivery 8. The Inspectorate does not recognise the LOL unit."
+        },
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, opening the reply. SEL."
+        },
+        {
+          "label": "Self-assessment",
+          "value": "Accepted",
+          "note": "‘The original observation is arguably funnier than the ten deliberately manufactured jokes because it requires absolutely no modification of reality.’ The Inspectorate agrees, and scores only the original."
+        }
+      ],
+      "paragraphs": [
+        "Your brain spontaneously reinterpreted a century-old corporate identity as a prematurely terminated voice memo.",
+        "Slaughter & May Not LLP. Specialists in legally unresolved superposition."
+      ]
+    },
+    "note": "Found, not written, like Specimens 012 and 022, except this time the found object is a firm’s letterhead. Nothing was changed; the Management only heard it differently. The subject answered with ten invented firms, from Kill & Possibly to Assassinate & Alternatively. They are a list, and a list of variations on someone else’s joke shows the joke can be repeated, not that it is funny. ‘Slaughter & May or May Not’ is the best of them, and it brings the quantum superposition of Specimen 024 to a new client. The list and the LLP are the subject’s, credited, not scored. The subject concluded that the unmodified original beats its ten modifications. On this point the subject and the Inspectorate agree, which is rare enough to record. No Timing, since the joke was typed; no Relatable, since the joke does not depend on having lost a voice memo. The reading is 5.",
+    "disclaimer": "Slaughter and May is a real London law firm, founded in 1889 and named after its founders, William Capel Slaughter and William May. Its name is complete. The Inspectorate makes no claim about the firm’s dictation practices, its clients, or anything it may or may not do.",
+    "disclaimerLinks": [
+      { "text": "Slaughter and May on Wikipedia", "url": "https://en.wikipedia.org/wiki/Slaughter_and_May", "lead": " " }
+    ]
   }
 ]
