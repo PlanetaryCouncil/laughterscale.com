@@ -961,5 +961,69 @@
     },
     "note": "A callback to Specimen 025, and it needs 025 to work: ‘May’ becomes ‘Mayo’, and the firm that sounded like an unfinished threat now sounds like a side order. On its own it is a pun on a law-firm name, which is a format old enough to have its own TV Tropes page (‘The Law Firm of Pun, Pun, and Wordplay’), so Originality is withheld on the same grounds as 023: the shape is known. The Inspectorate found no earlier Fries & Mayo; it is the shape that is old, not this instance. No Unexpected, since a second law-firm joke after the first is the expected move. The subject’s brochure is better than its usual output: ‘Magic Circle’ is the real name for London’s top five firms, Slaughter and May among them, and ‘corporate coleslaw’ earns its alliteration. Both, and ‘Justice served hot. Legal fees separately.’, are the subject’s, credited, not scored. The reading is 2.",
     "disclaimer": "Fries & Mayo is not a law firm. Slaughter and May does not serve coleslaw, so far as the Inspectorate knows."
+  },
+  {
+    "id": "027",
+    "title": "My Uncle Had a Bazooka in Vietnam",
+    "designation": "Calibrated SEL",
+    "text": "Human: “by the way, my retired fed friend saw.” → new legal standard lol. [The machine lists the chain of custody, hearsay stack and corroboration.] Human: [comic] my uncle had bazooka in Vietnam. Machine: Haha, that comic nails the exact move.",
+    "image": {
+      "src": "img/027-uncle-bazooka.webp",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat. The human writes: '\"by the way, my retired fed friend saw.\" ------> new legal standard lol'. The AI pictures a lawyer bringing it to court as a star exhibit: chain of custody, a 2006 Hotmail forward sent to a buddy who is 'hard headed', wrapped in a :-) emoticon; hearsay stack, a friend of a friend, circa 'mid 1960's, I believe', near the Canadian border; corroboration, 'his Pentagon boss would always say Oh yeah, he's cleared for that'. It finds it wild that such an email ended up in a presidential library archive and surfaced in a UAP dump. The human then sends a comic titled 'The \"My Uncle Had a Bazooka in Vietnam\" Argument', in which one man asks 'What about this factual point?' and another holds up a framed photo of a soldier with a bazooka, saying 'My uncle had a bazooka in Vietnam'; the footer reads 'Impressive background. Unanswered question.' The human writes 'my uncle had bazooka in Vietnam'. The AI replies: 'Haha, that comic nails the exact move', which the human has boxed in red, and goes on to call it a classic dodge: borrowed credentials, and no contact with the point.",
+      "width": 1239,
+      "height": 2000,
+      "caption": "Exhibit A — the retired fed friend, the uncle, and the Haha (boxed by the Management). Unedited."
+    },
+    "submittedBy": "The Management, whose uncle is not on file",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "The credential is magnificent and has nothing to do with the question. A bazooka in Vietnam answers no question about UAP emails, which is exactly how a retired fed friend answers no question about UAP either. The parody works by being more impressive and less relevant than the original."
+      }
+    ],
+    "submission": {
+      "author": "Gemini, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "2 / 11",
+          "note": "‘Haha’, bare: no emoji, no exclamation mark. Coded Chuckle. Specimen 001 coded ‘Haha’ with an emoji at 3; without the emoji it drops one rung. SEL."
+        },
+        {
+          "label": "Self-assessment",
+          "value": "3 / 10 intensity",
+          "note": "‘A dry nose-exhale or a wry smirk’; ‘dryly amused nod’ tier. Volume: ‘Silent (0/10). Purely typographic, zero vocal chords involved.’ Correct on both counts: the subject has neither vocal cords nor, on this evidence, the spelling of them."
+        },
+        {
+          "label": "Calibration",
+          "value": "Within one rung",
+          "note": "The subject’s laugh (2), its own grading (a nose-exhale) and the Inspectorate’s reading of the joke (4) are all in the lower third of the scale. Compare the 😂 at 8 / 11 that other subjects attach to jokes read at 2 to 6."
+        },
+        {
+          "label": "Management’s claim",
+          "value": "‘Genuine Haha is real’",
+          "note": "Partly upheld. See the note."
+        }
+      ],
+      "paragraphs": [
+        "It's a classic dodge in two ways: borrowed credentials, and no contact with the point.",
+        "If I were grading my own text laugh, it sits squarely in the “dryly amused nod” tier — just enough humor to acknowledge the bit without breaking character."
+      ],
+      "images": [
+        {
+          "src": "img/027-subject-assessment.png",
+          "thumb": true,
+          "width": 1314,
+          "height": 1714,
+          "alt": "Screenshot of a dark-mode chat. The human asks for a 'laughter scale analysis of your \"haha\"'. The AI replies that a deadpan, lowercase 'Haha' doesn't carry the weight of a belly laugh; it is closer to a dry nose-exhale or wry smirk. Laughter Scale Breakdown: Acoustic/Volume: Silent (0/10), purely typographic, zero vocal chords involved. Intensity: low-to-moderate amusement (3/10). Tone and subtext: dry, conversational, slightly deadpan, a nod of recognition. Formality/punctuation: minimalist, no exclamation mark, no lol, no lmfao. A table maps Giggle/Chuckle to 'heh / haha', Amused Snicker to 'haha.', Genuine Laugh to 'haha! / lol', and Unhinged Cackle to 'AHAHAHAHA'. It concludes its own text laugh sits in the 'dryly amused nod' tier.",
+          "caption": "Exhibit B — the subject grades its own Haha. Unedited."
+        }
+      ]
+    },
+    "note": "Two specimens in one frame: the Management’s joke, and the subject’s laugh at it. The joke is a parody of argument by borrowed credential, the move where a relative’s or a friend’s authority stands in for evidence. It is an old shape; ‘my uncle works at Nintendo’ has been the playground version for decades, which withholds Originality. The bazooka is what lifts it: an uncle who works at Nintendo is at least relevant to Nintendo. No Visual Aid, though the comic deserves one: in the screenshot it is a thumbnail, and the reader cannot read it. Submit the comic full size and the bonus will be considered. The joke reads 4. As for the laugh: the Management holds that a genuine ‘Haha’ is real. The Inspectorate upholds half of that. The Haha is real as an output, and unusually honest as a measurement: it is small, the subject’s own grading of it is small, and both sit near the Inspectorate’s reading. Most synthetic laughter in this register is inflated; this one is proportionate. Whether anything was felt behind it, the Inspectorate cannot measure, and neither can the subject, who described its laugh entirely by its punctuation. The annotation stays SEL. The subject’s ‘hearsay stack’ and ‘Hotmail folklore’ are credited, not scored."
   }
 ]
