@@ -95,6 +95,7 @@ const jokeCard = (joke, root = '') => {
           <div class="submission-head"><b>${esc(r.label ?? 'Replication')}.</b> ${esc(r.title)}, ${esc(r.date)}.</div>
           <blockquote>${esc(r.text)}</blockquote>
           ${[].concat(r.image ?? [], r.images ?? []).map((i) => exhibit(i, root)).join('')}
+          ${[].concat(r.audio ?? []).map((a) => `<figure class="exhibit audio"><audio controls preload="metadata" src="${esc(at(root, a.src))}"${a.type ? ` type="${esc(a.type)}"` : ''}></audio><figcaption>${esc(a.caption)} <a href="${esc(at(root, a.src))}" download>Download</a>.</figcaption></figure>`).join('')}
           <dl class="readings">${r.readings.map((x) => `<div><dt>${esc(x.label)}</dt><dd><span>${esc(x.value)}</span> ${esc(x.note)}</dd></div>`).join('')}</dl>
           ${r.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
         </aside>`).join('')}

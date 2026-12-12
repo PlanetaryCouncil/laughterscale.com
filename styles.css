@@ -557,3 +557,6 @@ blockquote {
   .lightbox { max-width: 100vw; max-height: 100vh; width: 100vw; border-radius: 0; }
 }
 blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: break-word; }
+
+/* Audio exhibits */
+.exhibit.audio audio { width: 100%; display: block; margin: 0.5rem 0; }

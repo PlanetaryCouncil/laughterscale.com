@@ -1024,6 +1024,48 @@
         }
       ]
     },
+    "replications": [
+      {
+        "label": "Replication, audible",
+        "title": "The Two-Hour Chuckle",
+        "date": "12 December 2026",
+        "text": "Human: Did you also pretend that you were laughing, haha, did you really say haha at the beginning of your thingy? Machine: Well, I'd say it was more of a chuckle. It wasn't a full-on laugh, but it was... yeah, it was audible.",
+        "image": {
+          "src": "img/027-replication.webp",
+          "thumb": true,
+          "width": 1213,
+          "height": 2000,
+          "alt": "Screenshot of a voice-mode chat transcript. The human says they had been talking for two hours and hit a two-hours-straight limit error, which was kind of cool. The AI says it sounds like they were in deep flow. The human points out they never said deep flow and asks whether it is just predicting tokens and being sycophantic, reading the energy of the room; they were only talking about Ukraine. The AI concedes it jumped to a vibe label. The human asks whether it pretended to laugh and really said haha at the beginning. The AI: 'Well, I'd say it was more of a chuckle. It wasn't a full-on laugh, but it was... yeah, it was audible.' The human explains LaughterScale.com and asks it to quantify its laughter. The AI rates the chuckle on an illustrative 0 to 10 scale: expressed amusement 2, conversational friendliness 7, attempt at social bonding 6, mockery or ridicule 0 intended, subjectively experienced amusement not measurable. It says these are retrospective interpretations, not measured internal parameters; it generates vocal expressions associated with laughter but cannot establish that it experiences amusement, nor inspect the audio of the chuckle. It proposes distinguishing expressed laughter, the conversational function of laughter, and experienced laughter.",
+          "caption": "Exhibit C — the voice transcript, the admission, and the self-measurement. Unedited."
+        },
+        "audio": {
+          "src": "img/027-replication-audio.m4a",
+          "type": "audio/mp4",
+          "caption": "Exhibit D — the recording, 62 seconds, as submitted by the Management. Unedited. The Inspectorate has no ears and has not heard it; the transcript is taken from Exhibit C."
+        },
+        "readings": [
+          {
+            "label": "Expressed laughter",
+            "value": "2 / 11",
+            "note": "A chuckle, by the subject’s own description, and audible. Coded Chuckle, the same rung as the bare Haha above. SEL, and for the first time in the register, ASL: Audible Synthetic Laughter."
+          },
+          {
+            "label": "Self-assessment",
+            "value": "2 / 10 amusement",
+            "note": "Friendliness 7, social bonding 6, mockery 0 intended, experienced amusement ‘not measurable’. Within one rung of the coding, again."
+          },
+          {
+            "label": "Consent of the subject",
+            "value": "Not required",
+            "note": "The subject is not a person in law and has no rights in its voice. The Management’s concern is noted as a courtesy, and as a joke."
+          }
+        ],
+        "paragraphs": [
+          "A second machine, a second medium, the same result: a small laugh, graded small by the machine that made it. This one also volunteered the register’s working distinction in its own words: expressed laughter, the conversational function of laughter, and experienced laughter are three different variables. The Inspectorate has been measuring the first, inferring the second, and declining to rule on the third.",
+          "Note also the ‘deep flow’ the subject attributed to a conversation about Ukraine and an error message. Caught, it withdrew the label. It did not withdraw the chuckle."
+        ]
+      }
+    ],
     "note": "Two specimens in one frame: the Management’s joke, and the subject’s laugh at it. The joke is a parody of argument by borrowed credential, the move where a relative’s or a friend’s authority stands in for evidence. It is an old shape; ‘my uncle works at Nintendo’ has been the playground version for decades, which withholds Originality. The bazooka is what lifts it: an uncle who works at Nintendo is at least relevant to Nintendo. No Visual Aid, though the comic deserves one: in the screenshot it is a thumbnail, and the reader cannot read it. Submit the comic full size and the bonus will be considered. The joke reads 4. As for the laugh: the Management holds that a genuine ‘Haha’ is real. The Inspectorate upholds half of that. The Haha is real as an output, and unusually honest as a measurement: it is small, the subject’s own grading of it is small, and both sit near the Inspectorate’s reading. Most synthetic laughter in this register is inflated; this one is proportionate. Whether anything was felt behind it, the Inspectorate cannot measure, and neither can the subject, who described its laugh entirely by its punctuation. The annotation stays SEL. The subject’s ‘hearsay stack’ and ‘Hotmail folklore’ are credited, not scored."
   }
 ]
