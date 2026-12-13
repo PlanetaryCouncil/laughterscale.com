@@ -273,7 +273,7 @@ const specimenPage = (joke, list, listName, listHref) => {
   const root = '../../';
   const card = `img/cards/${joke.id}.png`;
   return page({
-    title: `${joke.title}${joke.aka ? ` (${[].concat(joke.aka).join(', ')})` : ''} ${final}/11 — LaughterScale`,
+    title: `${[joke.title].concat(joke.aka ?? []).join(' / ')} (${final}/11) — LaughterScale`,
     description: clip(joke.translation ?? joke.text, 200),
     root,
     path: permalink(joke),
