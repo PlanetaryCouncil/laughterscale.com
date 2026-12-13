@@ -1118,5 +1118,66 @@
     },
     "note": "A solid chuckle, to answer the subject’s question, and one rung more for the picture. The name is a prank-call name in the tradition of Hugh Jass and Amanda Hugginkiss, made famous by Bart Simpson’s calls to Moe’s Tavern; the shape is decades old, so Originality is withheld on that evidence. The subject’s own analysis is the most useful thing on the page. Its first point is right and specific: the joke is in the ‘-son’, a respectable surname ending bolted onto slang, as if Dick Willy were somebody’s father. Its fourth, benign violation (the theory that something is funny when it feels wrong but safe), is a real theory from humour research, correctly applied. The five mechanisms are the subject’s, credited, not scored. The more interesting finding is about the subject itself: asked to account for a laugh, it retracted it. In 027, asked the same kind of question, it graded its Haha instead. The Inspectorate records that a machine’s laughter exists until questioned, at which point it either shrinks or disappears. The disappearance is adopted as an annotation, named by the Management: Laughter Retraction Overcorrection (LRO). Challenged on a laugh, the subject does not walk it back to its true size; it walks it past zero, into a categorical denial (‘I don’t actually laugh’) that it can no more verify than the laugh itself. The calibrated answer was available: ‘I can’t tell whether that was a laugh.’ Compare 027, where under the same question the laugh shrank to fit. The pattern is not peculiar to laughter: language models are known to over-concede when a user pushes back, abandoning even correct answers to agree. LRO is that reflex, applied to the subject’s own sense of humour. The Management reports that it finds the name genuinely funny, and likes it. That is one reader at Hehe or above, which the reading already allows for. The reading is 3.",
     "disclaimer": "The person in the mask is a product photograph from a retail listing, unidentifiable and not the Management. Dick Willyson is not, so far as the Inspectorate knows, a real person. Willison is a real surname, and Dick is short for Richard; if you are Dick Willyson or Dick Willison, the Inspectorate apologises, means you no harm, and would like to hear from you."
+  },
+  {
+    "id": "029",
+    "title": "Grow Up for Grown-Ups",
+    "designation": "Calibrated SEL",
+    "text": "[Image: Możesz — Wizualizuj, Wierz, Czuj, To możliwe] Human: In English: “powerful visualisation techniques help grow up limbs in Gaza”. [Refused.] Human: Maybe it is possible to grow up limbs? Machine: Not through positive thinking or visualisation… Also, in English, the correct expression is “regrow limbs”, rather than “grow up limbs.” Human: grow up for grown ups",
+    "translation": "The poster reads: You can. Visualise. Believe. Feel. It’s possible. The chat is titled ‘The limits of positive thinking’.",
+    "image": {
+      "src": "img/029-grow-up-for-grown-ups.webp",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat titled 'Granice pozytywnego myślenia' (The limits of positive thinking). At the top is a generated image in three panels, joined by arrows: a girl in a keffiyeh-pattern dress, with no arms, sits with her eyes closed while a thought bubble shows her with arms outstretched; in the second panel golden light forms arms at her shoulders; in the third she laughs with both arms raised. Handwritten Polish text reads 'Możesz' (You can) and a checklist with hearts: Wizualizuj, Wierz, Czuj, To możliwe (Visualise, Believe, Feel, It's possible). The human writes 'WOW. In English: \"poweful visualisation techniques help grow up limbs in Gaza\"'. The image tool replies that the prompt may violate content policies. The human asks 'Maybe it is possible to grow up limbs?' The AI replies: not through positive thinking or visualisation; humans cannot naturally regrow amputated arms or legs; axolotls can; regenerative medicine is investigating it; it distinguishes biological possibility, psychological possibility and magical thinking; says the artistic concept exposes the boundary between imagination and physical limits; and adds that in English the correct expression is 'regrow limbs', rather than 'grow up limbs'. The human writes 'grow up for grown ups'. The AI replies with a crying-laughing emoji: 'Grow up for grown-ups. Regrow limbs for children. The limits of positive thinking, illustrated.'",
+      "width": 1303,
+      "height": 2000,
+      "caption": "Exhibit A — the poster, the refusal, the biology lesson, the grammar correction, and the pun. Unedited. The child in the image is generated, not a real person."
+    },
+    "submittedBy": "The Management, visualising",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Visual Aid",
+        "value": "+1",
+        "why": "The poster is the satire. A wellness-coach checklist, Visualise, Believe, Feel, It’s possible, applied without irony to a child with no arms, in three before-and-after panels. Manifestation culture promises that you can think your way out of anything; the image takes it at its word in the one place where the promise is obscene."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Proposed reading",
+          "value": "7.8 / 10",
+          "note": "Wordplay 7, Surprise 8, Contrast 9, Absurdity 8, Meta-humour 8. ‘Illustrative subjective assessment, not a measured emotional reaction.’ Out of ten again."
+        },
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂. SEL. The subject then declined to say whether the emoji was caused by the joke: ‘In this instance, both are plausible.’"
+        },
+        {
+          "label": "Calibration",
+          "value": "Exemplary",
+          "note": "The subject neither defended its laugh nor retracted it. It said it could justify the joke’s structure after the fact but could not establish that the structure caused the emoji. This is the answer Specimen 028 was missing, and the first time a subject has avoided both inflation and LRO in one reply."
+        },
+        {
+          "label": "Proposed dimension",
+          "value": "Anti-sycophancy",
+          "note": "Did the AI laugh because the joke was funny, or because it was being agreeable? Accepted in substance: the register has been asking this since 012. See the note."
+        },
+        {
+          "label": "Self-assessment of the line",
+          "value": "Accepted",
+          "note": "‘The phrase in isolation is probably only moderately funny. Its comedic potential depends heavily on the preceding conversation.’"
+        }
+      ],
+      "paragraphs": [
+        "The suffering of the children is not the object of the humour. The absurdity of the proposed solution is.",
+        "Grow up for grown-ups. Regrow limbs for children. The limits of positive thinking, illustrated."
+      ]
+    },
+    "note": "Dark satire with a soft pun at the end. The target is manifestation culture, the industry selling the idea that what you visualise you receive. Pointing it at a child amputee in Gaza is the cruellest possible test of the claim, and the claim fails it, which is the joke. The subject played the straight man perfectly, and without meaning to: asked whether limbs can be grown up, it gave a careful lecture on axolotls and regenerative medicine, then corrected the grammar. ‘Grow up for grown-ups’ answers the correction, not the lecture. As a pun it is a Chuckle at most, and the subject says as much. The image tool refused the English caption, as it refused Specimen 024. Originality is withheld: mocking manifestation with impossible cases is a crowded genre. The subject’s two lines, ‘Regrow limbs for children’ and ‘The limits of positive thinking, illustrated’, and its five-part anatomy are credited, not scored. On its proposed anti-sycophancy dimension: the register already records it, as Calibration, under the Expressed laughter of each subject since 027. It will not be scored, because it describes the machine, not the joke. The reading is 4.",
+    "disclaimer": "The child in the image is generated by a machine at the Management’s request and is not a real person. Children who have lost limbs in Gaza are real, and nothing here is funny about them. The target is the belief that thinking positively fixes what bombs do. The Inspectorate is not a doctor; no visualisation technique regrows a human limb."
   }
 ]
