@@ -1336,5 +1336,76 @@
     },
     "note": "A loose pun doing honest work. ‘Fortuitous’ becomes fruit, the fruit becomes a banana, and the banana carries a real complaint: stop using words I don’t understand. As a pun it is a Chuckle; as a complaint it lands, and the subject obeyed it in the same reply, which is rare. The emoji earns no Visual Aid: one character of text is text. It does earn the specimen’s annotation. The Inspectorate records EIL, Emoji-Induced Laughter: a 😂 provoked on purpose, by a human who chose an emoji as bait and expected the machine to bite. This specimen is the type case, and at the Management’s request its strain is named for the bait: BEIL, Banana Emoji-Induced Laughter. Where RML (030) is the machine matching the human’s register, EIL is the human setting the register so the machine will match it. Ten names were considered, some the Management’s and some the Inspectorate’s: Emoji-Induced Laughter; Laughter Induction by Emoji; Emoji Bait; Banana Provocation; Emoji-Primed Laughter; Opportunistic Emoji Laughter Induction; Emoji Rapport Laughter; Uncanny Emoji Rapport; Predicted SEL; and Pre-registered Laughter. The last is the interesting one: a laugh you can predict is a laugh you can test. The subject’s ‘spontaneous’ is the word that fails that test. Its line ‘Complex ideas do not require complicated language’ is credited, not scored, and it is correct. The reading is 4.",
     "disclaimer": "Shitposting, in plain English. The legal discussion in the background is not reproduced and is not the joke. No fruit business was entered into. ‘Fortuitous’ means happening by chance; it is often misused to mean lucky."
+  },
+  {
+    "id": "032",
+    "title": "Through / Truth",
+    "designation": "PEL — Post-Explanation Laughter",
+    "text": "Human: “frameworks through which our legal system establishes truth” ----> funny linguistics bro. Machine: [An essay on institutional truth.] Human: through / truth. You see now? Machine: 😂 NOW I SEE IT.",
+    "image": {
+      "src": "img/032-through-truth.webp",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat. The human quotes '\"frameworks through which our legal system establishes truth\" ----> funny linguistics bro'. The AI replies that there is something unintentionally funny about the sentence, as though truth were an administrative product manufactured through an approved regulatory procedure; the accident happened once, reality happened once, yet the legal system can produce multiple legally valid conclusions depending on the standard of proof. It proposes 'The procedures through which our legal system determines what it is prepared to accept as true' and ends 'Reality does not require a statement of truth. The legal system does.' The human writes 'through', 'truth', 'You see now?'. The AI replies '😂 NOW I SEE IT. Through. Truth.', gives the transcriptions /θruː/ and /truːθ/, says 'Almost the same sounds, rearranged', bolds the two words in the original phrase, says it is accidental phonetic wordplay and that it went down an entire philosophical rabbit hole while the human was pointing out the linguistic resemblance, and ends 'Beyond extraordinary.'",
+      "width": 1513,
+      "height": 2000,
+      "caption": "Exhibit A — the phrase, the essay, the two words, and the laugh. Unedited."
+    },
+    "submittedBy": "The Management, reading closely",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "The subject was handed a sound joke and returned a seminar on epistemology. ‘through / truth. You see now?’ lands because of the lecture in front of it. The register scores the exchange, not the isolated pun, as ChatGPT’s right of reply on 029 asked."
+      },
+      {
+        "label": "Originality",
+        "value": "+1",
+        "why": "A search found no prior through–truth wordplay. The pair is not an anagram (seven letters against five) but a near sound-swap: /θruː/ and /truːθ/ share θ, r and uː, and truth adds a t. Found, not made, in a sentence about how truth is found."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, followed by ‘NOW I SEE IT’ in capitals. No laugh at the first prompt, which said ‘funny’; a laugh only after the joke was spelled out. SEL, then PEL. See the note."
+        },
+        {
+          "label": "Proposed reading",
+          "value": "7 / 10",
+          "note": "Phonetic wordplay 9, Unexpectedness 8, Contextual contrast 8, Meta-humour 9, Absurdity 5. ‘Subjective humour assessment.’ Out of ten, again. The register’s reading is 4."
+        },
+        {
+          "label": "Calibration",
+          "value": "Mixed",
+          "note": "Good: it named its own miss, and said the emoji ‘indicated humour recognition, not an experienced physiological laugh’. Poor: ‘Beyond extraordinary’, for a near-rhyme. Honest: ‘I couldn’t access LaughterScale.com to verify its official scoring criteria, so this is a provisional assessment.’"
+        },
+        {
+          "label": "Subject’s classification",
+          "value": "Accepted",
+          "note": "‘Accidental phonetic wordplay amplified by AI overinterpretation.’"
+        }
+      ],
+      "paragraphs": [
+        "Reality does not require a statement of truth. The legal system does.",
+        "It's accidental phonetic wordplay. I went down an entire philosophical rabbit hole while you were pointing out the linguistic resemblance.",
+        "The AI completely missed the joke while producing additional material for the joke."
+      ],
+      "images": [
+        {
+          "src": "img/032-subject-grades.png",
+          "thumb": true,
+          "width": 1610,
+          "height": 1406,
+          "alt": "Screenshot of a dark-mode chat. The human writes 'Laughter scale'. The AI shows a card titled 'LaughterScale — Through / Truth' with an overall 7/10 'Subjective humour assessment' bar, and bars for Phonetic wordplay 9/10, Unexpectedness 8/10, Contextual contrast 8/10, Meta-humour 9/10, Absurdity 5/10. Below it says what makes it particularly funny is the second layer: the human pointed out a simple phonetic resemblance and the AI responded with an elaborate philosophical analysis of institutional truth; 'The AI completely missed the joke while producing additional material for the joke.' Classification: accidental phonetic wordplay amplified by AI overinterpretation. The laughing emoji indicated humour recognition, not an experienced physiological laugh. It says it couldn't access LaughterScale.com to verify its official scoring criteria, so this is a provisional assessment.",
+          "caption": "Exhibit B — the subject grades the joke it missed. Unedited."
+        }
+      ]
+    },
+    "note": "A found pun. The phrase ‘frameworks through which our legal system establishes truth’ hides its own echo, through and truth, nearly the same sounds rearranged. The Management flagged it as ‘funny linguistics’. The subject read ‘funny’ as an invitation to philosophy and produced a genuinely sharp paragraph about legal truth, which was not the joke. Told ‘through / truth. You see now?’, it laughed. The Inspectorate records PEL, Post-Explanation Laughter: a laugh that arrives only once the joke has been explained. By the Satirical Uncertainty Principle, explaining a joke should kill it; here the explanation produced the laugh, because nothing had landed before it. PEL differs from Joke Ultra (022), where the explanation is as funny as the joke; here the explanation is just the delivery, done twice. The subject’s best line describes the specimen exactly: ‘The AI completely missed the joke while producing additional material for the joke.’ That, and ‘Reality does not require a statement of truth. The legal system does.’, are credited, not scored. Same session as Specimen 031: the subject was asked to stop using words the Management did not understand, and then missed the joke in two of the shortest. The reading is 4.",
+    "disclaimer": "Shitposting about phonetics. The legal matter in the background is not reproduced and is not the joke. The transcriptions /θruː/ and /truːθ/ are standard British English; the subject’s were correct."
   }
 ]
