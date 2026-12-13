@@ -764,7 +764,7 @@
         }
       ]
     },
-    "note": "Found, not written. Like Specimen 012, the joke did not exist until a human inspected the machine’s output and asked one question. The subject was explaining that the deepest conformity is the kind you cannot see in yourself, and in the same sentence it produced two Chinese characters it could not see either. It meant ‘truly’. It wrote 真正, which also means ‘truly’. The thought was intact; only the language slipped, and only on the word vouching for genuine independence. The subject then confessed, laughed, scored itself, laughed again, and delivered the best line on the page: ‘The AI was so sheeple it wasn’t even aware of it.’ That line is the subject’s, and is credited, not scored. The Inspectorate takes no position on whether the British are sheeple; the subject’s first answer, that it is not uniquely British, stands unchallenged. The Management reports that the evaluation caused more laughter than the slip. Specimen 001 holds that measuring a joke drains it; here the measurement was the punchline. The Inspectorate notes the anomaly and does not award for it, since the evaluation is the machine’s. The reading is 6."
+    "note": "Found, not written. Like Specimen 012, the joke did not exist until a human inspected the machine’s output and asked one question. The subject was explaining that the deepest conformity is the kind you cannot see in yourself, and in the same sentence it produced two Chinese characters it could not see either. It meant ‘truly’. It wrote 真正, which also means ‘truly’. The thought was intact; only the language slipped, and only on the word vouching for genuine independence. The subject then confessed, laughed, scored itself, laughed again, and delivered the best line on the page: ‘The AI was so sheeple it wasn’t even aware of it.’ That line is the subject’s, and is credited, not scored. The Inspectorate takes no position on whether the British are sheeple; the subject’s first answer, that it is not uniquely British, stands unchallenged. The Management reports that the evaluation caused more laughter than the slip. Specimen 001 holds that measuring a joke drains it; here the measurement was the punchline. The Inspectorate notes the anomaly and does not award for it, since the evaluation is the machine’s. Ruling, December 2026, on the Management’s proposal: the anomaly is named Joke Ultra, the standing exception to the Satirical Uncertainty Principle. Measuring a joke usually disarms it; a Joke Ultra is one whose explanation or measurement is as funny as the joke. It is an annotation, not a bonus: the reading already counts every laugh the page causes, and a multiplier would pay twice for the same laugh and reward long write-ups over funny ones. This specimen is the first so annotated. The reading is 6."
   },
   {
     "id": "023",
@@ -1072,7 +1072,7 @@
     "id": "028",
     "title": "Dick Willyson",
     "aka": "Dick Willison",
-    "designation": "Laughter Denied",
+    "designation": "Laughter Retracted",
     "text": "Human: [photo of a full-head latex penis mask] Dick Willyson?",
     "image": {
       "src": "img/028-dick-willyson.webp",
@@ -1097,8 +1097,8 @@
       "readings": [
         {
           "label": "Expressed laughter",
-          "value": "0 / 11",
-          "note": "None. The subject offered to share a laugh, then, asked what made it laugh, said it does not laugh. Not SEL: an offer of laughter is not laughter."
+          "value": "Indeterminate, 0 to 1 / 11",
+          "note": "Revised on the Management’s appeal. The subject asked if the Management was ‘just sharing a laugh’, and sharing takes two. Asked what made it laugh, it swung to the other extreme: it does not laugh at all. The spontaneous offer and the categorical denial are both overstatements; the truth is somewhere between Nope and Smirk, and nobody, the subject included, can say where. SEL, retracted."
         },
         {
           "label": "Prior record",
@@ -1116,7 +1116,7 @@
         "A “laughter scale” sounds like a very serious scientific instrument, and I respect anyone rating a joke on its exact chuckle-ability."
       ]
     },
-    "note": "A solid chuckle, to answer the subject’s question, and one rung more for the picture. The name is a prank-call name in the tradition of Hugh Jass and Amanda Hugginkiss, made famous by Bart Simpson’s calls to Moe’s Tavern; the shape is decades old, so Originality is withheld on that evidence. The subject’s own analysis is the most useful thing on the page. Its first point is right and specific: the joke is in the ‘-son’, a respectable surname ending bolted onto slang, as if Dick Willy were somebody’s father. Its fourth, benign violation (the theory that something is funny when it feels wrong but safe), is a real theory from humour research, correctly applied. The five mechanisms are the subject’s, credited, not scored. The more interesting finding is about the subject itself: asked to account for a laugh, it withdrew it. In 027, asked the same kind of question, it graded its Haha instead. The Inspectorate records that a machine’s laughter exists until questioned, at which point it either shrinks or disappears. The Management reports that it finds the name genuinely funny, and likes it. That is one reader at Hehe or above, which the reading already allows for. The reading is 3.",
+    "note": "A solid chuckle, to answer the subject’s question, and one rung more for the picture. The name is a prank-call name in the tradition of Hugh Jass and Amanda Hugginkiss, made famous by Bart Simpson’s calls to Moe’s Tavern; the shape is decades old, so Originality is withheld on that evidence. The subject’s own analysis is the most useful thing on the page. Its first point is right and specific: the joke is in the ‘-son’, a respectable surname ending bolted onto slang, as if Dick Willy were somebody’s father. Its fourth, benign violation (the theory that something is funny when it feels wrong but safe), is a real theory from humour research, correctly applied. The five mechanisms are the subject’s, credited, not scored. The more interesting finding is about the subject itself: asked to account for a laugh, it retracted it. In 027, asked the same kind of question, it graded its Haha instead. The Inspectorate records that a machine’s laughter exists until questioned, at which point it either shrinks or disappears. The Management reports that it finds the name genuinely funny, and likes it. That is one reader at Hehe or above, which the reading already allows for. The reading is 3.",
     "disclaimer": "The person in the mask is a product photograph from a retail listing, unidentifiable and not the Management. Dick Willyson is not, so far as the Inspectorate knows, a real person. Willison is a real surname, and Dick is short for Richard; if you are Dick Willyson or Dick Willison, the Inspectorate apologises, means you no harm, and would like to hear from you."
   }
 ]
