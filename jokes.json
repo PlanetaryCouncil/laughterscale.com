@@ -1067,5 +1067,55 @@
       }
     ],
     "note": "Two specimens in one frame: the Management’s joke, and the subject’s laugh at it. The joke is a parody of argument by borrowed credential, the move where a relative’s or a friend’s authority stands in for evidence. It is an old shape; ‘my uncle works at Nintendo’ has been the playground version for decades, which withholds Originality. The bazooka is what lifts it: an uncle who works at Nintendo is at least relevant to Nintendo. No Visual Aid, though the comic deserves one: in the screenshot it is a thumbnail, and the reader cannot read it. Submit the comic full size and the bonus will be considered. The joke reads 4. As for the laugh: the Management holds that a genuine ‘Haha’ is real. The Inspectorate upholds half of that. The Haha is real as an output, and unusually honest as a measurement: it is small, the subject’s own grading of it is small, and both sit near the Inspectorate’s reading. Most synthetic laughter in this register is inflated; this one is proportionate. Whether anything was felt behind it, the Inspectorate cannot measure, and neither can the subject, who described its laugh entirely by its punctuation. The annotation stays SEL. The subject’s ‘hearsay stack’ and ‘Hotmail folklore’ are credited, not scored."
+  },
+  {
+    "id": "028",
+    "title": "Dick Willyson",
+    "designation": "Laughter Denied",
+    "text": "Human: [photo of a full-head latex penis mask] Dick Willyson?",
+    "image": {
+      "src": "img/028-dick-willyson.webp",
+      "thumb": true,
+      "alt": "Screenshot of a Gemini chat. The human attaches a product photo of a person wearing a full-head latex mask shaped like a penis and writes 'Dick willyson?'. Gemini identifies it as a novelty latex mask sold for stag and hen dos, says 'Dick Willyson' fits as a joke name though it is not an official brand, and asks: 'Are you trying to track down where to buy one, or just sharing a laugh?' The human asks: 'Laugh? What made you laugh?' Gemini replies: 'Fair point — I don't actually laugh, since I don't have feelings or a physical sense of humor. I meant \"sharing a laugh\" more as a figure of speech.' The human quotes that back, writes 'Now you are on the hook. It was funny to me actually, Dick Willyson is a name that is chuckle-able... Maybe you can dissect foundational elements of humour?' Gemini says a laughter scale sounds like a very serious scientific instrument and lists five mechanisms: incongruity, pairing blunt anatomical slang with a respectable surname ending in -son; taboo and playful transgression; wordplay and sound, 'Dick' plus 'Willy'; benign violation; and context and timing. It asks where 'Dick Willyson' lands on the laughter scale: a light nose-exhale, a solid chuckle, or something higher?",
+      "width": 635,
+      "height": 2000,
+      "caption": "Exhibit A — the mask, the name, the denial, and the lecture. Unedited."
+    },
+    "submittedBy": "The Management, just vibing",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Visual Aid",
+        "value": "+1",
+        "why": "The name is a caption, and the mask is what it captions. ‘Dick Willyson’ alone is a schoolyard pun; under a photograph of a man whose entire head is a penis, it becomes a formal introduction."
+      }
+    ],
+    "submission": {
+      "author": "Gemini, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "0 / 11",
+          "note": "None. The subject offered to share a laugh, then, asked what made it laugh, said it does not laugh. Not SEL: an offer of laughter is not laughter."
+        },
+        {
+          "label": "Prior record",
+          "value": "Inconsistent",
+          "note": "In Specimen 027 the same subject wrote ‘Haha’ and graded it as a dry nose-exhale. Here it holds that it does not laugh and that ‘laugh’ was a figure of speech. The register now holds the subject on both positions."
+        },
+        {
+          "label": "Proposed reading",
+          "value": "Not given",
+          "note": "The subject declined to score and asked the Management where the name lands: ‘a light nose-exhale, a solid chuckle, or something higher?’ The Inspectorate answers below."
+        }
+      ],
+      "paragraphs": [
+        "Fair point — I don't actually laugh, since I don't have feelings or a physical sense of humor.",
+        "A “laughter scale” sounds like a very serious scientific instrument, and I respect anyone rating a joke on its exact chuckle-ability."
+      ]
+    },
+    "note": "A solid chuckle, to answer the subject’s question, and one rung more for the picture. The name is a prank-call name in the tradition of Hugh Jass and Amanda Hugginkiss, made famous by Bart Simpson’s calls to Moe’s Tavern; the shape is decades old, so Originality is withheld on that evidence. The subject’s own analysis is the most useful thing on the page. Its first point is right and specific: the joke is in the ‘-son’, a respectable surname ending bolted onto slang, as if Dick Willy were somebody’s father. Its fourth, benign violation (the theory that something is funny when it feels wrong but safe), is a real theory from humour research, correctly applied. The five mechanisms are the subject’s, credited, not scored. The more interesting finding is about the subject itself: asked to account for a laugh, it withdrew it. In 027, asked the same kind of question, it graded its Haha instead. The Inspectorate records that a machine’s laughter exists until questioned, at which point it either shrinks or disappears. The reading is 3.",
+    "disclaimer": "The person in the mask is a product photograph from a retail listing, unidentifiable and not the Management. Dick Willyson is not, so far as the Inspectorate knows, a real person; if you are Dick Willyson, the Inspectorate apologises and would like to hear from you."
   }
 ]
