@@ -561,3 +561,6 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 /* Audio exhibits */
 .exhibit.audio audio { width: 100%; display: block; margin: 0.5rem 0; }
 .aka { font-size: 0.85rem; margin-top: -0.25rem; }
+
+/* Language label on non-English specimens */
+.lang-tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 3px; padding: 0.05rem 0.4rem; margin-bottom: 0.4rem; opacity: 0.75; }

@@ -42,6 +42,8 @@ export function score(joke) {
 }
 
 // "thumb": true shows a cropped thumbnail; the link opens the full image (in the lightbox when JS runs).
+const LANGS = { pl: 'Polish · po polsku' };
+
 const exhibit = (img, root = '') => {
   if (!img) return '';
   const tag = `<img src="${esc(at(root, img.src))}" alt="${esc(img.alt)}" width="${esc(img.width)}" height="${esc(img.height)}" loading="lazy">`;
@@ -69,6 +71,7 @@ const jokeCard = (joke, root = '') => {
           ${joke.aka ? `<div class="aka dim">Also spelled ${[].concat(joke.aka).map(esc).join(', ')}</div>` : ''}
           <button class="share" type="button" data-share="${esc(SITE + '/' + permalink(joke))}" data-title="${esc(`${joke.title}: ${final}/11 on the LaughterScale`)}" aria-label="Share Specimen ${esc(joke.id)}">Share</button>
         </header>
+        ${joke.lang ? `<div class="lang-tag">${esc(LANGS[joke.lang] ?? joke.lang)}</div>` : ''}
         <blockquote${joke.lang ? ` lang="${esc(joke.lang)}"` : ''}>${esc(joke.text)}</blockquote>
         ${joke.translation ? `<p class="translation"><span class="dim">Translation.</span> ${esc(joke.translation)}</p>` : ''}
         ${exhibit(joke.image, root)}
