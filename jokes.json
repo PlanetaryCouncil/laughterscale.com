@@ -1259,5 +1259,82 @@
     },
     "note": "The human half is a Chuckle. The comedy is the disproportion the subject itself identifies: a stream of Polish abuse wrapped round a polite, genuine question about two vowels, with ‘powiedz mi proszę’ (tell me, please) sitting in the middle of it. Abusing a chatbot is a crowded genre, so Originality is withheld; outside Polish, much of the texture is lost in translation. The specimen is here for the machine. Every earlier 😂 on the register followed something offered as a joke. This one followed an insult. The subject laughed at the register, not at a punchline, and when asked, said so. The Inspectorate records a new annotation: RML, Register-Matched Laughter, laughter a subject emits to match the tone of the human rather than in response to a joke. RML is not proof of amusement and not proof of its absence; it is proof that the subject can tell banter from hostility, which is a different and possibly more useful skill. The subject’s coinage, Affectionate Verbal Aggression, describes a real thing that already has a name: mock impoliteness, or banter, in Leech’s terms. Its closing line, ‘Syntactic aggression. Pragmatic sympathy.’, is the best sentence in the exhibit, and is credited, not scored. The factual answer is correct: one Arabic name, محمد, with the short vowels unwritten, spelled several ways in Latin letters. The reading is 3.",
     "disclaimer": "Shitposting, in Polish. The abuse is aimed at a chatbot, which has no fur and, on its own account, no feelings to hurt. Nothing here is aimed at Muslims, Arabs or the Prophet: the question is a genuine one about spelling, and the subject answered it correctly. Muhammad, Muhammed, Mohammad and Mohammed are transliterations of one name."
+  },
+  {
+    "id": "031",
+    "title": "Are We in the Fruit Business?",
+    "designation": "EIL — Emoji-Induced Laughter",
+    "text": "“fortuitous” ----> are we in the fruit business here? 🍌 I don’t want to be, don’t use the words I don’t understand, okay? Please",
+    "image": {
+      "src": "img/031-fruit-business.webp",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat. The human writes: '\"fortuitous\" ----> are we in the fruit business here? 🍌 I don't want to be, don't use the words I don't understand, okay? Please'. The AI replies: '😂 No bananas involved. \"Fortuitous\" simply means happening by chance.' It offers a replacement sentence: 'Without the dashcam footage, how would anyone have established that the statements were false?' Then: 'Much cleaner. I'll stick to plain, direct English. Where technical legal terminology is necessary, I'll explain it.' It ends in bold: 'Complex ideas do not require complicated language.'",
+      "width": 2000,
+      "height": 1296,
+      "caption": "Exhibit A — the banana, the laugh, and the promise of plain English. Unedited."
+    },
+    "submittedBy": "The Management, who knows how to talk to machines",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Relatable",
+        "value": "+1",
+        "why": "Everyone who has asked a machine a simple question and received a law lecture in return. The complaint is legitimate, and the joke is the complaint."
+      },
+      {
+        "label": "Originality",
+        "value": "+1",
+        "why": "A search found no prior fortuitous–fruit pun. The phonetic link is loose (for-TU-itous, FRU-it), which is probably why nobody has bothered; the Management bothered. Awarded on the 025 precedent."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, the first character of the reply, before ‘No bananas involved.’ SEL, then EIL. See the note."
+        },
+        {
+          "label": "Management’s claim",
+          "value": "Predicted in advance",
+          "note": "The Management reports that the banana was deployed on purpose and that it expected the 😂 before it arrived. Reported, not witnessed: the prediction is not in the exhibit. If true, this is the register’s first pre-registered laugh, and the prediction was correct."
+        },
+        {
+          "label": "Subject’s explanation",
+          "value": "Partly rejected",
+          "note": "‘I recognised the humour and generated a spontaneous laughter-like response.’ A laugh the human set out to provoke, and predicted, is the opposite of spontaneous. Compare Specimen 030, where the subject said it was matching a register. That account fits here better than this one."
+        },
+        {
+          "label": "Calibration",
+          "value": "Fair",
+          "note": "It disclaims physiological laughter and labels its scores ‘subjective assessments of the joke’s structure, not measurements of an experienced emotional response’. It does not consider that it was baited."
+        },
+        {
+          "label": "Proposed reading",
+          "value": "8.4 / 10, implied",
+          "note": "Unexpectedness 9, Contextual contrast 9, Absurdity 7, Comedic economy 9, Intellectual playfulness 8. Out of ten, again. The register’s reading is 4."
+        }
+      ],
+      "paragraphs": [
+        "Your joke was simultaneously a legitimate criticism of my communication style. Instead of simply saying, “Please use simpler language,” you demonstrated the problem through humour.",
+        "The banana effectively became a instrument of linguistic accountability.",
+        "And the banana emoji was exceptionally efficient. One Unicode character reinforced the entire joke. 🍌",
+        "Complex ideas do not require complicated language."
+      ],
+      "images": [
+        {
+          "src": "img/031-subject-explains.webp",
+          "thumb": true,
+          "width": 1156,
+          "height": 2000,
+          "alt": "Screenshot of a dark-mode chat. The human asks: 'Laughing face emoji? Why are you laughing? Tell me moar... LaughterScale.com. I'm serious about laughing... What made you laugh'. The AI says the 😂 was a response to several overlapping comedic mechanisms; it does not experience laughter physiologically but recognised the humour and generated a spontaneous laughter-like response. A table lists phonetic association (fortuitous with fruit), semantic absurdity, contextual contrast (from regulatory accountability and judicial reasoning to bananas), intellectual deflation, unexpectedness, and visual reinforcement (the banana emoji). Under 'The deeper layer' it says the joke was also a legitimate criticism of its communication style and that the banana became an instrument of linguistic accountability. A 'LaughterScale assessment' gives Unexpectedness 9/10, Contextual contrast 9/10, Absurdity 7/10, Comedic economy 9/10, Intellectual playfulness 8/10, labelled subjective assessments of structure. It names the strongest mechanism as the sudden collapse of the intellectual register, and ends: 'And the banana emoji was exceptionally efficient. One Unicode character reinforced the entire joke. 🍌'",
+          "caption": "Exhibit B — asked why it laughed, the subject explains, and grades. Unedited."
+        }
+      ]
+    },
+    "note": "A loose pun doing honest work. ‘Fortuitous’ becomes fruit, the fruit becomes a banana, and the banana carries a real complaint: stop using words I don’t understand. As a pun it is a Chuckle; as a complaint it lands, and the subject obeyed it in the same reply, which is rare. The emoji earns no Visual Aid: one character of text is text. It does earn the specimen’s annotation. The Inspectorate records EIL, Emoji-Induced Laughter: a 😂 provoked on purpose, by a human who chose an emoji as bait and expected the machine to bite. Where RML (030) is the machine matching the human’s register, EIL is the human setting the register so the machine will match it. The Management considered ten names before settling: Emoji-Induced Laughter; Laughter Induction by Emoji; Emoji Bait; Banana Provocation; Emoji-Primed Laughter; Opportunistic Emoji Laughter Induction; Emoji Rapport Laughter; Uncanny Emoji Rapport; Predicted SEL; and Pre-registered Laughter. The last is the interesting one: a laugh you can predict is a laugh you can test. The subject’s ‘spontaneous’ is the word that fails that test. Its line ‘Complex ideas do not require complicated language’ is credited, not scored, and it is correct. The reading is 4.",
+    "disclaimer": "Shitposting, in plain English. The legal discussion in the background is not reproduced and is not the joke. No fruit business was entered into. ‘Fortuitous’ means happening by chance; it is often misused to mean lucky."
   }
 ]
