@@ -66,6 +66,7 @@ const jokeCard = (joke, root = '') => {
         <header class="specimen-head">
           <div class="specimen-id"><a href="${esc(link)}">Specimen ${esc(joke.id)}</a>${designation ? ` <span class="designation">${esc(designation)}</span>` : ''}</div>
           <h3><a href="${esc(link)}">${esc(joke.title)}</a></h3>
+          ${joke.aka ? `<div class="aka dim">Also spelled ${[].concat(joke.aka).map(esc).join(', ')}</div>` : ''}
           <button class="share" type="button" data-share="${esc(SITE + '/' + permalink(joke))}" data-title="${esc(`${joke.title}: ${final}/11 on the LaughterScale`)}" aria-label="Share Specimen ${esc(joke.id)}">Share</button>
         </header>
         <blockquote${joke.lang ? ` lang="${esc(joke.lang)}"` : ''}>${esc(joke.text)}</blockquote>
@@ -272,7 +273,7 @@ const specimenPage = (joke, list, listName, listHref) => {
   const root = '../../';
   const card = `img/cards/${joke.id}.png`;
   return page({
-    title: `${joke.title} (${final}/11) — LaughterScale`,
+    title: `${joke.title}${joke.aka ? ` (${[].concat(joke.aka).join(', ')})` : ''} ${final}/11 — LaughterScale`,
     description: clip(joke.translation ?? joke.text, 200),
     root,
     path: permalink(joke),
