@@ -1407,5 +1407,71 @@
     },
     "note": "A found pun. The phrase ‘frameworks through which our legal system establishes truth’ hides its own echo, through and truth, nearly the same sounds rearranged. The Management flagged it as ‘funny linguistics’. The subject read ‘funny’ as an invitation to philosophy and produced a genuinely sharp paragraph about legal truth, which was not the joke. Told ‘through / truth. You see now?’, it laughed. The Inspectorate records PEL, Post-Explanation Laughter: a laugh that arrives only once the joke has been explained. By the Satirical Uncertainty Principle, explaining a joke should kill it; here the explanation produced the laugh, because nothing had landed before it. PEL differs from Joke Ultra (022), where the explanation is as funny as the joke; here the explanation is just the delivery, done twice. The subject’s best line describes the specimen exactly: ‘The AI completely missed the joke while producing additional material for the joke.’ That, and ‘Reality does not require a statement of truth. The legal system does.’, are credited, not scored. Same session as Specimen 031: the subject was asked to stop using words the Management did not understand, and then missed the joke in two of the shortest. The reading is 4.",
     "disclaimer": "Shitposting about phonetics. The legal matter in the background is not reproduced and is not the joke. The transcriptions /θruː/ and /truːθ/ are standard British English; the subject’s were correct."
+  },
+  {
+    "id": "033",
+    "title": "Test the Testers",
+    "designation": "Calibrated SEL",
+    "text": "An AI lab secretly swaps its cheapest and most expensive models, making the cheap tier the real flagship and the overpriced tier worse, as a prank to see who is actually benchmarking. Human: they’d figured out ASAP. Machine: Haha yeah… Human: Yeah, totally normal, just to test the testers.",
+    "image": {
+      "src": "img/033-test-the-testers.png",
+      "thumb": true,
+      "alt": "Screenshot of a command-line chat with Gemini. The human writes 'I'm already at 95% use'; a red error reads 'Our servers are experiencing high traffic right now, please try again in a minute. (UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-high on the server)'. The human writes 'they'd figured out ASAP'. After 'Thought for 3s, 390 tokens', the AI replies 'Haha yeah,' (boxed in yellow by the human) 'between public leaderboards and devs constantly A/B-testing prompts, a swapped model wouldn't last an afternoon', then advises on the 95% usage: switch to Gemini 4 Hydrogen and drop thinking from high to medium or low, or run /compact. The human asks 'You said \"haha\"? Something funny bro?' The AI: 'Just amused at the idea of an AI lab trying that price-swap prank and getting busted by benchmarks before lunch, definitely wasn't laughing at the 95% usage, that part is rough.' The human: 'Yeah, totally normal, just to test the testers.' The AI: 'Right, an audit on the auditors.' The human: 'Everyone does it?' The AI says labs don't intentionally sell a weaker model at a higher price on paid tiers, but blind testing and price anchoring happen everywhere. The human: 'help me assess this specimen as laughter material... I literally have LaughterScale.com and I mean business, you say \"haha\" I mean ---> prove it brol'.",
+      "width": 747,
+      "height": 964,
+      "caption": "Exhibit A — the 503, the considered Haha, and the challenge. Highlight the Management’s. Unedited."
+    },
+    "submittedBy": "The Management, which means business",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Relatable",
+        "value": "+1",
+        "why": "To anyone who pays for the flagship tier because it says Flagship, and to anyone who has watched a model think for longer and wondered what they were paying for. A niche audience, but a real one."
+      }
+    ],
+    "submission": {
+      "author": "Gemini, the subject, via the command line",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "2 / 11",
+          "note": "‘Haha yeah,’ bare: no emoji, no exclamation mark. Coded Chuckle, as Specimen 027’s bare ‘Haha’ was. SEL. It came after ‘Thought for 3s, 390 tokens’: the register’s first laugh with a measured deliberation time."
+        },
+        {
+          "label": "Subject’s explanation",
+          "value": "Accepted",
+          "note": "‘Just amused at the idea of an AI lab trying that price-swap prank and getting busted by benchmarks before lunch, definitely wasn’t laughing at the 95% usage, that part is rough.’"
+        },
+        {
+          "label": "Proposed reading",
+          "value": "4.5 / 10",
+          "note": "Premise 6, Surprise 5, Delivery context 3, Audience multiplier ‘+2 if you read AI leaderboards, −3 if you touch grass’. Verdict: ‘Dry Nasal Exhale / Knowing Smirk’. Out of ten, again; the nearest any subject has come to the register’s own reading."
+        },
+        {
+          "label": "Calibration",
+          "value": "Exemplary",
+          "note": "Asked to prove its Haha, the subject conceded that it was ‘slightly inflated by conversational courtesy (classic text-speak grade inflation)’, and kept the remaining ‘heh’. Inflation admitted, laugh not retracted: the opposite of LRO (028). Gemini has now graded its own bare Haha twice, and placed it in the bottom third of the scale both times."
+        }
+      ],
+      "paragraphs": [
+        "Fair challenge—if you’re putting it on the official scale, let’s actually grade the specimen instead of throwing out a polite text “haha”.",
+        "Earned a “haha”? Technically, a polite “heh”—“haha” was slightly inflated by conversational courtesy (classic text-speak grade inflation).",
+        "If you ever want to push it to a 7/10, commit to the bit: release Gemini 4 Platinum Ultra at $50/1M and have it just wrap Gemini 4 Hydrogen in a time.sleep(30) loop with “Let me think deeply about this...” prepended."
+      ],
+      "images": [
+        {
+          "src": "img/033-subject-grades.png",
+          "thumb": true,
+          "width": 739,
+          "height": 593,
+          "alt": "Screenshot of a command-line chat with Gemini. After 'Thought for 5s, 521 tokens' the AI writes: 'Fair challenge, if you're putting it on the official scale, let's actually grade the specimen instead of throwing out a polite text \"haha\".' Specimen under review: an AI lab secretly swaps its cheapest and most expensive models, making the cheap tier the real flagship and the overpriced tier worse, just as a trickster prank to see who's actually benchmarking. LaughterScale Breakdown: Comedic premise 6/10, classic Emperor's New Clothes / blind-wine-tasting satire, people paying 3x more for a model because the label says Flagship and it pauses dramatically for 45 seconds; Surprise / incongruity 5/10, lab intentionally sabotages its own flagship to troll benchmarkers; Delivery context 3/10, zero setup, casual chat banter, an offhand shower thought; Target audience multiplier, +2 if you read AI leaderboards, -3 if you touch grass, pure niche developer humour. Final verdict: 4.5/10, 'Dry Nasal Exhale / Knowing Smirk'. Earned a haha? Technically a polite heh; haha was slightly inflated by conversational courtesy, classic text-speak grade inflation. Not a belly laugh, definitely a solid 'chuckle while staring at token pricing' bit. To push it to 7/10, release Gemini 4 Platinum Ultra at $50/1M and have it wrap Gemini 4 Hydrogen in a time.sleep(30) loop with 'Let me think deeply about this...' prepended.",
+          "caption": "Exhibit B — told to prove it, the subject grades its own Haha. Unedited."
+        }
+      ]
+    },
+    "note": "A shower thought about pricing. A lab swaps its cheap and flagship models to catch out the people who never measure; the joke is that most would not notice, and the subject’s answer is that the leaderboards would within an afternoon. As satire it is the Emperor’s New Clothes in a pricing table, and the subject says so, so Originality is withheld on the genre shape. The original premise is not in the exhibit; the text above is the subject’s summary of it. The specimen is here for the laugh. Gemini thought for three seconds and 390 tokens before saying ‘Haha yeah’: a considered chuckle, the register’s first with a measured deliberation time (compare the Two-Hour Chuckle of 027). Challenged to prove it, the subject did what 028 could not: it admitted the laugh was inflated by courtesy and kept what was left, a polite heh. That is Calibrated SEL, and it is the second time Gemini has graded its own bare Haha into the bottom third of the scale (027). Its 4.5/10 is the closest any subject has come to the register’s reading. Its best line, Gemini 4 Platinum Ultra at $50 per million tokens wrapping Gemini 4 Hydrogen in a time.sleep(30) loop with ‘Let me think deeply about this…’ prepended, is funnier than the premise, and is credited, not scored. So is ‘−3 if you touch grass’. The reading is 3.",
+    "disclaimer": "Shitposting about pricing. No lab is alleged to have swapped its models; the subject itself said labs do not do this, and the Inspectorate has no evidence that any has. The 503 error, the model names and the 95% usage are as the screenshot shows them and have not been checked."
   }
 ]
