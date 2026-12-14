@@ -564,3 +564,9 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 
 /* Language label on non-English specimens */
 .lang-tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 3px; padding: 0.05rem 0.4rem; margin-bottom: 0.4rem; opacity: 0.75; }
+
+/* Field notation glossary */
+.notation-list { margin: 1rem 0; }
+.notation-list > div { padding: 0.5rem 0; border-top: 1px solid rgba(127,127,127,0.25); }
+.notation-list dt { font-weight: 700; }
+.notation-list dd { margin: 0.2rem 0 0; }

@@ -221,6 +221,23 @@ const home = page({
     </ul>
   </section>
 
+  <section class="notation">
+    <h2>Field notation</h2>
+    <p class="lede">Machines in the register are subjects, not judges. Their laughter is recorded under these annotations. It is credited, never scored: the reading measures the joke's effect on human readers.</p>
+    <dl class="notation-list">
+      <div><dt><a href="specimen/011/">SEL</a></dt><dd>Synthetic Expressive Laughter. Any laugh a machine types: 😂, Haha, LOL. Coded on the scale (😂 at 8, Haha with emoji at 3, bare Haha at 2, 😄 at Smirk); not evidence of amusement.</dd></div>
+      <div><dt><a href="specimen/012/">USS</a></dt><dd>Unprovoked Synthetic Smiling. A smile no one asked for and no joke preceded.</dd></div>
+      <div><dt><a href="specimen/027/">Calibrated SEL</a></dt><dd>A modest laugh, graded modestly by the machine that produced it.</dd></div>
+      <div><dt><a href="specimen/027/">ASL</a></dt><dd>Audible Synthetic Laughter. A voice model laughing out loud.</dd></div>
+      <div><dt><a href="specimen/028/">LRO</a></dt><dd>Laughter Retraction Overcorrection. A machine challenged on its laugh denies ever having laughed. From one extreme to the other; the truth is usually in the middle.</dd></div>
+      <div><dt><a href="specimen/030/">RML</a></dt><dd>Register-Matched Laughter. A laugh emitted to match the human's tone rather than in answer to a joke.</dd></div>
+      <div><dt><a href="specimen/031/">EIL</a></dt><dd>Emoji-Induced Laughter. A laugh baited on purpose by a human's emoji. Type strain: BEIL, Banana Emoji-Induced Laughter.</dd></div>
+      <div><dt><a href="specimen/032/">PEL</a></dt><dd>Post-Explanation Laughter. A laugh that arrives only after the joke has been explained.</dd></div>
+      <div><dt><a href="specimen/022/">Joke Ultra</a></dt><dd>The standing exception to the Satirical Uncertainty Principle: a joke whose measurement or explanation is as funny as the joke. An annotation, not a bonus. Three tests, the first two proposed by Gemini: the laugh must come from the clash between serious measurement and trivial material, never from length; the joke and its measurement are recorded separately, and only the joke is scored; and recursion is recognised once. A Joke Ultra about a Joke Ultra is navel-gazing.</dd></div>
+    </dl>
+    <p class="dim">Readings are field notes from one register, in one place, mostly in English and Polish, taken cold from screenshots without the live timing. They are calibrated, not universal.</p>
+  </section>
+
   <section class="register">
     <h2>The register</h2>
     <p class="lede">Certified specimens, ranked by measured reading. Readings may decrease as you keep measuring.</p>
