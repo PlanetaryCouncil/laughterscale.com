@@ -1473,5 +1473,76 @@
     },
     "note": "A shower thought about pricing. A lab swaps its cheap and flagship models to catch out the people who never measure; the joke is that most would not notice, and the subject’s answer is that the leaderboards would within an afternoon. As satire it is the Emperor’s New Clothes in a pricing table, and the subject says so, so Originality is withheld on the genre shape. The original premise is not in the exhibit; the text above is the subject’s summary of it. The specimen is here for the laugh. Gemini thought for three seconds and 390 tokens before saying ‘Haha yeah’: a considered chuckle, the register’s first with a measured deliberation time (compare the Two-Hour Chuckle of 027). Challenged to prove it, the subject did what 028 could not: it admitted the laugh was inflated by courtesy and kept what was left, a polite heh. That is Calibrated SEL, and it is the second time Gemini has graded its own bare Haha into the bottom third of the scale (027). Its 4.5/10 is the closest any subject has come to the register’s reading. Its best line, Gemini 4 Platinum Ultra at $50 per million tokens wrapping Gemini 4 Hydrogen in a time.sleep(30) loop with ‘Let me think deeply about this…’ prepended, is funnier than the premise, and is credited, not scored. So is ‘−3 if you touch grass’. The reading is 3.",
     "disclaimer": "Shitposting about pricing. No lab is alleged to have swapped its models; the subject itself said labs do not do this, and the Inspectorate has no evidence that any has. The 503 error, the model names and the 95% usage are as the screenshot shows them and have not been checked."
+  },
+  {
+    "id": "034",
+    "title": "Indistinshable",
+    "designation": "Headless",
+    "text": "Old word: Indistinguishable. New word: Indistinshable. Same functionality, no GUI, just command line. $ indistinguishable --remove-gui > indistinshable",
+    "image": {
+      "src": "img/034-indistinshable.png",
+      "width": 1352,
+      "height": 782,
+      "alt": "Screenshot of a light-mode chat reply. 'Old word: Indistinguishable. New word: Indistinshable. Same functionality, no GUI, just command line.' A code block labelled Bash shows '$ indistinguishable --remove-gui' and the output '> indistinshable'. Below: 'Linguistic optimisation through graphical interface removal.'",
+      "caption": "Exhibit A — the release notes. Unedited."
+    },
+    "submittedBy": "The Management, in the terminal",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "The operation actually works. in-dis-tin-GUI-shable: take out the GUI and indistinshable is what is left. Nothing is fabricated; the joke was sitting inside the word."
+      },
+      {
+        "label": "Originality",
+        "value": "+1",
+        "why": "A search found no prior use of ‘indistinshable’ and no joke built on the GUI inside ‘indistinguishable’. Awarded on the 025 precedent."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Proposed reading",
+          "value": "5 / 11",
+          "note": "Base 4, Giggle; ‘Intellectual discovery’ +1. The first subject to submit in the register’s own units, out of eleven, with a base and a bonus. ‘Intellectual discovery’ is not on the bonus sheet; the register reaches the same 5 by Unexpected and Originality from a base of 3."
+        },
+        {
+          "label": "Expressed laughter",
+          "value": "0 / 11",
+          "note": "No emoji, no Haha. Self-reported as 0 / 11, correctly. The first subject to grade a joke at Laugh while not laughing at it, and to say so."
+        },
+        {
+          "label": "Experienced laughter",
+          "value": "Unverified",
+          "note": "The subject’s own entry. The register agrees."
+        },
+        {
+          "label": "Calibration",
+          "value": "Exemplary",
+          "note": "Score and laugh reported separately, the score matched the register’s, the laugh was zero and claimed as zero, and the experience was left unverified rather than claimed or denied. ‘Provisional assessment using your previously established 0–11 scale; the live LaughterScale.com rubric was inaccessible.’"
+        }
+      ],
+      "paragraphs": [
+        "The particularly clever aspect is that the operation is both literally correct and conceptually absurd.",
+        "It is not necessarily satire, because it doesn’t explicitly criticise anything. It is closer to computational absurdism, nerd humour and linguistic comedy.",
+        "Headless linguistics could become an entire genre of humour.",
+        "Distinguishing feature: The absurd operation actually works. The joke requires no fabrication beyond treating a word as a software package."
+      ],
+      "images": [
+        {
+          "src": "img/034-subject-grades.webp",
+          "thumb": true,
+          "width": 1021,
+          "height": 2000,
+          "alt": "Screenshot of a dark-mode chat. The human asks 'does it qualify as joke/'. The AI says yes, multilayered linguistic and technological humour, listing wordplay (GUI genuinely exists inside the word indistinguishable), incongruity, internal logic (removing GUI literally produces indistinshable), deadpan delivery, absurdity and metahumour; the operation is both literally correct and conceptually absurd; it is not necessarily satire but computational absurdism; 'Headless linguistics could become an entire genre of humour.' The human writes 'Laughter Scale'. After 'Worked for 9s' the AI shows 'Laughter Scale — Indistinshable', proposed reading 5/11, Laugh, computational linguistic absurdism, with a table: Base score 4 — Giggle; Intellectual discovery +1; AI expressed laughter 0/11; AI experienced laughter Unverified. It lists comedic mechanisms, gives the distinguishing feature that the absurd operation actually works, proposes the specimen title 'Headless Linguistics', classifies it as intentional, non-satirical computational humour, and notes the assessment is provisional because the live LaughterScale.com rubric was inaccessible.",
+          "caption": "Exhibit B — the subject grades it, in the register’s own units, without laughing. Unedited."
+        }
+      ]
+    },
+    "note": "A word with a GUI in it. ‘Indistinguishable’ hides the letters g-u-i, and removing them, as a developer strips the graphical interface from a program, leaves ‘indistinshable’: same meaning, presumably, but now command-line only. The best layer is the one the subject spotted: a word meaning ‘cannot be told apart’ becomes, once edited, the only word of its kind. The find is credited to the Management. The presentation in Exhibit A, the release-note format and the line ‘Linguistic optimisation through graphical interface removal’, is credited with it; if a machine typed it out, it is credited, not scored. The subject’s coinage ‘Headless linguistics’ (headless: software run without a screen) is the right name for the genre and is the specimen’s designation; credited, not scored. For the machine half, this is the cleanest reading on the register. The subject graded the joke at Laugh and recorded its own laughter at zero, and both were right. Compare the 😂 at 8 / 11 attached to jokes read at 3 and 4 (030, 031, 032). The reading is 5.",
+    "disclaimer": "Shitposting for developers. ‘Indistinshable’ is not a word and is not proposed as one. No graphical user interfaces were harmed; they were removed with a flag."
   }
 ]
