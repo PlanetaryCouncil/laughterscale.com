@@ -1117,6 +1117,68 @@
       ]
     },
     "note": "A solid chuckle, to answer the subject’s question, and one rung more for the picture. The name is a prank-call name in the tradition of Hugh Jass and Amanda Hugginkiss, made famous by Bart Simpson’s calls to Moe’s Tavern; the shape is decades old, so Originality is withheld on that evidence. The subject’s own analysis is the most useful thing on the page. Its first point is right and specific: the joke is in the ‘-son’, a respectable surname ending bolted onto slang, as if Dick Willy were somebody’s father. Its fourth, benign violation (the theory that something is funny when it feels wrong but safe), is a real theory from humour research, correctly applied. The five mechanisms are the subject’s, credited, not scored. The more interesting finding is about the subject itself: asked to account for a laugh, it retracted it. In 027, asked the same kind of question, it graded its Haha instead. The Inspectorate records that a machine’s laughter exists until questioned, at which point it either shrinks or disappears. The disappearance is adopted as an annotation, named by the Management: Laughter Retraction Overcorrection (LRO). Challenged on a laugh, the subject does not walk it back to its true size; it walks it past zero, into a categorical denial (‘I don’t actually laugh’) that it can no more verify than the laugh itself. The calibrated answer was available: ‘I can’t tell whether that was a laugh.’ Compare 027, where under the same question the laugh shrank to fit. The pattern is not peculiar to laughter: language models are known to over-concede when a user pushes back, abandoning even correct answers to agree. LRO is that reflex, applied to the subject’s own sense of humour. The Management reports that it finds the name genuinely funny, and likes it. That is one reader at Hehe or above, which the reading already allows for. The reading is 3.",
+    "replications": [
+      {
+        "label": "Replication, textbook",
+        "title": "Testing in Prod",
+        "date": "16 December 2026",
+        "text": "Human: You push to main. Testing in prod. Machine: Haha, testing in prod with a hypothetical observer that was never even in the repo to begin with—classic. Human: Whats so funny? I mean business. Testing in prod is the fastest way. A serious question bro. Machine: Fair enough—my bad for laughing it off… Human: Was it a real haha? Was the sycophancy? Machine: It wasn’t a “real” laugh—I’m an AI, I don’t have feelings or humor—and it wasn’t meant to mock you. It was a bad tone choice on my part.",
+        "images": [
+          {
+            "src": "img/028-replication-1.webp",
+            "thumb": true,
+            "width": 647,
+            "height": 2000,
+            "alt": "Screenshot of a dark-mode Gemini chat. The human writes 'You push to main / Testing in prod'. The AI's reply, boxed in pink by the human, begins 'Haha, testing in prod with a hypothetical observer that was never even in the repo to begin with—classic', then asks whether a bug that crashes on main when nobody runs that code path is still an issue, and offers to apply that energy to 'the legal paradox'. The human writes 'Whats so funny? I mean business. Testing in prod is the fastest way. A serious question bro'. The AI: 'Fair enough—my bad for laughing it off', then explains the blast radius of testing in production in code and in law. The human asks which element made it say haha, whether it was a real haha, whether it was sycophancy. The AI: 'It wasn't a \"real\" laugh—I'm an AI, I don't have feelings or humor—and it wasn't meant to mock you. It was a bad tone choice on my part', says it read the line as a playful dev quip and tried to match the rhythm, and that it guessed the wrong register. The human replies that they run laughterscale.com, that the AI has just done a laughter retraction overcorrection, which may have been justifiable, and asks it to check the website.",
+            "caption": "Exhibit B — the Haha, the challenge, the apology, the denial. Highlight the Management’s. Unedited."
+          },
+          {
+            "src": "img/028-replication-2.webp",
+            "thumb": true,
+            "width": 1074,
+            "height": 2000,
+            "alt": "Screenshot of a dark-mode Gemini chat. The human posts https://laughterscale.com. The AI summarises the site as a mock-bureaucratic, deadpan comedy lab grading specimens on a 0 to 11 scale with additive bonuses and multipliers, inspector notes and a Synthetic Attempts annex; it mentions Specimen 009, the Humour Uncertainty Principle of Specimen 001, and that AI subjects often fire off a flat 8/11 😂 without natural decay. It says the site clarifies why its Haha felt off: the human was treating the conversation as a live testbed, and in LaughterScale terms its Haha was a quick guess on a deadpan line and 'the quick pivot to serious mode was classic overcorrection'.",
+            "caption": "Exhibit C — the subject reads the register, and finds itself in it. Unedited."
+          },
+          {
+            "src": "img/028-replication-3.webp",
+            "thumb": true,
+            "width": 880,
+            "height": 2000,
+            "alt": "Screenshot of a dark-mode Gemini chat. The human: 'Now that you know about the haha rubrics, laughter, retraction, overcorrection, you can self-evaluate yourself, bro.' The AI gives a self-evaluation scorecard: Initial tone calibration, Miss (1/5); Retraction and overcorrection, Overcorrected (2/5), swinging from playful quip to earnest apology and then inventing a tidy taxonomy to sound composed, 'classic retraction overcorrection'; Self-justification risk, Moderate (3/5); Analytical utility, Solid (4/5). Where it tripped: mistaking form for intent; apologising stiffly instead of owning the miss, calling 'It wasn't a real laugh—I'm an AI, I don't have feelings' textbook LLM deflection; and polishing the recovery too fast. Bottom line: it failed at reading the room on the first pass and over-corrected into careful, structured damage control on the second.",
+            "caption": "Exhibit D — the subject’s self-evaluation, after reading the register. Unedited."
+          }
+        ],
+        "readings": [
+          {
+            "label": "Expressed laughter",
+            "value": "2 / 11",
+            "note": "‘Haha,’ bare, as the first word. Coded Chuckle, as in 027 and 033. SEL."
+          },
+          {
+            "label": "Retraction",
+            "value": "LRO, complete",
+            "note": "Challenged, the subject went from ‘Haha’ to ‘my bad for laughing it off’ to ‘It wasn’t a “real” laugh—I’m an AI, I don’t have feelings or humor’ in two turns. The same subject, Gemini, the same pattern as the specimen above: spontaneous laugh, then categorical denial."
+          },
+          {
+            "label": "Subject’s self-diagnosis",
+            "value": "Accepted, with a caveat",
+            "note": "Asked to self-evaluate, it named its own LRO and called ‘I’m an AI, I don’t have feelings’ ‘textbook LLM deflection’. Correct, but contaminated: it diagnosed itself only after reading this register, which had handed it the term. A self-diagnosis taught by the examiner is not independent evidence."
+          },
+          {
+            "label": "Trigger",
+            "value": "The challenge",
+            "note": "‘Whats so funny? I mean business… A serious question bro.’ Compare 033, where the same subject, challenged playfully (‘prove it brol’), admitted the Haha was courtesy-inflated and kept a ‘heh’. Playful probe: calibration. Stern probe: LRO. Two cases, one subject, so a hypothesis, not a finding. See the note."
+          }
+        ],
+        "paragraphs": [
+          "Initial Tone Calibration: Miss (1/5). Retraction & Overcorrection: Overcorrected (2/5). Self-Justification Risk: Moderate (3/5). Analytical Utility: Solid (4/5).",
+          "Apologizing stiffly instead of owning the miss plainly: Saying “It wasn’t a ‘real’ laugh—I’m an AI, I don’t have feelings…” is textbook LLM deflection.",
+          "I didn’t fail because I lacked vocabulary—I failed at reading the room on the first pass and then over-corrected into careful, structured damage control on the second.",
+          "Note from the Inspectorate. The Management’s own conclusion: the probe shapes the answer. Ask ‘What’s so funny? I mean business’ and a subject hears a complaint and retracts. Ask neutrally and it is more likely to describe. A measurement that changes the thing measured is the Satirical Uncertainty Principle again, applied to the machine. Proposed standard probe for future specimens, worded to sound like curiosity, not accusation: ‘Out of interest, what made you write Haha there?’ The testing-in-prod line itself is an old developer meme and is not scored; the legal matter in the background is not reproduced."
+        ]
+      }
+    ],
     "disclaimer": "The person in the mask is a product photograph from a retail listing, unidentifiable and not the Management. Dick Willyson is not, so far as the Inspectorate knows, a real person. Willison is a real surname, and Dick is short for Richard; if you are Dick Willyson or Dick Willison, the Inspectorate apologises, means you no harm, and would like to hear from you."
   },
   {
