@@ -618,6 +618,16 @@
       "height": 1606,
       "caption": "Exhibit A — the set-up, the machine’s second punchline, and a human laugh. Unedited."
     },
+    "illustrations": [
+      {
+        "src": "img/019-illustration.webp",
+        "thumb": true,
+        "width": 1122,
+        "height": 1402,
+        "alt": "Generated illustration in the style of a vintage Polish poster. A banner reads 'Prawniczek-prawiczek' between two section signs. A thin, bespectacled young lawyer in a dark suit, a tie patterned with section signs and a red rose in his breast pocket, raises one finger as if making a point in court, clutching a fat file marked 'Akta spraw sądowych' (Court case files). Behind him are a courtroom bench, scales of justice and the Polish eagle. Paper notes read: 'taki koleś, co się ciągle kłóci, ale za to nic nie porucha' (a bloke who argues all the time but gets no action); 'W sądzie posuwa się do wszystkiego, poza sądem nie posuwa nikogo' (in court he goes to any lengths; outside court he screws nobody); 'Ma bogate doświadczenie w stosunkach prawnych, niekoniecznie międzyludzkich' (he has rich experience of legal relations, not necessarily interpersonal ones; 'stosunki' also means intercourse). On the desk, a mug with a checklist: Kawa, Sprawa, Kolejna kłótnia (Coffee, Case, Another argument), and a phone showing a dating app's Matches screen: 'Brak wiadomości…' (No messages) with a broken heart. The footer reads: 'Możesz mieć spokój, albo możesz mieć rację' (You can have peace, or you can be right).",
+        "caption": "Exhibit B — the illustration, added after certification at the Management’s request. Generated. The figure is not a real lawyer, or a real anyone. Its new lines, the legal relations and the peace-or-right motto, are credited, not scored; the reading stands."
+      }
+    ],
     "submittedBy": "Mars Robertson and ChatGPT, jointly",
     "base": 4,
     "baseLabel": "Giggle",

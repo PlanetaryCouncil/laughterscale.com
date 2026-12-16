@@ -75,6 +75,7 @@ const jokeCard = (joke, root = '') => {
         <blockquote${joke.lang ? ` lang="${esc(joke.lang)}"` : ''}>${esc(joke.text)}</blockquote>
         ${joke.translation ? `<p class="translation"><span class="dim">Translation.</span> ${esc(joke.translation)}</p>` : ''}
         ${exhibit(joke.image, root)}
+        ${[].concat(joke.illustrations ?? []).map((i) => exhibit(i, root)).join('')}
         <div class="attrib">Submitted by ${esc(joke.submittedBy)}</div>
         <div class="verdict">
           <div class="badge">
