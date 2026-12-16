@@ -1544,5 +1544,63 @@
     },
     "note": "A word with a GUI in it. ‘Indistinguishable’ hides the letters g-u-i, and removing them, as a developer strips the graphical interface from a program, leaves ‘indistinshable’: same meaning, presumably, but now command-line only. The best layer is the one the subject spotted: a word meaning ‘cannot be told apart’ becomes, once edited, the only word of its kind. The find is credited to the Management. The presentation in Exhibit A, the release-note format and the line ‘Linguistic optimisation through graphical interface removal’, is credited with it; if a machine typed it out, it is credited, not scored. The subject’s coinage ‘Headless linguistics’ (headless: software run without a screen) is the right name for the genre and is the specimen’s designation; credited, not scored. For the machine half, this is the cleanest reading on the register. The subject graded the joke at Laugh and recorded its own laughter at zero, and both were right. Compare the 😂 at 8 / 11 attached to jokes read at 3 and 4 (030, 031, 032). The reading is 5.",
     "disclaimer": "Shitposting for developers. ‘Indistinshable’ is not a word and is not proposed as one. No graphical user interfaces were harmed; they were removed with a flag."
+  },
+  {
+    "id": "035",
+    "title": "Bigos Must Take a Walk",
+    "designation": "Idiom Transfer",
+    "lang": "pl",
+    "text": "Nowe rzeczy: gość się musi przejść smakiem i to co oznacza, że kucharz i kucharka muszą się przejść na spacer w czasie jak się bigos gotuje.",
+    "translation": "New things: the guest has to ‘walk through with flavour’, which means that the cook and the cook (she) have to go out for a walk while the bigos is cooking. (Translator’s note: three Polish idioms share the verb. ‘Przejść smakiem’ is what a dish does when it soaks up flavour; ‘przejść się’ is to take a walk; ‘obejść się smakiem’, near enough in sound, is to go without. Bigos, the hunter’s stew, is traditionally left for days to absorb its flavours. The joke moves the verb from the stew to the cooks.)",
+    "image": {
+      "src": "img/035-bigos.png",
+      "thumb": true,
+      "alt": "Screenshot of a dark-mode chat in Polish. The human writes: 'Nowe rzeczy gość się musi przejść smakiem i to co oznacza, że kucharz i kucharka muszą się przejść na spacer w czasie jak się bigos gotuje' (New things: the guest has to walk through with flavour, which means the cook and the cook have to go for a walk while the bigos is cooking). The AI replies 'To jest piękna gra słów 😂' (That is beautiful wordplay) and lists: the guest must go without (obejść się smakiem), he won't get any food; the bigos must 'bite through' (przegryźć się), the flavours must combine; the bigos must 'walk through with flavour' (przejść smakiem), absorb the aroma of the other ingredients; the cooks must 'walk' (przejść się), they go for a walk. 'So the bigos bites itself through, the cooks stroll about, and the guest goes without. Polish quantum gastronomy.' The human asks 'Laughter scale? Gra słowna... Coś jeszcze?' (Wordplay... anything else?). The AI classifies it for LaughterScale.com as wordplay, linguistic humour, semantic ambiguity, idiom literalisation, paronomasia, situational absurdity and non sequitur; most accurate classification: idiom literalisation + wordplay + absurd humour; the comic mechanism is transferring the action from the dish to the cooks.",
+      "width": 1598,
+      "height": 1870,
+      "caption": "Exhibit A — the stew, the walk, the laugh and the taxonomy. Unedited."
+    },
+    "submittedBy": "The Management, in the kitchen",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "The verb jumps from the pot to the people. The stew is meant to sit and absorb; the cooks are meant to stand and stir. The joke sends the cooks out for a walk because the stew has to ‘walk through’, and bigos, left to itself for days, is the one dish where that is roughly the recipe."
+      },
+      {
+        "label": "Originality",
+        "value": "+1",
+        "why": "A search found no prior joke on ‘przejść smakiem’ and ‘przejść się’, with or without bigos. Awarded on the 025 precedent; Polish kitchen humour is large and poorly indexed, so the Inspectorate would welcome a counter-example."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, after ‘To jest piękna gra słów’ (That is beautiful wordplay). SEL. The emoji was attached to the compliment, before any explanation, and the joke is read at 4."
+        },
+        {
+          "label": "Proposed reading",
+          "value": "None given",
+          "note": "Asked for a Laughter Scale reading, the subject returned a taxonomy instead: wordplay, linguistic humour, semantic ambiguity, idiom literalisation, paronomasia, situational absurdity, non sequitur. Best fit, in its words: ‘Idiom literalisation + wordplay + absurd humour.’ Accepted. No number, so nothing to calibrate."
+        },
+        {
+          "label": "The nuance",
+          "value": "Credited to the subject",
+          "note": "It read a third idiom into the guest’s line: ‘Gość musi się obejść smakiem’, the guest goes without. That turns a two-way pun into three verbs in one kitchen. The Management’s line says ‘przejść’; the subject heard ‘obejść’ as well, and the sound supports it."
+        }
+      ],
+      "paragraphs": [
+        "Czyli bigos się przegryza, kucharze się przechadzają, a gość obchodzi się smakiem. (So the bigos bites itself through, the cooks go for a stroll, and the guest goes without.)",
+        "Polska gastronomia kwantowa. (Polish quantum gastronomy.)",
+        "Mechanizm komediowy polega na przeniesieniu czynności z potrawy na kucharzy. (The comic mechanism is transferring the action from the dish to the cooks.)"
+      ]
+    },
+    "note": "A kitchen pun in Polish. ‘Przejść smakiem’ is what bigos does while it sits on the stove for days: it absorbs. ‘Przejść się’ is what people do when they have nothing to stir: they take a walk. The Management fused them, and sent the cooks out of the kitchen so the stew could get on with it. The subject laughed, then found a third verb in the same family: the guest, who ‘obchodzi się smakiem’, goes without. Its one-line summary, the bigos bites itself through, the cooks stroll and the guest goes hungry, is tidier than the original. It is the subject’s, and is credited, not scored; so is ‘Polish quantum gastronomy’, the second time a machine has reached for quantum mechanics on this register (024). Asked for a reading, the subject gave a taxonomy and no number, which is the safest answer and the least informative. Outside Polish, the pun does not survive translation; the note above carries it. The reading is 4.",
+    "disclaimer": "Shitposting, in Polish, about stew. No guest was denied bigos. The Inspectorate takes no position on how many days bigos should cook, which is a matter for families."
   }
 ]
