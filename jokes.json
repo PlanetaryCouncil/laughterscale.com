@@ -882,6 +882,7 @@
   },
   {
     "id": "025",
+    "related": [{ "id": "026", "label": "Callback" }],
     "title": "Slaughter and May…",
     "designation": "Truncated",
     "text": "Human: The name Slaughter and May sounds like someone was dictating a voice memo and it ended halfway through.",
@@ -940,6 +941,7 @@
   },
   {
     "id": "026",
+    "related": [{ "id": "025", "label": "Callback to" }],
     "title": "Fries & Mayo",
     "designation": "Callback",
     "text": "Human: Fries & Mayo",
