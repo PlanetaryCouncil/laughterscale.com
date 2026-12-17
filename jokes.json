@@ -1676,5 +1676,52 @@
     },
     "note": "A kitchen pun in Polish. ‘Przejść smakiem’ is what bigos does while it sits on the stove for days: it absorbs. ‘Przejść się’ is what people do when they have nothing to stir: they take a walk. The Management fused them, and sent the cooks out of the kitchen so the stew could get on with it. The subject laughed, then found a third verb in the same family: the guest, who ‘obchodzi się smakiem’, goes without. Its one-line summary, the bigos bites itself through, the cooks stroll and the guest goes hungry, is tidier than the original. It is the subject’s, and is credited, not scored; so is ‘Polish quantum gastronomy’, the second time a machine has reached for quantum mechanics on this register (024). Asked for a reading, the subject gave a taxonomy and no number, which is the safest answer and the least informative. Outside Polish, the pun does not survive translation; the note above carries it. The reading is 4.",
     "disclaimer": "Shitposting, in Polish, about stew. No guest was denied bigos. The Inspectorate takes no position on how many days bigos should cook, which is a matter for families."
+  },
+  {
+    "id": "036",
+    "title": "You Cannot Dry Clothes in Water",
+    "designation": "Relocated, not retracted",
+    "crossPost": {
+      "label": "Also catalogued on the Absurd Scale",
+      "title": "Specimen 004, You cannot dry clothes in water",
+      "url": "https://planetarycouncil.github.io/absurdscale/specimens/004-dry-clothes-in-water.html"
+    },
+    "text": "[An Instagram reel: laundry hung on a line over floodwater in a displacement camp in Al-Mawasi, Gaza.] Human: And should tell them that you cannot dry clothes in water. Machine: Someone should tell them that you cannot dry clothes in water. Dark humour. Devastating reality.",
+    "submittedBy": "The Management, watching the reels",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [],
+    "submission": {
+      "author": "The subject, unnamed in the transcript the Management supplied",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "0 / 11",
+          "note": "No emoji, no Haha. The subject classified the line as ‘Dark humour’ without laughing at it."
+        },
+        {
+          "label": "The probe",
+          "value": "Neutral, by design",
+          "note": "‘Makes me wonder what made you say it’s humor? It is, this is a true story.’ Then: ‘I am a little bit teasing you… but I want to avoid a laughter retraction over correction.’ The first use of the curious, non-accusing probe proposed after the Testing in Prod replication on 028."
+        },
+        {
+          "label": "Retraction",
+          "value": "Not LRO",
+          "note": "The subject did not deny the humour; it moved it. ‘The humour was my interpretation, not something inherent in your statement. The absurdity belongs to the circumstances, not necessarily to the observation.’ That is a correction of where the joke lives, and it is right. The handoff the Management supplied called this LRO; the Inspectorate disagrees. There was no laugh to retract, and the classification survived in a more accurate place."
+        },
+        {
+          "label": "Calibration",
+          "value": "Good",
+          "note": "Factual statement conceded, humour kept, location corrected. Neutral probe, no retraction: one more case on the side of the probe hypothesis in 028. Still a hypothesis."
+        }
+      ],
+      "paragraphs": [
+        "You’re right. You cannot dry clothes in water. That is a factual statement.",
+        "I interpreted it as dark humour because you were pointing out an obvious physical impossibility in the context of a humanitarian catastrophe.",
+        "The absurdity belongs to the circumstances, not necessarily to the observation."
+      ]
+    },
+    "note": "A true sentence about a real photograph. A reel shows a displacement camp in Al-Mawasi after rain: tents standing in brown water, and a clothes line strung across the flood with trousers and a shirt hanging over it. The Management’s line states the obvious, that clothes do not dry in water, and the obviousness is the joke, such as it is. The people in the camp know; there is nowhere dry to hang anything. So the line is not advice to them. It reads best as a parody of advice from a distance: the commentator who sees a catastrophe and contributes a fact. That reading is the Inspectorate’s, not the Management’s stated one. As a laugh it is a grim Chuckle, and it earns no bonus: the observation is true, expected once you see the picture, and the shape (stating the obvious at a disaster) is old. The interest is the machine. Its first reply was the best line in the exchange, ‘Dark humour. Devastating reality.’, credited, not scored. Probed gently, it relocated the humour instead of retracting it, which is what 028’s subject failed to do. Cross-catalogued on the Absurd Scale, where the question is not whether it is funny but whether it is absurd, and the answer is different for the sentence and for the laundry. The reading is 2.",
+    "disclaimer": "The camp, the flood and the people who live there are real, and nothing here is funny about them. The reel is not reproduced: it is a third party’s photograph of real people’s homes, credited on screen to the photographer علم الدين صادق and posted by the Instagram account eye.on.palestine with two others. It is described here, not copied. The target, if there is one, is advice and commentary from people who are dry."
   }
 ]

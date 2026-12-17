@@ -69,6 +69,7 @@ const jokeCard = (joke, root = '') => {
           <div class="specimen-id"><a href="${esc(link)}">Specimen ${esc(joke.id)}</a>${designation ? ` <span class="designation">${esc(designation)}</span>` : ''}</div>
           <h3><a href="${esc(link)}">${esc(joke.title)}</a></h3>
           ${joke.aka ? `<div class="aka dim">Also spelled ${[].concat(joke.aka).map(esc).join(', ')}</div>` : ''}
+          ${joke.crossPost ? `<div class="related">${esc(joke.crossPost.label)}: <a href="${esc(joke.crossPost.url)}" rel="noopener">${esc(joke.crossPost.title)}</a></div>` : ''}
           ${(joke.related ?? []).map((r) => { const t = jokes.find((x) => x.id === r.id); return t ? `<div class="related">${esc(r.label)}: <a href="${esc(at(root, permalink(t)))}">Specimen ${esc(t.id)}, ${esc(t.title)}</a></div>` : ''; }).join('')}
           <button class="share" type="button" data-share="${esc(SITE + '/' + permalink(joke))}" data-title="${esc(`${joke.title}: ${final}/11 on the LaughterScale`)}" aria-label="Share Specimen ${esc(joke.id)}">Share</button>
         </header>
