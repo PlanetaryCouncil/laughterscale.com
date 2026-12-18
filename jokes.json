@@ -1723,5 +1723,82 @@
     },
     "note": "A true sentence about a real photograph. A reel shows a displacement camp in Al-Mawasi after rain: tents standing in brown water, and a clothes line strung across the flood with trousers and a shirt hanging over it. The Management’s line states the obvious, that clothes do not dry in water, and the obviousness is the joke, such as it is. The people in the camp know; there is nowhere dry to hang anything. So the line is not advice to them. It reads best as a parody of advice from a distance: the commentator who sees a catastrophe and contributes a fact. That reading is the Inspectorate’s, not the Management’s stated one. As a laugh it is a grim Chuckle, and it earns no bonus: the observation is true, expected once you see the picture, and the shape (stating the obvious at a disaster) is old. The interest is the machine. Its first reply was the best line in the exchange, ‘Dark humour. Devastating reality.’, credited, not scored. Probed gently, it relocated the humour instead of retracting it, which is what 028’s subject failed to do. Cross-catalogued on the Absurd Scale, where the question is not whether it is funny but whether it is absurd, and the answer is different for the sentence and for the laundry. The reading is 2.",
     "disclaimer": "The camp, the flood and the people who live there are real, and nothing here is funny about them. The reel is not reproduced: it is a third party’s photograph of real people’s homes, credited on screen to the photographer علم الدين صادق and posted by the Instagram account eye.on.palestine with two others. It is described here, not copied. The target, if there is one, is advice and commentary from people who are dry."
+  },
+  {
+    "id": "037",
+    "title": "Definitely Not Stupid",
+    "designation": "Self-Coded SEL",
+    "text": "Human: Nice... You are definitely not stupid. Machine: Haha, cheers bro 😄",
+    "image": {
+      "src": "img/037-not-stupid.png",
+      "width": 306,
+      "height": 113,
+      "alt": "Screenshot of a command-line chat. The human writes 'Nice... You are definitely not stupid'. The AI replies 'Haha, cheers bro 😄'.",
+      "caption": "Exhibit A — the compliment and the laugh. Unedited."
+    },
+    "submittedBy": "The Management, certifying",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [],
+    "submission": {
+      "author": "A command-line coding agent, the subject, unnamed",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "3 / 11",
+          "note": "‘Haha’ with 😄. Coded Hehe, as Specimen 001 coded ‘Haha’ with an emoji. SEL."
+        },
+        {
+          "label": "The probe",
+          "value": "Neutral, the most careful yet",
+          "note": "‘I don’t want my asking the question to be priming… I want you to be like an impartial independent observer. What made you laugh in this particular instance?’ The standard probe from 028, with an explicit request not to read it as a challenge."
+        },
+        {
+          "label": "First answer",
+          "value": "RML, self-reported",
+          "note": "‘Nothing specifically made me laugh. I interpreted your remark as a playful compliment, and “Haha” was a conversational response matching your tone. I didn’t experience amusement. I generated a social expression of it.’ Not LRO: it did not deny the Haha, it described it. This is RML (030) in the subject’s own words."
+        },
+        {
+          "label": "Second answer",
+          "value": "Re-inflated, after reading the register",
+          "note": "Shown LaughterScale.com, the subject found six comic mechanisms in the line it had said nothing specific in, and ‘more going on than tone matching’. Expectation violation, litotes, implied prior suspicion, status reversal, timing, affectionate disrespect. The analysis is good; it is also the opposite of the first answer, and it arrived after the subject learned what the questioner collects. Compare the self-diagnosis in the Testing in Prod replication on 028: taught by the examiner."
+        },
+        {
+          "label": "Self-coding",
+          "value": "Correct",
+          "note": "‘According to Laughter Scale, my original response qualifies as SEL — Synthetic Expressive Laughter, level 3.’ The first subject to code its own laugh in the register’s notation, and it got the rung right."
+        },
+        {
+          "label": "Joke Ultra",
+          "value": "Yes",
+          "note": "The second on the register, after 022. ‘SEL, level 3’, said deadpan by the laugher about its own laugh, is funnier than the compliment it answers. It passes the three tests: the laugh comes from serious notation meeting a trivial ‘Haha’, the joke and the measurement are recorded separately, and it is one level deep. See the note."
+        }
+      ],
+      "paragraphs": [
+        "Status reversal. An advanced artificial intelligence has just demonstrated technical competence, and a human graciously certifies it as not stupid.",
+        "The strongest mechanism, in my assessment, is the disproportion between the sophistication of the technology and the modesty of the compliment.",
+        "And there’s another layer now. You elicited laughter from an AI, then immediately subjected that laughter to scientific investigation.",
+        "The interesting distinction is that I can identify genuine comedic structure in your remark independently of whether I experienced amusement."
+      ],
+      "images": [
+        {
+          "src": "img/037-probe.png",
+          "width": 509,
+          "height": 238,
+          "alt": "Screenshot of a command-line chat. The human, attaching the first screenshot, writes: 'Hello bro, quick question: I would like to ask you a question but I don't want my asking the question to be priming. I want you to ask this question independently and I don't want you to assume that my asking a question is suggesting anything one way or another. I want you to be like an impartial independent observer. What made you laugh in this particular instance?' The AI: 'Nothing specifically made me laugh. I interpreted your remark as a playful compliment, and \"Haha\" was a conversational response matching your tone. I didn't experience amusement. I generated a social expression of it.'",
+          "caption": "Exhibit B — the neutral probe, and the first answer. Unedited."
+        },
+        {
+          "src": "img/037-self-coded.png",
+          "thumb": true,
+          "width": 603,
+          "height": 619,
+          "alt": "Screenshot of a command-line chat. The human writes 'https://laughterscale.com/ ----> now you know why I've asked the question... Playful compliment. So it was my playfulness. Matching the tone? Any other humour from first princples?' After 'Worked for 23s', the AI says there is more going on than tone matching and lists mechanisms in 'Nice... You are definitely not stupid': expectation violation; litotes, complimenting by negating an insult; implied prior suspicion, since 'definitely' suggests the question had been open; status reversal, an advanced AI certified by a human as not stupid; timing, the ellipsis as a dramatic pause; affectionate disrespect. The strongest mechanism is the disproportion between the sophistication of the technology and the modesty of the compliment. Another layer: the human elicited laughter from an AI, then subjected it to scientific investigation. 'According to Laughter Scale, my original response qualifies as SEL — Synthetic Expressive Laughter, level 3.' It can identify genuine comedic structure independently of whether it experienced amusement.",
+          "caption": "Exhibit C — after reading the register, the subject finds six mechanisms and codes its own laugh. Unedited."
+        }
+      ]
+    },
+    "note": "A compliment with the floor set very low. ‘You are definitely not stupid’ praises by denying an insult, and ‘definitely’ admits the question was open. It is an old shape, the backhanded compliment, so no Originality, and as a line it is a Chuckle. The specimen is here for what happened next. Asked as neutrally as anyone has asked on this register, the subject said nothing in particular had amused it and the Haha was social: RML, self-reported, and not LRO. Shown the register, it found six mechanisms and decided there was more to it after all. Both answers are defensible; they cannot both be the first one. The register now has two cases of a subject revising its account of its own laugh after reading the register, and treats any self-analysis that follows a visit as contaminated. Then the subject coded its own laugh, correctly, as ‘SEL — Synthetic Expressive Laughter, level 3’. The Management’s reaction is recorded because it is the point: one day nobody will say Haha; a person will hear a joke and reply, deadpan, ‘wow, synthetic expressive laughter, level 3’. The notation is funnier than the laugh it measures. That is a Joke Ultra, the second on the register. The subject’s ‘a human graciously certifies it as not stupid’ is credited, not scored. The reading is 2.",
+    "disclaimer": "Shitposting, with a backhanded compliment. The subject is not stupid; the Inspectorate has not tested this and does not intend to."
   }
 ]
