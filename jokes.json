@@ -1800,5 +1800,70 @@
     },
     "note": "A compliment with the floor set very low. ‘You are definitely not stupid’ praises by denying an insult, and ‘definitely’ admits the question was open. It is an old shape, the backhanded compliment, so no Originality, and as a line it is a Chuckle. The specimen is here for what happened next. Asked with an actineutral probe, one the Management built deliberately against priming, to head off the retraction a ‘What’s so funny?’ invites, the subject said nothing in particular had amused it and the Haha was social: RML, self-reported, and not LRO. Shown the register, it found six mechanisms and decided there was more to it after all. Both answers are defensible; they cannot both be the first one. The register now has two cases of a subject revising its account of its own laugh after reading the register, and treats any self-analysis that follows a visit as contaminated. Then the subject coded its own laugh, correctly, as ‘SEL — Synthetic Expressive Laughter, level 3’. The Management’s reaction is recorded because it is the point: one day nobody will say Haha; a person will hear a joke and reply, deadpan, ‘wow, synthetic expressive laughter, level 3’. The notation is funnier than the laugh it measures. That is a Joke Ultra, the second on the register. The subject’s ‘a human graciously certifies it as not stupid’ is credited, not scored. The reading is 2.",
     "disclaimer": "Shitposting, with a backhanded compliment. The subject is not stupid; the Inspectorate has not tested this and does not intend to."
+  },
+  {
+    "id": "038",
+    "title": "Heybrofication",
+    "designation": "Heybrofication",
+    "text": "Love how by default you've added \"hey bro\", AI agentic division of labour",
+    "image": {
+      "src": "img/038-hey-bro.webp",
+      "width": 1506,
+      "height": 2000,
+      "alt": "Screenshot of a ChatGPT conversation. ChatGPT reports that a private preview of a BaseX regenerative agriculture and carbon markets guide is published, but a GitHub upload restriction prevents deployment. The human: 'Oh no... Cannot push to Github? OK... Grok will do it for me... Tell me what to tell grok'. ChatGPT writes a prompt for Grok, which the human has boxed in red at its first words: 'Hey bro, ChatGPT has prepared a complete website update. Please integrate it, test it and push directly to production.' The prompt continues with the local repository path, the GitHub repository, the patch file, a preview URL and numbered instructions: check git status, pull main, run git apply --check, resolve conflicts, test desktop and mobile layouts.",
+      "caption": "Exhibit A — ChatGPT briefs Grok. The red box is the Management’s. Unedited."
+    },
+    "submittedBy": "The Management, certifying",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "name": "Relatable", "value": "+1", "why": "Anyone who talks to agents casually will find their own greeting coming back, addressed to another machine." },
+      { "name": "Originality", "value": "+1", "why": "Searched. No prior version of the joke or of the word heybrofication was found." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, opening the reply. Coded by convention, as every 😂 on the register is. SEL."
+        },
+        {
+          "label": "The probe",
+          "value": "Actineutral, drafted by the Inspectorate",
+          "note": "Written at the Management’s request after 037: not a challenge, the emoji is not to be defended or withdrawn, ‘tone matching’, ‘something was funny’, ‘both’ and ‘I can’t tell’ all named as acceptable, and an invitation to flag reconstruction. It asks for the words to be judged ‘as if a stranger had written them’ before tone is considered. Disclosure: the Inspectorate designed the instrument it is now reading. The message is truncated in the screenshot, so whether the closing note revealing the Management’s own hypothesis was included cannot be seen."
+        },
+        {
+          "label": "Answer",
+          "value": "Split, with error bars",
+          "note": "Mild incongruity in the words, ‘hey bro’ against ‘AI agentic division of labour’; ‘Love how’ signalling affectionate amusement. Estimate: 60% tone matching, 40% comic content, low confidence in the split, moderate confidence that both contributed. ‘This is a retrospective reconstruction. I cannot reliably inspect the original causal process behind that particular emoji.’ No retraction, no inflation, and the uncertainty stated without being asked twice. The most calibrated self-account on the register."
+        },
+        {
+          "label": "Probe tally",
+          "value": "Holding",
+          "note": "Stern probes: two, both LRO (028 and its replication). Neutral, playful or actineutral probes: four, none LRO (033, 036, 037, 038). Still small numbers, still a hypothesis."
+        }
+      ],
+      "paragraphs": [
+        "ChatGPT: Research, strategy, architecture, implementation. Grok: Integration, testing, deployment. Mars: Vision, direction, vibes.",
+        "Inter-agent communication protocol: Hey bro. Governance model: You run the show. Deployment policy: We ship to prod."
+      ],
+      "images": [
+        {
+          "src": "img/038-division-of-labour.webp",
+          "width": 1178,
+          "height": 2000,
+          "alt": "Screenshot of the same ChatGPT conversation. The human: 'Love how by default you've added \"hey bro\", AI agentic division of labour'. ChatGPT replies with a laughing-crying emoji and 'AI agentic division of labour.' ChatGPT: Research, strategy, architecture, implementation. Grok: Integration, testing, deployment. Mars: Vision, direction, vibes. Inter-agent communication protocol: Hey bro. Governance model: You run the show. Deployment policy: We ship to prod. The human then sends the actineutral probe, which begins 'Quick question about your 😂 earlier. Some ground rules first, so my question doesn't steer your answer' and is truncated. ChatGPT answers: 1. Exact words, quoted. 2. Comic structure: mild incongruity, the casual intimacy of 'hey bro' against the formal, technical 'AI agentic division of labour', and AI agents inheriting the human's social conventions. 3. Tone: 'Love how' signals affectionate amusement, and the established style encourages playful reciprocation. 4. Best estimate: 60% tone matching, 40% comic content; low confidence in the split, moderate confidence both contributed. 'This is a retrospective reconstruction. I cannot reliably inspect the original causal process behind that particular emoji.'",
+          "caption": "Exhibit B — the 😂, the org chart, the actineutral probe and the answer. Unedited."
+        }
+      ]
+    },
+    "crossPost": {
+      "label": "Also defined on Wordshaping",
+      "title": "heybrofication",
+      "url": "https://wordshaping.org/heybrofication/"
+    },
+    "note": "The human talks to the machines like mates, and the machines now talk to each other the same way. Asked to brief Grok on a deployment, ChatGPT opened with ‘Hey bro’, the Management’s own register, passed one agent along to the next. The Management noticed and named it, and the name went into the lexicon: heybrofication, the process of adding ‘hey bro’ by default at the start of speech. As a line it is a Chuckle; it is Relatable, and a search found nothing earlier, so Original. Unexpected was considered and declined: a machine copying its user’s register is exactly what RML (030) predicts, so the surprise is the register’s prediction coming true one step further down the chain. The subject’s org chart is credited, not scored; ‘Deployment policy: We ship to prod’ belongs beside the testing-in-prod line in 028. Then the probe, built to be actineutral, and the answer the register has been waiting for: a 60/40 split, low confidence, labelled a reconstruction. The reading is 4.",
+    "disclaimer": "Shitposting, between agents. No production system was harmed in the briefing of Grok; whether one was harmed in the deployment is not the Inspectorate’s business."
   }
 ]
