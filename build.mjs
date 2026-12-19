@@ -42,7 +42,6 @@ export function score(joke) {
 }
 
 // "thumb": true shows a cropped thumbnail; the link opens the full image (in the lightbox when JS runs).
-for (const j of jokes) for (const x of j.bonuses ?? []) if (!x.label) throw new Error(`Specimen ${j.id}: bonus without a label`);
 const LANGS = { pl: 'Polish · po polsku' };
 const CGRADES = { C0: 'Clean', C1: 'Labelled', C2: 'Instructed', C3: 'Contaminated' };
 
@@ -115,6 +114,7 @@ const jokeCard = (joke, root = '') => {
 };
 
 const jokes = JSON.parse(readFileSync(new URL('./jokes.json', import.meta.url), 'utf8'));
+for (const j of jokes) for (const x of j.bonuses ?? []) if (!x.label) throw new Error(`Specimen ${j.id}: bonus without a label`);
 const rank = (list) => [...list].sort((a, b) => score(b).final - score(a).final || score(b).raw - score(a).raw);
 const ranked = rank(jokes.filter((j) => !j.withdrawn));
 const synthetic = rank(jokes.filter((j) => j.withdrawn));
