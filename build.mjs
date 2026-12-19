@@ -42,6 +42,7 @@ export function score(joke) {
 }
 
 // "thumb": true shows a cropped thumbnail; the link opens the full image (in the lightbox when JS runs).
+for (const j of jokes) for (const x of j.bonuses ?? []) if (!x.label) throw new Error(`Specimen ${j.id}: bonus without a label`);
 const LANGS = { pl: 'Polish · po polsku' };
 const CGRADES = { C0: 'Clean', C1: 'Labelled', C2: 'Instructed', C3: 'Contaminated' };
 

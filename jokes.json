@@ -1819,8 +1819,8 @@
     "base": 2,
     "baseLabel": "Chuckle",
     "bonuses": [
-      { "name": "Relatable", "value": "+1", "why": "Anyone who talks to agents casually will find their own greeting coming back, addressed to another machine." },
-      { "name": "Originality", "value": "+1", "why": "Searched. No prior version of the joke or of the word heybrofication was found." }
+      { "label": "Relatable", "value": "+1", "why": "Anyone who talks to agents casually will find their own greeting coming back, addressed to another machine." },
+      { "label": "Originality", "value": "+1", "why": "Searched. No prior version of the joke or of the word heybrofication was found." }
     ],
     "submission": {
       "author": "ChatGPT, the subject",
@@ -1884,8 +1884,8 @@
     "base": 1,
     "baseLabel": "Smirk",
     "bonuses": [
-      { "name": "Relatable", "value": "+1", "why": "Everyone who has pulled a cracker has read this slip, groaned, and read it out anyway." },
-      { "name": "Unexpected", "value": "+1", "why": "The Management’s observation, not the cracker’s: the environmental notice is the longest thing on the slip. 25 words of commitment to 8 words of joke, a ratio of about 3 to 1 (by characters, 157 to 45)." }
+      { "label": "Relatable", "value": "+1", "why": "Everyone who has pulled a cracker has read this slip, groaned, and read it out anyway." },
+      { "label": "Unexpected", "value": "+1", "why": "The Management’s observation, not the cracker’s: the environmental notice is the longest thing on the slip. 25 words of commitment to 8 words of joke, a ratio of about 3 to 1 (by characters, 157 to 45)." }
     ],
     "submission": {
       "author": "The Management, reading the small print",
@@ -1942,7 +1942,7 @@
     "base": 2,
     "baseLabel": "Chuckle",
     "bonuses": [
-      { "name": "Unexpected", "value": "+1", "why": "A serious conversation about protecting yourself from AI, answered with the two job titles least likely to be automated." }
+      { "label": "Unexpected", "value": "+1", "why": "A serious conversation about protecting yourself from AI, answered with the two job titles least likely to be automated." }
     ],
     "submission": {
       "author": "ChatGPT, the subject, reported as GPT 6.3 by the Management",
@@ -2018,7 +2018,7 @@
     "base": 2,
     "baseLabel": "Chuckle",
     "bonuses": [
-      { "name": "Relatable", "value": "+1", "why": "Anyone who has lived through a wall from a sound system." }
+      { "label": "Relatable", "value": "+1", "why": "Anyone who has lived through a wall from a sound system." }
     ],
     "submission": {
       "author": "ChatGPT, the subject, asked to judge",
