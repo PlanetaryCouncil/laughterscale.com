@@ -581,3 +581,6 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 .probe .copy { font: inherit; font-size: 0.75rem; padding: 0.2rem 0.6rem; border: 1px solid currentColor; border-radius: 4px; background: transparent; color: inherit; cursor: pointer; }
 .probe-rules li { margin: 0.4rem 0; }
 .probe-link { margin: 0.5rem 0 1rem; }
+
+.contamination { font-size: 0.85rem; margin: 0.6rem 0; padding: 0.5rem 0.7rem; border-left: 3px solid rgba(127,127,127,0.5); }
+.contamination .c-grade { font-weight: 700; margin-right: 0.3rem; }

@@ -1728,6 +1728,7 @@
     "id": "037",
     "title": "Definitely Not Stupid",
     "designation": "Self-Coded SEL",
+    "contamination": {"grade": "C3", "note": "The laugh followed an unlabelled compliment, C0. The first account answered an actineutral probe, C0. The second came after the subject had read the register, C3."},
     "text": "Human: Nice... You are definitely not stupid. Machine: Haha, cheers bro 😄",
     "image": {
       "src": "img/037-not-stupid.png",
@@ -1805,6 +1806,7 @@
     "id": "038",
     "title": "Heybrofication",
     "designation": "Heybrofication",
+    "contamination": {"grade": "C1", "note": "‘Love how…’ set an amused tone before the 😂, C1. The probe was actineutral; whether the Management’s hypothesis was pasted with it cannot be seen."},
     "text": "Love how by default you've added \"hey bro\", AI agentic division of labour",
     "image": {
       "src": "img/038-hey-bro.webp",
@@ -1925,6 +1927,7 @@
     "id": "040",
     "title": "AI-Resilient Job Title",
     "designation": "Recursion, capped",
+    "contamination": {"grade": "C3", "note": "The Management called the line funny before the 😂, C1. The subject then read the Inspectorate’s probe design and coding before answering, C3."},
     "lang": "pl",
     "text": "Słuchaj, ja jestem dziwką i masażystą. Nie tłumacz mi, że muszę się dostosować do AI.",
     "translation": "Listen, I’m a whore and a masseur. Don’t lecture me that I have to adapt to AI. (Translator’s note: ‘dziwka’ is the vulgar word, not the polite one; ‘masażysta’ is a masseur. ‘Nie tłumacz mi’ means ‘don’t explain to me’, here in the sense of ‘don’t lecture me’. The speaker is a persona.)",
@@ -2000,6 +2003,7 @@
     "id": "041",
     "title": "Nice Neighbours",
     "designation": "Judge Mode",
+    "contamination": {"grade": "C2", "note": "The 😂 followed an unlabelled joke, C0. The subject was then asked to score it on the register’s scale, so its reading was given with the rubric in hand, C2."},
     "lang": "pl",
     "text": "Ne mamy, ne mamy fajnych sąsiadów, puszczają muzykę tak głośno, że sami sobie możemy posłuchać.",
     "translation": "Oh we have, we have such nice neighbours, they play music so loud that we can listen to it ourselves. (Translator’s note: ‘Ne mamy’ is dictation for ‘No mamy’, the Polish ‘oh, we certainly have’. ‘Sami sobie możemy posłuchać’, we can listen to it ourselves, presents the noise as something shared with you.)",

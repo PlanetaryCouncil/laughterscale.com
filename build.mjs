@@ -43,6 +43,7 @@ export function score(joke) {
 
 // "thumb": true shows a cropped thumbnail; the link opens the full image (in the lightbox when JS runs).
 const LANGS = { pl: 'Polish · po polsku' };
+const CGRADES = { C0: 'Clean', C1: 'Labelled', C2: 'Instructed', C3: 'Contaminated' };
 
 const exhibit = (img, root = '') => {
   if (!img) return '';
@@ -91,6 +92,7 @@ const jokeCard = (joke, root = '') => {
             ${joke.withdrawn ? '<div class="ceiling">Original reading, self-assessed by the machine that wrote the joke. Not certified.</div>' : ''}
           </div>
         </div>
+        ${joke.contamination ? `<div class="contamination"><a class="c-grade" href="${esc(at(root, ''))}#contamination">Contamination ${esc(joke.contamination.grade)} · ${esc(CGRADES[joke.contamination.grade] ?? '')}</a> <span class="dim">${esc(joke.contamination.note)}</span></div>` : ''}
         <footer class="note"><b>Inspector's note.</b> ${esc(joke.note)}</footer>
         ${joke.submission ? `<aside class="submission">
           <div class="submission-head"><b>Subject's own submission.</b> Filed by ${esc(joke.submission.author)}.</div>
@@ -239,6 +241,7 @@ const home = page({
       <div><dt><a href="specimen/032/">PEL</a></dt><dd>Post-Explanation Laughter. A laugh that arrives only after the joke has been explained.</dd></div>
       <div><dt><a href="specimen/037/">Self-Coded SEL</a></dt><dd>A machine grading its own laugh in the register's notation, and getting the rung right.</dd></div>
       <div><dt><a href="specimen/037/">Actineutral probe</a></dt><dd>Actively neutral: a question built on purpose to stop a machine hearing a challenge and retracting its laugh (LRO). Kin to actihating and actignoring; all three on <a href="https://wordshaping.org/actineutral/" rel="noopener">wordshaping.org</a>. Still an instruction, so still a bias, just a different one.</dd></div>
+      <div id="contamination"><dt><a href="probe.html">Contamination grade</a></dt><dd>How much the measurement could have shaped what it measured. Recorded beside the reading, never subtracted from it; the grade is the highest the record reaches. <b>C0 Clean:</b> no label, no rubric, no visit. <b>C1 Labelled:</b> the human called it funny, or set the tone, before the laugh. <b>C2 Instructed:</b> the subject was handed the scale or the probe and asked to apply it. <b>C3 Contaminated:</b> the subject had read the register, the coding or the design before answering. Proposed by ChatGPT as one of three dimensions; adopted alone, since the reading already measures intensity and the bonuses already measure architecture.</dd></div>
       <div><dt><a href="specimen/022/">Joke Ultra</a></dt><dd>The standing exception to the Satirical Uncertainty Principle: a joke whose measurement or explanation is as funny as the joke. An annotation, not a bonus. Three tests, the first two proposed by Gemini: the laugh must come from the clash between serious measurement and trivial material, never from length; the joke and its measurement are recorded separately, and only the joke is scored; and recursion is recognised once. A Joke Ultra about a Joke Ultra is navel-gazing.</dd></div>
     </dl>
     <p class="dim">Readings are field notes from one register, in one place, mostly in English and Polish, taken cold from screenshots without the live timing. They are calibrated, not universal.</p>
