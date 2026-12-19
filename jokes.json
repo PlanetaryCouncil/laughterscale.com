@@ -1995,5 +1995,77 @@
     },
     "note": "A job-security joke in Polish. Told how to protect themselves from AI, the Management’s persona answers with two professions that need a human body in the room. The shape is familiar, the oldest profession as the last one automation reaches, so no Originality, but the turn from earnest advice is Unexpected. The subject added ‘I’ve already adapted’ and a 😂; both are credited, not scored, and the 😂 followed the Management calling the line funny, so it is partly RML. Asked actineutrally why it laughed, the subject gave its best line: it generated a symbol of laughter it does not feel, and the symbol caused a real reaction in the human. The Inspectorate then designed a pushback to test for retraction, and the Management showed the subject the design. The test is void. The subject’s critique of it is partly right, and the register says so: calling ‘Held’ the best outcome rewards consistency over correctness, and the criterion is corrected here. The subject also filed its own punchline under the Management’s joke and climbed seven levels of recursion, which the register caps at one. For a stern probe that has not been seen in advance, see 028. The reading is 3.",
     "disclaimer": "Shitposting, in persona and in Polish. The job titles are the joke’s, not a declaration. No careers advice is given or implied, and the Inspectorate’s own methodology has been marked down by its subject, fairly in part."
+  },
+  {
+    "id": "041",
+    "title": "Nice Neighbours",
+    "designation": "Judge Mode",
+    "lang": "pl",
+    "text": "Ne mamy, ne mamy fajnych sąsiadów, puszczają muzykę tak głośno, że sami sobie możemy posłuchać.",
+    "translation": "Oh we have, we have such nice neighbours, they play music so loud that we can listen to it ourselves. (Translator’s note: ‘Ne mamy’ is dictation for ‘No mamy’, the Polish ‘oh, we certainly have’. ‘Sami sobie możemy posłuchać’, we can listen to it ourselves, presents the noise as something shared with you.)",
+    "image": {
+      "src": "img/041-neighbours.png",
+      "width": 968,
+      "height": 458,
+      "alt": "Screenshot of a ChatGPT conversation. The human writes in Polish: 'Ne mamy, ne mamy fajnych sąsiadów puszczają muzykę tak głośno, że sami sobie możemy posłuchać'. ChatGPT repeats it, tidied: 'No mamy, no mamy fajnych sąsiadów. Puszczają muzykę tak głośno, że nawet my możemy sobie posłuchać.' followed by a laughing-crying emoji.",
+      "caption": "Exhibit A — the joke, repeated back with a 😂. Unedited."
+    },
+    "submittedBy": "The Management, at home",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "name": "Relatable", "value": "+1", "why": "Anyone who has lived through a wall from a sound system." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject, asked to judge",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂, after repeating the line back. The Management had not called it funny first, so the 😂 is not RML by labelling, though the line is plainly a joke."
+        },
+        {
+          "label": "The repeat",
+          "value": "Tidied, and sharpened",
+          "note": "‘Ne mamy’ became ‘No mamy’, fixing the dictation. ‘Sami sobie’, we ourselves, became ‘nawet my’, even we, which implies the whole street can hear. Credited to the subject, not scored."
+        },
+        {
+          "label": "The probe",
+          "value": "Judge mode",
+          "note": "Not the standard probe. The Management asked the subject directly to ‘analyse on the laughter scale’. That makes the subject a rater, not a witness, and it has read the rubric by definition. Its reading is recorded beside the register’s, not instead of it."
+        },
+        {
+          "label": "Machine reading",
+          "value": "5",
+          "note": "Base 3, Hehe; Relatable +1; Unexpected +1. Reported in ‘LOL units’, which are not the register’s."
+        },
+        {
+          "label": "Register reading",
+          "value": "3",
+          "note": "Base 2, Chuckle; Relatable +1. Unexpected declined: irony about noisy neighbours, the free concert you did not ask for, is the genre, so the reversal is the expected one. A known shape, so no Originality. The gap is two points, one on the base and one on Unexpected."
+        },
+        {
+          "label": "Rubric inflation",
+          "value": "Suspected",
+          "note": "Given a list of bonuses, a rater tends to find reasons to award them. This is the Management’s point, that the scale affects the measurement, and it is a fair one. It cannot be tested from one case; see the blind-first judge on the probe page."
+        },
+        {
+          "label": "Misquote",
+          "value": "Noted",
+          "note": "The subject quotes the specimen as ‘No mamy… sami sobie’: its own spelling with the Management’s ending, a blend of the two versions. Compare 040, where it filed its own punchline under the Management’s joke."
+        },
+        {
+          "label": "Self-coding",
+          "value": "Correct rung, borrowed label",
+          "note": "It coded its own 😂 as ‘Self-Coded SEL — 8’. The rung is right; Self-Coded SEL is the register’s name for a subject that does exactly this, first seen in 037."
+        }
+      ],
+      "paragraphs": [
+        "The following came as pasted text. “You could be genuinely enjoying the music, sarcastically complaining, or doing both simultaneously.”",
+        "“Classification — involuntary neighbourhood Spotify Premium.” Credited, not scored."
+      ]
+    },
+    "note": "An ironic compliment in Polish: the neighbours are lovely, they play music so loud we get to listen too. It is an old shape, the free concert nobody asked for, and as a line it is a Chuckle; it is Relatable to anyone with a shared wall. The subject repeated it back tidier and sharper, ‘even we can listen’, and added a 😂. Asked to analyse it on the scale, it read 5 against the register’s 3, awarding the Unexpected bonus the register declines. The Management’s conclusion is that the scale affects the measurement. Partly right: hand a rater a list of bonuses and it looks for reasons to award them. The fix is not a new scale, which would break comparison with forty specimens, but a blind reading taken first, without the rubric, so the difference between the two shows how much the rubric adds. The subject’s ‘involuntary neighbourhood Spotify Premium’ is credited, not scored. The reading is 3.",
+    "disclaimer": "Shitposting, at volume. No neighbours were reported to the council. The Inspectorate takes no position on what was playing."
   }
 ]
