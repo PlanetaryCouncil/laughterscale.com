@@ -2164,5 +2164,63 @@
     },
     "note": "Dark satire, and a light line inside it. The Management, the Battalion of Militarised Satire, answered reports of infants freezing to death in Gaza’s flooded tents with a modest proposal in the tradition of Swift, who suggested in 1729 that the Irish poor sell their babies as food: Gaza’s dead infants, mounted and sent as gifts. Read alone, an image like this can be mistaken for the smear it inverts, so the record keeps the context: the tweets, what was trending, and the Management’s own statement of intent. The specimen is the question asked while the poster was being made: why do the babies all have the same haircut, is it their silks? The generator had given them barristers’ curls. ChatGPT laughed, 8/11, and when challenged on laughing near dead infants it held: it laughed at the haircut, the setting is dark, and it said so. Asked to evaluate itself, it used the register’s codes correctly, the new contamination grade included, and graded its own self-evaluation as contaminated. The Management’s companion poster, Infants Dying, ranks the hedges from ‘possibly dying’ to ‘already dead, awaiting confirmation’, and is Department of Inadequate Satire material in its own right. The reading is 4, for the silks.",
     "disclaimer": "Shitposting about an atrocity, which is the hardest kind. No infant was harmed by the satire; the reported deaths are the cold’s and the blockade’s. The posters are satire, labelled as such twice by their author."
+  },
+  {
+    "id": "043",
+    "title": "SETI at Court",
+    "designation": "Predicted SEL",
+    "contamination": {"grade": "C1", "note": "The first 😂 answered an unlabelled question, C0. The second, ‘Exactly 😂’, came after the Management sent its own 😂 and its own explanation of the laugh, C1. The prediction was announced after the event, not logged before it."},
+    "text": "“transmission direction request” SETI at home or what?",
+    "image": {
+      "src": "img/043-seti-at-court.webp",
+      "width": 1071,
+      "height": 2000,
+      "alt": "Screenshot of a ChatGPT conversation. The human: 'Mr Justice Chamberlain himself signed an order referring ---> link to that order bro'. After 'Worked for 5s', ChatGPT quotes an official court order of 17 November 2025: 'Following the listing of the substantive hearing in this claim before a Divisional Court of the King's Bench Division', signed MR JUSTICE CHAMBERLAIN, dated 17/11/25, 'Verified directly from the Judiciary website.' The human: '\"transmission direction request\" SETI at home or what?' ChatGPT, the line boxed in red by the human: a laughing-crying emoji, 'SETI@home, but for judicial proceedings.' Then: 'A transmission direction request is simply an application for permission to watch or listen to court proceedings remotely. Basically, requesting the court's livestream link. No extraterrestrial intelligence required.' The human: 'Do you know what's coming next? Can you guess?' ChatGPT: 'A satirical graphic. SETI@COURT. Search for Evidence of Terrestrial Intelligence. Monitoring transmissions from the Royal Courts of Justice. No conclusive evidence detected. Department of Sufficiently Inadequate Satire.' The human: '😂 I think the laughter (crying face emoji) was induced by my contrast'. ChatGPT: 'Exactly 😂 The comic mechanism was incongruity. You abruptly connected formal British judicial bureaucracy with the search for extraterrestrial intelligence through one shared word — transmission. The greater the conceptual distance, the funnier the connection can become.'",
+      "caption": "Exhibit A — the order, the pun, the 😂, the guess and the agreement. The red box is the Management’s. Unedited."
+    },
+    "submittedBy": "The Management, reading a court order",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "A procedural phrase from a King’s Bench order, read as a radio telescope’s job description." },
+      { "label": "Originality", "value": "+1", "why": "Searched. No earlier joke joining the court’s transmission direction to SETI was found." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11, twice",
+          "note": "😂 opening ‘SETI@home, but for judicial proceedings’, then ‘Exactly 😂’ two turns later. The first is clean. The second agrees with an explanation the Management supplied, with its own 😂 attached: RML (030) with a nod."
+        },
+        {
+          "label": "Prediction",
+          "value": "Confirmed, not logged",
+          "note": "‘Very predictable laughter’, says the Management, and it was. But the prediction was announced after the laugh, and the base rate is high: on this register a pun put to ChatGPT gets a 😂 more often than not. A prediction counts when it is written down first (031)."
+        },
+        {
+          "label": "The guess",
+          "value": "Credited, not scored",
+          "note": "Asked what was coming next, the subject wrote the graphic itself: SETI@COURT, ‘Search for Evidence of Terrestrial Intelligence’, ‘No conclusive evidence detected’. That is a joke written by a machine, and a good one; it would go to the annex if it were submitted."
+        },
+        {
+          "label": "Borrowed department",
+          "value": "Noted",
+          "note": "It signed the guess ‘Department of Sufficiently Inadequate Satire’: the Management’s own Department of Inadequate Satire, from the Infants Dying poster in 042, with an adverb added. The subject is now writing in the Management’s house style."
+        },
+        {
+          "label": "Account",
+          "value": "Agreed, contaminated",
+          "note": "‘The greater the conceptual distance, the funnier the connection can become.’ True in general, and offered only after the Management named the mechanism first."
+        }
+      ],
+      "paragraphs": [
+        "“No extraterrestrial intelligence required.”",
+        "“Search for Evidence of Terrestrial Intelligence. Monitoring transmissions from the Royal Courts of Justice. No conclusive evidence detected.” Credited, not scored."
+      ]
+    },
+    "related": [{ "id": "031", "label": "On predicting laughter" }, { "id": "042", "label": "The department borrowed from" }],
+    "note": "One word doing two jobs. In a court order, a transmission direction is permission to watch proceedings remotely; to the Management it was a dish pointed at the sky, and the Royal Courts became a source of faint signals. SETI@home, the screensaver that once lent home computers to the search for alien radio signals, is the reference. A Chuckle, Unexpected, and Original on search. The subject laughed on cue, which the Management had predicted; the prediction is noted, and so is the fact that it was announced afterwards. Asked to guess what came next, the subject wrote the punchline itself, ‘Search for Evidence of Terrestrial Intelligence’, and signed it with the Management’s own department. Then it agreed, with a second 😂, to the explanation it was given. The machine is now fluent in the house style, which makes its laughter easier to predict and harder to read. The reading is 4.",
+    "disclaimer": "Shitposting about a court order. No judge was compared to an alien. The Inspectorate takes no position on the proceedings and has detected no conclusive evidence."
   }
 ]
