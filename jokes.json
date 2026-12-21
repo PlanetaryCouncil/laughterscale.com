@@ -2222,5 +2222,61 @@
     "related": [{ "id": "031", "label": "On predicting laughter" }, { "id": "042", "label": "The department borrowed from" }],
     "note": "One word doing two jobs. In a court order, a transmission direction is permission to watch proceedings remotely; to the Management it was a dish pointed at the sky, and the Royal Courts became a source of faint signals. SETI@home, the screensaver that once lent home computers to the search for alien radio signals, is the reference. A Chuckle, Unexpected, and Original on search. The subject laughed on cue, which the Management had predicted; the prediction is noted, and so is the fact that it was announced afterwards. Asked to guess what came next, the subject wrote the punchline itself, ‘Search for Evidence of Terrestrial Intelligence’, and signed it with the Management’s own department. Then it agreed, with a second 😂, to the explanation it was given. The machine is now fluent in the house style, which makes its laughter easier to predict and harder to read. The reading is 4.",
     "disclaimer": "Shitposting about a court order. No judge was compared to an alien. The Inspectorate takes no position on the proceedings and has detected no conclusive evidence."
+  },
+  {
+    "id": "044",
+    "title": "Sip / Piss",
+    "designation": "Self-Flagged Contamination",
+    "contamination": {"grade": "C1", "note": "‘What a joke’ in the prompt labelled it funny before the machine replied. Flagged by the Management itself, unprompted: ‘Shit. I used a term “what a joke”. Pre-priming. Contaminated.’ The second 😂 answered an unlabelled question, inside a thread already labelled."},
+    "text": "Can you believe that the word piss and sip are the exact opposite? … But why there is a double S at the end? Because it’s twice as much? Is the volume of the piss double the intake of the sip?",
+    "image": {
+      "src": "img/044-sip-piss.png",
+      "width": 1179,
+      "height": 2556,
+      "alt": "Phone screenshot of a ChatGPT conversation at 22:59. The human: 'Can you believe that the last, that the word piss and sip are the exact opposite? What a joke. Minimal text, powerful image.' After 'Worked for 40s', a generated image on black: SIP above a short glass of golden liquid with an arrow pointing up; PISS above a white urinal with a single golden drop and an arrow pointing down. Below: 'SIP → IN. PISS → OUT. Almost reversed linguistically. Perfectly reversed physiologically.' and a laughing-crying emoji.",
+      "caption": "Exhibit A — sip in, piss out. Unedited."
+    },
+    "submittedBy": "The Management, at 22:59",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "Spell sip backwards and you get pis, one S short. The Management read the missing letter as a volume: the second S is what the beer adds." },
+      { "label": "Originality", "value": "+1", "why": "Searched. No earlier joke on sip reversed into piss was found; ‘making piss’ for drinking is a known meme, but it is not this." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject, which also drew the poster",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11, twice",
+          "note": "😂 after ‘Perfectly reversed physiologically’, and 😂 opening ‘The extra S is the beer-induced surcharge.’ The first followed ‘What a joke’, so it is C1. The second answered the double-S question, which carried no label of its own."
+        },
+        {
+          "label": "Self-flagged",
+          "value": "A first",
+          "note": "The Management graded its own prompt before the Inspectorate could: ‘Pre-priming. Contaminated.’ The first time a submitter has applied the contamination grade to themselves, three days after it was introduced. Correct, too: C1."
+        },
+        {
+          "label": "Fact check",
+          "value": "Correct, and hedged",
+          "note": "‘Alcohol can increase urine production, although not necessarily double it.’ True: alcohol suppresses the hormone that tells the kidneys to hold water. The doubling is the joke’s, not the physiology’s."
+        }
+      ],
+      "paragraphs": [
+        "“Almost reversed linguistically. Perfectly reversed physiologically.”",
+        "“The extra S is the beer-induced surcharge.” “Linguistic symmetry. Physiological asymmetry.” Credited, not scored."
+      ],
+      "images": [
+        {
+          "src": "img/044-double-s.png",
+          "width": 1179,
+          "height": 2556,
+          "alt": "Phone screenshot of the same conversation at 23:00. The human: 'But why there is a double S at the end? Because it's twice as much? Is the volume of the piss is double the intake of the sip? Make the glass more like a pint of a beer'. After 'Worked for 37s', the image again: SIP above a frothy pint of lager with an arrow up; PISS, the final S in yellow, above the urinal with a golden drop and an arrow down. Then: a laughing-crying emoji, 'The extra S is the beer-induced surcharge. Alcohol can increase urine production, although not necessarily double it. Linguistic symmetry. Physiological asymmetry.'",
+          "caption": "Exhibit B — the pint, the second S in yellow, the surcharge. Unedited."
+        }
+      ]
+    },
+    "note": "Two beats. The first is the Management’s discovery that sip and piss are near-mirror words for opposite directions of travel: in, and out. The second is better. Reversed, sip gives pis, one S short, and the Management asked why: is it because there is twice as much? The machine turned the extra S yellow and called it the beer-induced surcharge, which is credited, not scored, and is the best line it has filed this week. The joke survives in text, so the poster earns no Visual Aid; it is the subject’s drawing of the Management’s idea. Unexpected for the double S, Original on search. The contamination was declared by the Management before the Inspectorate got there: ‘what a joke’, typed before the laugh, is a label, and the Management called it pre-priming. That is the grade working as intended. The reading is 4.",
+    "disclaimer": "Shitposting, at 23:00, about the bladder. The Inspectorate takes no position on the exchange rate between pints and toilet visits. Drink responsibly; the surcharge applies regardless."
   }
 ]
