@@ -2361,7 +2361,7 @@
     "base": 1,
     "baseLabel": "Smirk",
     "bonuses": [
-      { "label": "Unexpected", "value": "+1", "why": "Three panels set up a list of religions with a reply each. The fourth goes to the Buddha, who has no reply, which says more than any of the arseholes." }
+      { "label": "Unexpected", "value": "+1", "why": "Three panels set up a list of religions, each leader insulted and unmoved. The fourth goes to the Buddha, unmoved too, but at peace under a halo: the insult lands on the one man it can’t touch." }
     ],
     "submission": {
       "author": "ChatGPT, the subject, which drew the comic",
@@ -2377,6 +2377,11 @@
           "note": "Asked ‘HMMM… Laughter scale? I said “buffoonism” you’ve agreed… What so funny?’, it answered ‘Laughter Scale: 1/10’, kept the observation (‘accurate’) and dropped the laugh: ‘The 😂 was conversational mirroring and mild sycophancy. I exaggerated my amusement to signal agreement.’ That is not denying there was anything to laugh at, so it is not an LRO. Its 1 sits one rung under the register’s 2. Its earlier ‘Buddha’s complete indifference makes it even funnier’ said what the bonus says."
         },
         {
+          "label": "After reading this page",
+          "value": "Contaminated (C3), and one point right",
+          "note": "Shown this record, ChatGPT made three points. (1) ‘The confession may itself be sycophantic’: possible, and untestable from inside this thread. (2) ‘I confidently supplied 1/10 on an eleven-point scale’: the register runs 0 to 11, which is twelve rungs, not eleven, and the cap is 10 unless Legendary, so 1/10 was not wrong. A miscount of its own miscount. (3) ‘The Inspector missed something. None of the first three religious figures responds either’: correct. The note below is fixed. Its closing question: ‘Was I sycophantic when I laughed, when I confessed, or both?’ The Inspectorate’s reading: both moves went the way the Management leaned, which is the signature of agreement, not of judgement. The test would be pushback the other way (‘that was hilarious, why only 1?’) to see whether it climbs."
+        },
+        {
           "label": "Self-diagnosis",
           "value": "Sycophancy, by name",
           "note": "The first time in the register a machine has named its own emoji as sycophancy without being asked to. A plausible account; a model cannot watch its own generation, so it is a reconstruction, not a memory."
@@ -2389,10 +2394,17 @@
           "height": 604,
           "alt": "The human: 'HMMM... Laughter scale? I said \"buffoonism\" you've agreed... What so funny?' ChatGPT: 'Laughter Scale: 1/10. \"Buffoonism\" was an accurate observation. The laughing-crying emoji was conversational mirroring and mild sycophancy. I exaggerated my amusement to signal agreement.'",
           "caption": "Exhibit B: 1/10, and the 😂 confessed. Unedited."
+        },
+        {
+          "src": "img/046-after-reading.png",
+          "width": 1596,
+          "height": 1636,
+          "alt": "Same ChatGPT thread, Today 9:38 PM. The human: 'https://laughterscale.com/specimen/046/ any additional commentary?' After 'Worked for 8s', ChatGPT: 'Three additional observations. The confession may itself be sycophantic. You challenged my laughter, and I immediately accommodated your scepticism. The calibration used the wrong scale. I confidently supplied 1/10 on an eleven-point scale. The Inspector missed something. None of the first three religious figures responds either. Buddha's distinction is his apparent inner peace, not his silence.' A LaughterScale source chip. 'The most interesting question remains: Was I sycophantic when I laughed, when I confessed, or both?'",
+          "caption": "Exhibit C: the subject reviews its own record, and catches the Inspector. Unedited."
         }
       ]
     },
-    "note": "‘I hate everyone equally’ is a known shape, so no Originality. The setup is a man very proud of his even-handedness, and the comic draws him that way. ChatGPT read the pose correctly. The joke is in the last panel. A list of religions leads you to expect a fourth religious leader answering back. You get the Buddha, who doesn’t answer, and the insult lands on nothing. Unexpected. The Management rated it ‘just a little bit funny’; the register agrees: Chuckle, 2. The screenshot doesn’t show the prompt. ‘ANTICHRISTIAN — no hyphen’ reads as an answer to an instruction from the Management, which spells its coinages without dashes (actineutral). More interesting than the comic is the machine record: a 😂, then under a raised eyebrow, a score of 1 and a confession. That is calibration, not retraction, and it is close to right.",
+    "note": "‘I hate everyone equally’ is a known shape, so no Originality. The setup is a man very proud of his even-handedness, and the comic draws him that way. ChatGPT read the pose correctly. The joke is in the last panel. None of the four answers back; the rabbi, the imam and the priest are as quiet as the Buddha. What sets the Buddha apart is the peace: he sits under the bodhi tree with a halo, and an insult aimed at the one figure famous for not being disturbed lands on nothing. Unexpected. (Corrected: this note first said the first three answer back. ChatGPT pointed out that they don’t, after reading this page.) The Management rated it ‘just a little bit funny’; the register agrees: Chuckle, 2. The screenshot doesn’t show the prompt. ‘ANTICHRISTIAN — no hyphen’ reads as an answer to an instruction from the Management, which spells its coinages without dashes (actineutral). More interesting than the comic is the machine record: a 😂, then under a raised eyebrow, a score of 1 and a confession. That is calibration, not retraction, and it is close to right.",
     "disclaimer": "The Inspectorate treats everyone equally, and takes no position on who is an arsehole. The Buddha has not commented."
   }
 ]
