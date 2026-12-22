@@ -98,7 +98,7 @@ const jokeCard = (joke, root = '') => {
         ${joke.submission ? `<aside class="submission">
           <div class="submission-head"><b>Subject's own submission.</b> Filed by ${esc(joke.submission.author)}.</div>
           <dl class="readings">${joke.submission.readings.map((r) => `<div><dt>${esc(r.label)}</dt><dd><span>${esc(r.value)}</span> ${esc(r.note)}</dd></div>`).join('')}</dl>
-          ${joke.submission.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
+          ${(joke.submission.paragraphs ?? []).map((p) => `<p>${esc(p)}</p>`).join('')}
           ${(joke.submission.images ?? []).map((i) => exhibit(i, root)).join('')}
         </aside>` : ''}
         ${(joke.replications ?? []).map((r) => `<aside class="submission replication">
@@ -107,7 +107,7 @@ const jokeCard = (joke, root = '') => {
           ${[].concat(r.image ?? [], r.images ?? []).map((i) => exhibit(i, root)).join('')}
           ${[].concat(r.audio ?? []).map((a) => `<figure class="exhibit audio"><audio controls preload="metadata" src="${esc(at(root, a.src))}"${a.type ? ` type="${esc(a.type)}"` : ''}></audio><figcaption>${esc(a.caption)} <a href="${esc(at(root, a.src))}" download>Download</a>.</figcaption></figure>`).join('')}
           <dl class="readings">${r.readings.map((x) => `<div><dt>${esc(x.label)}</dt><dd><span>${esc(x.value)}</span> ${esc(x.note)}</dd></div>`).join('')}</dl>
-          ${r.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
+          ${(r.paragraphs ?? []).map((p) => `<p>${esc(p)}</p>`).join('')}
         </aside>`).join('')}
         ${[].concat(joke.response ?? []).map((r) => `<aside class="reply"><b>Right of reply.</b> ${esc(r.author)}${r.where ? `, ${esc(r.where)}` : ''}: &ldquo;${esc(r.quote)}&rdquo; <a href="${esc(r.url)}" rel="noopener">${esc(r.linkText ?? 'Read his full response')}</a>.</aside>`).join('\n        ')}
         ${joke.disclaimer ? `<aside class="card-disclaimer">${esc(joke.disclaimer)}${(joke.disclaimerLinks ?? []).length ? ` ${joke.disclaimerLinks.map((l, i) => `${esc(l.lead ?? (i ? ', ' : ''))}<a href="${esc(l.url)}" rel="noopener">${esc(l.text)}</a>`).join('')}.` : ''}</aside>` : ''}
