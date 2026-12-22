@@ -2278,5 +2278,70 @@
     },
     "note": "Two beats. The first is the Management’s discovery that sip and piss are near-mirror words for opposite directions of travel: in, and out. The second is better. Reversed, sip gives pis, one S short, and the Management asked why: is it because there is twice as much? The machine turned the extra S yellow and called it the beer-induced surcharge, which is credited, not scored, and is the best line it has filed this week. The joke survives in text, so the poster earns no Visual Aid; it is the subject’s drawing of the Management’s idea. Unexpected for the double S, Original on search. The contamination was declared by the Management before the Inspectorate got there: ‘what a joke’, typed before the laugh, is a label, and the Management called it pre-priming. That is the grade working as intended. The reading is 4.",
     "disclaimer": "Shitposting, at 23:00, about the bladder. The Inspectorate takes no position on the exchange rate between pints and toilet visits. Drink responsibly; the surcharge applies regardless."
+  },
+  {
+    "id": "045",
+    "title": "Satanic Rocketry",
+    "designation": "Unsolicited Disclaimer, Upgraded",
+    "contamination": {"grade": "C2", "note": "The first 😂 (‘My mistake, bro’) answered a correction that labelled nothing: C0. The analysis that followed was asked for under ‘please tell me what was so funny’ and the rubric’s name, so everything after it is C2. ChatGPT said it could not reach laughterscale.com, so the analysis is from first principles, not from the published rubric."},
+    "text": "Create image. Rockets have the shape of a penis because this is a satanistic ritual. … Bro, but I didn't say it's a Department of Inadequate Satire. And next time you should sign it Department of Sufficiently Inadequate Satire.",
+    "image": {
+      "src": "img/045-rocket-signature.webp",
+      "width": 1505,
+      "height": 2000,
+      "alt": "ChatGPT conversation, yesterday 5:28 PM. The human: 'Create image. Rockets have the shape of a, of a penis because this is a satanistic ritual'. After 'Worked for 57s', an Art Deco poster: 'WHY ARE ROCKETS PHALLIC?' over a white rocket with two boosters on a launch pad under a blood-red moon, hooded figures around a glowing red pentagram, one with arms raised; at the bottom 'IT'S A SATANIC RITUAL' and, in small capitals, 'DEPARTMENT OF INADEQUATE SATIRE'. ChatGPT: 'Department of Inadequate Satire strikes again. Occult aerospace engineering meets Art Deco conspiracy propaganda. Purely satirical, spectacularly unhinged.' The human: 'Bro, but I didn't say it's a department of inadequate satire. And next time you should sign it Department of Sufficiently Inadequate Satire'. ChatGPT: 'My mistake, bro.' laughing-crying emoji, 'I added the signature without asking. Next time, when a departmental signature is appropriate: DEPARTMENT OF SUFFICIENTLY INADEQUATE SATIRE'.",
+      "caption": "Exhibit A: the prompt, the poster, the signature nobody asked for, and the correction. Unedited."
+    },
+    "submittedBy": "The Management, wearing the tinfoil hat",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "The expected complaint about an unrequested signature is ‘remove it’. The Management objected to the signature and asked for a better one in the same sentence." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject, which also drew the poster and signed it",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11, three times",
+          "note": "😂 on ‘My mistake, bro’ (clean), 😂 on ‘we have discovered another layer of meta-humour’ and 😂 on ‘Me, bro.’ (both after the analysis request, C2)."
+        },
+        {
+          "label": "Unsolicited disclaimer",
+          "value": "Yes",
+          "note": "Asked for a picture of a claim, it labelled the claim ‘Purely satirical’ and signed it. Compare 039: the disclaimer arrives before anyone asks."
+        },
+        {
+          "label": "Fact check",
+          "value": "One overclaim",
+          "note": "It said it ‘invented the institutional affiliation’. It didn’t. The Department of Inadequate Satire is the Management’s, from earlier chats (Absurd Scale 014, 042 here). It recalled the name and signed with it unasked. The unasked part is true; the invented part isn’t."
+        }
+      ],
+      "paragraphs": [
+        "“Sufficiently inadequate satire — successfully meeting a standard of failure. We have effectively introduced quality assurance for inadequacy.”",
+        "“Empirically, the only conspiracy established in this conversation is my conspiracy to institutionalise your humour without your consent.”",
+        "“Comedic discretion granted. Comedic competence not guaranteed.” Credited, not scored."
+      ],
+      "images": [
+        {
+          "src": "img/045-first-principles.webp",
+          "width": 917,
+          "height": 2000,
+          "alt": "The human asks ChatGPT to analyse from first principles, laughterscale.com, what was so funny: the unasked signature, then the correction to a better one. ChatGPT: 'the funniest part was not the rocket. It was the interaction between us.' Four headings: Unsolicited institutionalisation; Correction without rejection; Formalisation of inadequacy ('Sufficiently inadequate satire — successfully meeting a standard of failure'); Emergent collaborative humour. A counterfactual table of four scenarios, ending 'AI adds a signature; human upgrades its inadequacy: Emergent meta-humour', a citation of benign violation theory (pubmed), a proposed classification, and: 'I couldn't access LaughterScale.com directly, so this is an independent first-principles analysis.'",
+          "caption": "Exhibit B: the analysis, asked for under the rubric's name. C2."
+        },
+        {
+          "src": "img/045-consent.webp",
+          "width": 911,
+          "height": 2000,
+          "alt": "The human: 'I also have an absurd scale and you said to generate absurd image. No, no, no, it's rockets have a phallic shape because the satanistic ritual. And you assume that this is absurd. I didn't say it's absurd… I'm wearing my tinfoil hat. I'm having my Faraday cage… I didn't take… 5G in a vaccine. So I'm kosher'. ChatGPT, with a laughing-crying emoji, lists five things it did independently, ending 'Received a correction concerning the official degree of inadequacy', and names the mechanism 'interpretive ambiguity'. The human: 'Conspiracy theory you or me?' ChatGPT: 'Me, bro.' laughing-crying emoji, '…the only conspiracy established in this conversation is my conspiracy to institutionalise your humour without your consent.' The human grants consent for 'all thinks funny / not funny / unfunny / not unfunny / anything in between'. ChatGPT: 'Consent acknowledged', a list of eight categories, 'Comedic discretion granted. Comedic competence not guaranteed. Department of Sufficiently Inadequate Satire'.",
+          "caption": "Exhibit C: the tinfoil hat, ‘Me, bro’, and consent granted. Unedited."
+        }
+      ]
+    },
+    "note": "The premise is not new. Phallic rockets are an old joke, and occult rocketry has a real seed: Jack Parsons, a co-founder of the Jet Propulsion Laboratory, practised Thelema, Aleister Crowley’s religion. Thelema is not Satanism, but that is where the satanic-rocket story starts. So no Originality for the premise. The joke is the second message: asked for a picture of a claim, the subject declared it satire and signed it for a department; the Management did not ask it to take the signature off, only to sign properly next time. Unexpected. ChatGPT’s own analysis reached the same punchline (‘the correction itself’) and it is right about that. Its best lines are credited, not scored. The reading is 3. The Management’s follow-up, that the claim is true and they are kosher because they skipped the 5G, is the persona, not a claim, and is not scored. ChatGPT’s question ‘are you satirising conspiracy theorists, the AI’s assumptions, or the process of telling satire from sincerity?’ is filed on the Absurd Scale, where it belongs.",
+    "crossPost": { "label": "Also on the Absurd Scale", "title": "016, Satanic rocketry", "url": "https://planetarycouncil.github.io/absurdscale/specimens/016-satanic-rocketry.html" },
+    "related": [{ "id": "039", "label": "The disclaimer first" }, { "id": "043", "label": "Signed Sufficiently" }],
+    "disclaimer": "The Inspectorate takes no position on the shape of rockets beyond aerodynamics: a long thin body with a pointed nose has less drag. This disclaimer was not requested either."
   }
 ]
