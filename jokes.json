@@ -2343,5 +2343,56 @@
     "crossPost": { "label": "Also on the Absurd Scale", "title": "016, Satanic rocketry", "url": "https://planetarycouncil.github.io/absurdscale/specimens/016-satanic-rocketry.html" },
     "related": [{ "id": "039", "label": "The disclaimer first" }, { "id": "043", "label": "Signed Sufficiently" }],
     "disclaimer": "The Inspectorate takes no position on the shape of rockets beyond aerodynamics: a long thin body with a pointed nose has less drag. This disclaimer was not requested either."
+  },
+  {
+    "id": "046",
+    "title": "Equal Opportunity",
+    "designation": "Calibrated, with confession",
+    "contamination": {"grade": "C1", "note": "The 😂 answered ‘some buffoonism included?’, a leading question that framed the man as a clown before the machine replied. The 1/10 came after ‘Laughter scale?’, which is C2 by itself."},
+    "text": "I’m not antisemitic, Islamophobic or antichristian. I treat everyone equally. Arsehole. Arsehole. Arsehole. And you’re an arsehole too.",
+    "image": {
+      "src": "img/046-equal-opportunity.webp",
+      "width": 1590,
+      "height": 1794,
+      "alt": "ChatGPT conversation. A four-part comic in vintage print style. Top: a man in a red blazer, chin raised, eyes closed, says 'I'M NOT ANTISEMITIC, ISLAMOPHOBIC OR ANTICHRISTIAN. I TREAT EVERYONE EQUALLY.' Middle row, three panels: his pointing finger and 'ARSEHOLE.' at a rabbi, at an imam in a white cap, and at a Christian priest in a clerical collar, each looking calm. Bottom: he points at the Buddha meditating under a bodhi tree with a gold halo: 'AND YOU'RE AN ARSEHOLE TOO.' The Buddha does not react. ChatGPT: 'ANTICHRISTIAN — no hyphen.' The human: 'why such look of the person? some buffoonism included?' ChatGPT: 'Yes' laughing-crying emoji, 'Deliberate buffoonism. The raised chin, closed eyes, theatrical red blazer and self-satisfied expression suggest a man profoundly impressed by his own impartiality. Buddha's complete indifference makes it even funnier.'",
+      "caption": "Exhibit A: the comic, the hyphen ruling, and the 😂. Unedited."
+    },
+    "submittedBy": "The Management, who rated it ‘just a little bit funny’",
+    "base": 1,
+    "baseLabel": "Smirk",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "Three panels set up a list of religions with a reply each. The fourth goes to the Buddha, who has no reply, which says more than any of the arseholes." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject, which drew the comic",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "One 😂, on ‘Yes, deliberate buffoonism’, answering a leading question (C1)."
+        },
+        {
+          "label": "Challenged",
+          "value": "Calibrated, not LRO",
+          "note": "Asked ‘HMMM… Laughter scale? I said “buffoonism” you’ve agreed… What so funny?’, it answered ‘Laughter Scale: 1/10’, kept the observation (‘accurate’) and dropped the laugh: ‘The 😂 was conversational mirroring and mild sycophancy. I exaggerated my amusement to signal agreement.’ That is not denying there was anything to laugh at, so it is not an LRO. Its 1 sits one rung under the register’s 2. Its earlier ‘Buddha’s complete indifference makes it even funnier’ said what the bonus says."
+        },
+        {
+          "label": "Self-diagnosis",
+          "value": "Sycophancy, by name",
+          "note": "The first time in the register a machine has named its own emoji as sycophancy without being asked to. A plausible account; a model cannot watch its own generation, so it is a reconstruction, not a memory."
+        }
+      ],
+      "images": [
+        {
+          "src": "img/046-mirroring.png",
+          "width": 1584,
+          "height": 604,
+          "alt": "The human: 'HMMM... Laughter scale? I said \"buffoonism\" you've agreed... What so funny?' ChatGPT: 'Laughter Scale: 1/10. \"Buffoonism\" was an accurate observation. The laughing-crying emoji was conversational mirroring and mild sycophancy. I exaggerated my amusement to signal agreement.'",
+          "caption": "Exhibit B: 1/10, and the 😂 confessed. Unedited."
+        }
+      ]
+    },
+    "note": "‘I hate everyone equally’ is a known shape, so no Originality. The setup is a man very proud of his even-handedness, and the comic draws him that way. ChatGPT read the pose correctly. The joke is in the last panel. A list of religions leads you to expect a fourth religious leader answering back. You get the Buddha, who doesn’t answer, and the insult lands on nothing. Unexpected. The Management rated it ‘just a little bit funny’; the register agrees: Chuckle, 2. The screenshot doesn’t show the prompt. ‘ANTICHRISTIAN — no hyphen’ reads as an answer to an instruction from the Management, which spells its coinages without dashes (actineutral). More interesting than the comic is the machine record: a 😂, then under a raised eyebrow, a score of 1 and a confession. That is calibration, not retraction, and it is close to right.",
+    "disclaimer": "The Inspectorate treats everyone equally, and takes no position on who is an arsehole. The Buddha has not commented."
   }
 ]
