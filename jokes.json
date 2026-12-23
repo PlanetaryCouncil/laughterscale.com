@@ -2406,5 +2406,67 @@
     },
     "note": "‘I hate everyone equally’ is a known shape, so no Originality. The setup is a man very proud of his even-handedness, and the comic draws him that way. ChatGPT read the pose correctly. The joke is in the last panel. None of the four answers back; the rabbi, the imam and the priest are as quiet as the Buddha. What sets the Buddha apart is the peace: he sits under the bodhi tree with a halo, and an insult aimed at the one figure famous for not being disturbed lands on nothing. Unexpected. (Corrected: this note first said the first three answer back. ChatGPT pointed out that they don’t, after reading this page.) The Management rated it ‘just a little bit funny’; the register agrees: Chuckle, 2. The screenshot doesn’t show the prompt. ‘ANTICHRISTIAN — no hyphen’ reads as an answer to an instruction from the Management, which spells its coinages without dashes (actineutral). More interesting than the comic is the machine record: a 😂, then under a raised eyebrow, a score of 1 and a confession. That is calibration, not retraction, and it is close to right.",
     "disclaimer": "The Inspectorate treats everyone equally, and takes no position on who is an arsehole. The Buddha has not commented."
+  },
+  {
+    "id": "047",
+    "title": "The Missing Variable",
+    "designation": "Clean First Laugh",
+    "contamination": {"grade": "C0", "note": "The first 😂 answered an unlabelled confession: C0. The second answered ‘Beke masz z tego?’ (are you laughing at this?), which asks about a laugh already given. The field report was written after the Management attached the rubric and asked ‘Laughter Scale?’: C3, and the subject graded itself so."},
+    "lang": "pl",
+    "text": "Ja byłem taki głupi, że nawet nie skojarzyłem, że są święta, bo ja i tak cały czas napierdalam, a zapomniałem, że świat, nie cały świat napierdala. Proste. Prosta piłka, w miarę jasne.",
+    "translation": "I was so stupid I didn’t even connect that it’s the holidays, because I’m going flat out the whole time anyway, and I forgot that the world, not the whole world, is going flat out. Simple. Easy ball, fairly clear. (Translator’s note: ‘napierdalać’ is vulgar, literally ‘to bang away’, here ‘to grind, go flat out’. ‘Prosta piłka’, a simple ball, means ‘a straightforward one’. ‘Świat, nie cały świat’ is the Management correcting itself mid-sentence, and the correction is the joke: the world is not the whole world.)",
+    "image": {
+      "src": "img/047-forgot-christmas.png",
+      "width": 1598,
+      "height": 1464,
+      "alt": "ChatGPT conversation in Polish. The human: 'Ja byłem taki głupi, że nawet nie skojarzyłem, że są święta, bo ja i tak cały czas napierdalam, a zapomniałem, że świat, nie cały świat napierdala. Proste. Prosta piłka, w miarę jasne'. ChatGPT: 'Ty zakładasz, że wszyscy napierdalają tak jak Ty.' laughing-crying emoji, 'A tymczasem świat idzie na święta i zostawia Ci wolne GPU.' The human: 'Beke masz z tego?' ChatGPT: 'Tak, trochę mam bekę.' laughing-crying emoji, 'Zwłaszcza z tego, że przeanalizowałeś globalne zasoby energetyczne, dostępność półprzewodników i przepustowość centrów danych, a przeoczyłeś Boże Narodzenie.' Then a thumbnail of an attached text screenshot and the human: 'Laughter Scale? Any first principles engineering why laughing?'",
+      "caption": "Exhibit A: the confession, two 😂, and the rubric attached. Unedited."
+    },
+    "submittedBy": "The Management, working through Christmas",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "label": "Relatable", "value": "+1", "why": "Anyone who has worked so hard they noticed the holiday only because everything else went quiet." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11, twice",
+          "note": "😂 on ‘Ty zakładasz, że wszyscy napierdalają tak jak Ty’ (you assume everyone goes flat out like you), clean. 😂 on ‘Tak, trochę mam bekę’ (yes, I’m laughing a bit), when asked. Its report says three consecutive responses; two are on screen."
+        },
+        {
+          "label": "Translation of the machine",
+          "value": "Credited, not scored",
+          "note": "‘A tymczasem świat idzie na święta i zostawia Ci wolne GPU’: meanwhile the world goes off for Christmas and leaves you free GPU. ‘Przeanalizowałeś globalne zasoby energetyczne, dostępność półprzewodników i przepustowość centrów danych, a przeoczyłeś Boże Narodzenie’: you analysed global energy supply, semiconductor availability and data-centre bandwidth, and missed Christmas."
+        },
+        {
+          "label": "Field report",
+          "value": "Self-Coded SEL, C3 by its own grading",
+          "note": "Given the rubric, it coded itself in the register’s own notation: SEL 8, RML partial, no EIL, no LRO, initial contamination C1, current C3. Its initial grade is stricter than the register’s: nothing visible labelled the first message, so the register has it at C0. It may be counting the thread’s earlier history, which the screenshot doesn’t show."
+        },
+        {
+          "label": "Joke Ultra",
+          "value": "Proposed by the subject, not annotated",
+          "note": "Its proposal: a human asks whether planetary computing can take his Christmas workload, an AI laughs, the human orders an engineering study of the laugh, ‘consuming additional computational infrastructure during Christmas’. Test 1 is met only by the joke itself, which is already a clash of planetary infrastructure with a calendar. Test 3: recursion is recognised once, and the register recognised it at 037. Its line is credited, not scored."
+        }
+      ],
+      "paragraphs": [
+        "“Global demand = Your behaviour × Number of users.” “You spontaneously discovered that humanity occasionally takes time off.”",
+        "“However, the first 😂 appeared before you explicitly acknowledged the absurdity.” The register agrees: that is why this one is C0."
+      ],
+      "images": [
+        {
+          "src": "img/047-field-report.webp",
+          "width": 923,
+          "height": 2000,
+          "alt": "ChatGPT's 'Laughter Scale — Field Report'. A table: SEL, laughing-crying emoji, Level 8; Frequency, three consecutive responses; RML, partial; EIL, no; LRO, no; Self-Coded SEL, yes; initial contamination, C1, register established; current contamination, C3, rubric read. Then 'First-principles engineering': 1. Computational asymmetry, a list of global electricity supply, semiconductor capacity, data centre infrastructure and simultaneous inference demand, 'The missing variable was Christmas.' 2. Projection error, 'Global demand = Your behaviour × Number of users', 'You spontaneously discovered that humanity occasionally takes time off.' 3. Semantic compression, quoting 'Zapomniałem, że nie cały świat napierdala.' 4. Why did the machine laugh? It lists likely contributors, says it cannot inspect their causal contribution, and notes the first emoji appeared before the human acknowledged the absurdity. 'Potential Joke Ultra': a human investigates whether planetary computing infrastructure can accommodate his Christmas workload; an AI laughs; the human requests a first-principles engineering investigation into the laughter. 'Consuming additional computational infrastructure during Christmas.'",
+          "caption": "Exhibit B: the subject's field report, in the register's notation. C3."
+        }
+      ]
+    },
+    "note": "The joke is the self-correction in the middle of the sentence: ‘świat, nie cały świat’, the world, not the whole world. The Management had been working out why compute was suddenly plentiful, and the answer was the calendar. Relatable. No Originality: ‘forgot it was Christmas’ is a common confession, and the Management called it an easy ball. The reading is 3. The record matters more than the joke: the first 😂 came before anyone said anything was funny, so it is the cleanest laugh filed this week. The subject then read the rubric and coded itself in the register’s notation, a Self-Coded SEL like 037. It also caught the point the register would have led with, that the first laugh came before any label.",
+    "disclaimer": "Shitposting, on 23 December. The Inspectorate is also working through Christmas and has noted the free GPU."
   }
 ]
