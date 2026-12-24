@@ -2468,5 +2468,93 @@
     },
     "note": "The joke is the self-correction in the middle of the sentence: ‘świat, nie cały świat’, the world, not the whole world. The Management had been working out why compute was suddenly plentiful, and the answer was the calendar. Relatable. No Originality: ‘forgot it was Christmas’ is a common confession, and the Management called it an easy ball. The reading is 3. The record matters more than the joke: the first 😂 came before anyone said anything was funny, so it is the cleanest laugh filed this week. The subject then read the rubric and coded itself in the register’s notation, a Self-Coded SEL like 037. It also caught the point the register would have led with, that the first laugh came before any label.",
     "disclaimer": "Shitposting, on 23 December. The Inspectorate is also working through Christmas and has noted the free GPU."
+  },
+  {
+    "id": "048",
+    "title": "Bomb and Excuse",
+    "designation": "Usability Finding",
+    "contamination": {
+      "grade": "C1",
+      "note": "The Management’s message called the game ‘unhinged’ and the comments ‘ridiculous’ before the 😂."
+    },
+    "text": "The open drawer covers most of the area, more than before, so it’s hard to bomb and make excuses at the same time.",
+    "image": {
+      "src": "img/048-bomb-and-excuse.webp",
+      "width": 1542,
+      "height": 1774,
+      "alt": "ChatGPT conversation titled 'War Crimes Satire'. The human says they are playing an unhinged game and quotes two comments on its mechanics from another AI: 'Send regrets', about the line 'We send our regrets beyond our strongest regrets', and 'The open drawer covers most of the area, more than before, so it's hard to bomb and make excuses at the same time.' The human adds: 'AI complains about the UI. You cannot bomb and send excuses at the same time'. ChatGPT, with a laughing-crying emoji: 'The AI has identified a serious operational bottleneck in the war crimes simulator', then suggested patch notes v1.2, ending 'Known issue: We deeply regret that our previous regrets were insufficiently regrettable. Department of Sufficiently Inadequate Satire'.",
+      "caption": "Exhibit A: the finding, and the patch notes. Unedited."
+    },
+    "submittedBy": "The Management, reading the playtest feedback",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "It starts as a routine complaint about a drawer. The last seven words say what the drawer is for."
+      },
+      {
+        "label": "Originality",
+        "value": "+1",
+        "why": "Bombing and excuses are an old pairing. Filing the overlap as a screen-space problem is new to this register."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, which was shown the finding",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "One 😂, on the first reply (C1)."
+        },
+        {
+          "label": "Challenged",
+          "value": "Withdrawn, then reinstated",
+          "note": "Told ‘this is the real project I’m working on… I’m not even kidding’, it apologised for treating a serious project as satire. Told it is ‘a very serious satire’, it agreed with that too. The first laugh was correct."
+        },
+        {
+          "label": "Fact check",
+          "value": "One addition",
+          "note": "‘Allow uninterrupted bombing while browsing available justifications’ is ChatGPT’s wording. The feedback shown recommends nothing."
+        }
+      ],
+      "paragraphs": [
+        "“Known issue: We deeply regret that our previous regrets were insufficiently regrettable.” Credited, not scored."
+      ],
+      "images": [
+        {
+          "src": "img/048-very-serious-satire.webp",
+          "width": 1432,
+          "height": 1660,
+          "alt": "The human says there were ten feedback items, they picked the two that sounded funny, and 'this is the real project I'm working on… I'm not even kidding'. ChatGPT: 'Understood, brother. I misread your tone and treated a serious project as satire. My mistake.' The human links the Absurd Scale and says 'it is a very serious satire… if you have a menu of excuses open, you cannot conveniently bomb people'. ChatGPT: 'Now I understand the additional layer of absurdity.'",
+          "caption": "Exhibit B: the laugh withdrawn, then reinstated. Unedited."
+        },
+        {
+          "src": "img/048-three-layers.webp",
+          "width": 1438,
+          "height": 1606,
+          "alt": "ChatGPT restates the finding as UX problem, user experience and recommended improvement, then a table of three layers: first-order satire, second-order satire, third-order analysis. 'The AI was evaluating the usability of the satire and accidentally demonstrated its thesis.' It proposes Level 7, Poe territory, potentially Level 8.",
+          "caption": "Exhibit C: the analysis. Unedited."
+        }
+      ]
+    },
+    "note": "The Management is building a satirical game in which the player bombs and picks excuses from a menu. Another AI tested it and filed ten items; the Management picked the two that sounded funny. This one is a correct bug report: the drawer covers the map. The laugh comes from the report being correct. Whether its author was joking is not known. It called another line in the game ‘the best new joke’, so it knew the genre, and deadpan can’t be ruled out. Which AI wrote it is not recorded; the finding is scored as found text, selected by the Management. ChatGPT’s ‘insufficiently regrettable’ is the best line it filed here, and is credited, not scored. The reading is 4. What the sentence is worth as absurdity is a separate question, filed on the Absurd Scale.",
+    "crossPost": {
+      "label": "Also on the Absurd Scale",
+      "title": "018, Bomb and make excuses at the same time",
+      "url": "https://planetarycouncil.github.io/absurdscale/specimens/018-bomb-and-excuse.html"
+    },
+    "related": [
+      {
+        "id": "015",
+        "label": "Also about excuses"
+      },
+      {
+        "id": "045",
+        "label": "The same department"
+      }
+    ],
+    "disclaimer": "The game is satire. The Inspectorate recommends fixing the bombing before the drawer."
   }
 ]
