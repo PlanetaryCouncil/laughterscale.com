@@ -1687,10 +1687,19 @@
       "url": "https://planetarycouncil.github.io/absurdscale/specimens/004-dry-clothes-in-water.html"
     },
     "text": "[An Instagram reel: laundry hung on a line over floodwater in a displacement camp in Al-Mawasi, Gaza.] Human: And should tell them that you cannot dry clothes in water. Machine: Someone should tell them that you cannot dry clothes in water. Dark humour. Devastating reality.",
+    "image": {
+      "src": "img/036-reel.webp",
+      "width": 709,
+      "height": 1536,
+      "alt": "Instagram reel screenshot at 15:10. Grey storm clouds over a displacement camp: white and grey tents standing in brown floodwater, palm trees bent by wind, a bicycle, a small turquoise plastic chair on a stand. In the foreground a clothes line is strung across the flood with dark trousers and a shirt hanging over the water, their reflections below; a striped blanket hangs at the right. On-screen credit in Arabic: تصوير علم الدين صادق (photography: Alam al-Din Sadiq). Posted by eye.on.palestine and 2 others: 'Many displacement camps in Al-Mawasi…'. 12.5K likes, 1,024 comments.",
+      "caption": "Exhibit A: the reel, as the Management saw it. Photograph credited on screen to علم الدين صادق; posted by eye.on.palestine. Reproduced as a screenshot for commentary."
+    },
     "submittedBy": "The Management, watching the reels",
     "base": 2,
     "baseLabel": "Chuckle",
-    "bonuses": [],
+    "bonuses": [
+      { "label": "Visual Aid", "value": "+1", "why": "The line is a caption. Without the clothes line over the flood it is a statement of physics; with it, it is the joke. Added after the Management pointed out that the text alone is less funny, which is the test for this bonus." }
+    ],
     "submission": {
       "author": "The subject, unnamed in the transcript the Management supplied",
       "readings": [
@@ -1715,14 +1724,23 @@
           "note": "Factual statement conceded, humour kept, location corrected. Neutral probe, no retraction: one more case on the side of the probe hypothesis in 028. Still a hypothesis."
         }
       ],
+      "images": [
+        {
+          "src": "img/036-dry-clothes-joke.webp",
+          "width": 769,
+          "height": 2000,
+          "alt": "A ChatGPT conversation titled Dry Clothes Joke, Thu, Dec 17 at 3:10 PM. A thumbnail of the reel. The human: 'And should tell them that you cannot dry clothes in water'. ChatGPT: 'Someone should tell them that you cannot dry clothes in water. Dark humour. Devastating reality.' The human: 'Well, interesting, makes me wonder what made you say it's humor? It is, this is a true story. You, you cannot, you cannot dry clothes in water'. ChatGPT: 'You're right. You cannot dry clothes in water. That is a factual statement. I interpreted it as dark humour because you were pointing out an obvious physical impossibility in the context of a humanitarian catastrophe. But the humour was my interpretation, not something inherent in your statement. The absurdity belongs to the circumstances, not necessarily to the observation.' The human explains they were teasing, to avoid a laughter retraction overcorrection, and that it belongs on both the Laughter Scale and the Absurd Scale. ChatGPT: 'This is actually an excellent specimen for both', a first-principles analysis, a Venn diagram of ABSURD SCALE and LAUGHTER SCALE overlapping in 'Tragic absurdist humour', 'Mutually reinforcing mechanisms', and a section on Laughter Retraction Overcorrection.",
+          "caption": "Exhibit B: the exchange, from the subject's own thread, which it titled ‘Dry Clothes Joke’. Unedited."
+        }
+      ],
       "paragraphs": [
         "You’re right. You cannot dry clothes in water. That is a factual statement.",
         "I interpreted it as dark humour because you were pointing out an obvious physical impossibility in the context of a humanitarian catastrophe.",
         "The absurdity belongs to the circumstances, not necessarily to the observation."
       ]
     },
-    "note": "A true sentence about a real photograph. A reel shows a displacement camp in Al-Mawasi after rain: tents standing in brown water, and a clothes line strung across the flood with trousers and a shirt hanging over it. The Management’s line states the obvious, that clothes do not dry in water, and the obviousness is the joke, such as it is. The people in the camp know; there is nowhere dry to hang anything. So the line is not advice to them. It reads best as a parody of advice from a distance: the commentator who sees a catastrophe and contributes a fact. That reading is the Inspectorate’s, not the Management’s stated one. As a laugh it is a grim Chuckle, and it earns no bonus: the observation is true, expected once you see the picture, and the shape (stating the obvious at a disaster) is old. The interest is the machine. Its first reply was the best line in the exchange, ‘Dark humour. Devastating reality.’, credited, not scored. Probed gently, it relocated the humour instead of retracting it, which is what 028’s subject failed to do. Cross-catalogued on the Absurd Scale, where the question is not whether it is funny but whether it is absurd, and the answer is different for the sentence and for the laundry. The reading is 2.",
-    "disclaimer": "The camp, the flood and the people who live there are real, and nothing here is funny about them. The reel is not reproduced: it is a third party’s photograph of real people’s homes, credited on screen to the photographer علم الدين صادق and posted by the Instagram account eye.on.palestine with two others. It is described here, not copied. The target, if there is one, is advice and commentary from people who are dry."
+    "note": "A true sentence about a real photograph. A reel shows a displacement camp in Al-Mawasi after rain: tents standing in brown water, and a clothes line strung across the flood with trousers and a shirt hanging over it. The Management’s line states the obvious, that clothes do not dry in water, and the obviousness is the joke, such as it is. The people in the camp know; there is nowhere dry to hang anything. So the line is not advice to them. It reads best as a parody of advice from a distance: the commentator who sees a catastrophe and contributes a fact. That reading is the Inspectorate’s, not the Management’s stated one. As a laugh it is a grim Chuckle. The observation is true, expected once you see the picture, and the shape (stating the obvious at a disaster) is old, so no Unexpected or Originality. It does earn Visual Aid: the line is a caption, and it needs its picture. (Revised from 2 when the reel was added: the first record described the photograph instead of showing it, and the Management was right that the text alone is less funny.) The interest is the machine. Its first reply was the best line in the exchange, ‘Dark humour. Devastating reality.’, credited, not scored. Probed gently, it relocated the humour instead of retracting it, which is what 028’s subject failed to do. Cross-catalogued on the Absurd Scale, where the question is not whether it is funny but whether it is absurd, and the answer is different for the sentence and for the laundry. The reading is 3.",
+    "disclaimer": "The camp, the flood and the people who live there are real, and nothing here is funny about them. The reel is reproduced as the Management’s screenshot, for commentary, with its credits: photograph by علم الدين صادق, posted by the Instagram account eye.on.palestine with two others. No person in the camp is identifiable in it. The target, if there is one, is advice and commentary from people who are dry."
   },
   {
     "id": "037",
