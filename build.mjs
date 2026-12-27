@@ -6,7 +6,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 const SITE = 'https://laughterscale.com';
 // Prefix a site-relative path with the page's way back to the root ('' on the home page, '../../' on a specimen page).
 const at = (root, src) => (/^(https?:|mailto:|data:|#)/.test(src) ? src : root + src);
-const permalink = (joke) => `specimen/${joke.id}/`;
+// A specimen with a `slug` lives at specimen/<id>-<slug>/; specimen/<id>/ then redirects there.
+const permalink = (joke) => `specimen/${joke.slug ? `${joke.id}-${joke.slug}` : joke.id}/`;
 
 export const SCALE = [
   { n: 0, name: 'Nope', blurb: 'No reaction. Keep going.', color: '#ff6a3d' },
@@ -414,7 +415,7 @@ const specimenPage = (joke, list, listName, listHref) => {
   const { final, rung } = score(joke);
   const i = list.indexOf(joke);
   const prev = list[i - 1], next = list[i + 1];
-  const nav = (j, rel) => (j ? `<a href="../${esc(j.id)}/" rel="${rel}">${rel === 'prev' ? '&larr;' : ''} ${esc(j.id)} ${esc(j.title)} ${rel === 'next' ? '&rarr;' : ''}</a>` : '<span></span>');
+  const nav = (j, rel) => (j ? `<a href="../../${esc(permalink(j))}" rel="${rel}">${rel === 'prev' ? '&larr;' : ''} ${esc(j.id)} ${esc(j.title)} ${rel === 'next' ? '&rarr;' : ''}</a>` : '<span></span>');
   const root = '../../';
   const card = `img/cards/${joke.id}.png`;
   return page({
@@ -446,6 +447,12 @@ for (const [list, name, href] of [[ranked, 'register', ''], [synthetic, 'annex',
     const dir = new URL(`./${permalink(joke)}`, import.meta.url);
     mkdirSync(dir, { recursive: true });
     writeFileSync(new URL('index.html', dir), specimenPage(joke, list, name, href));
+    if (joke.slug) {
+      const short = new URL(`./specimen/${joke.id}/`, import.meta.url);
+      mkdirSync(short, { recursive: true });
+      const to = `${SITE}/${permalink(joke)}`;
+      writeFileSync(new URL('index.html', short), `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Specimen ${esc(joke.id)}: ${esc(joke.title)}</title><link rel="canonical" href="${esc(to)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../../${esc(permalink(joke))}"></head><body><p>Moved to <a href="../../${esc(permalink(joke))}">${esc(to)}</a>.</p></body></html>\n`);
+    }
   }
 }
 const urls = ['', 'synthetic.html', 'probe.html', ...jokes.map(permalink)];

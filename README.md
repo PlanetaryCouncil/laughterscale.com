@@ -93,6 +93,10 @@ not a position.
 
 Every specimen also gets its own page at `/specimen/<id>/`, built by `build.mjs`, so it can be linked
 directly; on the register each card is anchored as `#specimen-<id>` and carries a Share button.
+From 050 on, every specimen gets a `slug` in jokes.json and lives at `/specimen/<id>-<slug>/`
+(e.g. `/specimen/050-law-constant-higherdimensional-shapeshifters/`); the build also writes
+`/specimen/<id>/` as a redirect to it, so short links keep working. Specimens before 050 keep
+their short URLs.
 `node cards.mjs` renders a 1200x630 preview card per specimen into `img/cards/` (used as the
 `og:image` for X, WhatsApp and the rest) and then reruns the build. It is the one script that needs
 Playwright. Run it after adding or rescoring a specimen, and commit the cards.
