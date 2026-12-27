@@ -2574,5 +2574,49 @@
       }
     ],
     "disclaimer": "The game is satire. The Inspectorate recommends fixing the bombing before the drawer."
+  },
+  {
+    "id": "049",
+    "title": "Fire-Retardant",
+    "designation": "Predicted SEL, agreed with",
+    "contamination": {"grade": "C2", "note": "The first 😂 answered ‘oh I thought that “retarded” as in stupid’, which explains the joke but does not call it funny: C0. The second answered the Management’s own analysis, ‘you have a smiley face emoji because it’s the, I would say unexpected and wordplay’: the subject was told why it laughed, then agreed. C2."},
+    "text": "Fire-retardant. Not fire retarded.",
+    "image": {
+      "src": "img/049-fire-retardant.png",
+      "width": 1338,
+      "height": 1818,
+      "alt": "ChatGPT conversation titled Fire Retardant Wording. Yesterday 1:35 PM, the human: 'Fire-retardant / Not fire retarded'. ChatGPT: 'Fire-retardant — slows the spread of fire. Fire-retarded — has been treated to slow the spread of fire. Technically, both are valid. Linguistically, one is considerably more combustible.' The human: 'oh I though that \"retarded\" as in stupid'. ChatGPT: 'Exactly' laughing-crying emoji, 'That's the double meaning. Retard originally means to slow down or delay. Retarded also became a derogatory slang term for stupid. So the question is whether the fire has been slowed down or is simply an idiot.' Today 1:30 AM, the human: 'Exactly. Fire retardant, not fire retarded. Anyway, you have a smiley face emoji because it's the, I would say unexpected and wordplay. That's how I assess the humor'. ChatGPT: 'Exactly.' laughing-crying emoji, a list: Mechanism, wordplay through double meaning; Trigger, unexpected semantic shift; Punchline, fire being intellectually challenged; Reaction, amusement through incongruity. 'A little specimen for the Laughter Scale.'",
+      "caption": "Exhibit A: the pun, the explanation, the prediction, and ‘a little specimen’. Unedited."
+    },
+    "submittedBy": "The Management, who called it common",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11, twice",
+          "note": "None on the pun itself: the first reply played it straight, as a usage question, with one dry line. 😂 once the Management explained the second meaning (C0), and 😂 eleven hours later, agreeing with the Management’s analysis (C2)."
+        },
+        {
+          "label": "The prediction",
+          "value": "Agreed with, not verified",
+          "note": "The Management predicted the mechanism: Unexpected and wordplay. The subject answered ‘Exactly’ and listed the same two, renamed (‘wordplay through double meaning’, ‘unexpected semantic shift’). That is agreement. A subject that agrees with whatever it is told cannot confirm a prediction. Compare 043, where the prediction was confirmed but not logged."
+        },
+        {
+          "label": "‘A little specimen for the Laughter Scale’",
+          "value": "Memory, not foresight",
+          "note": "The Management read this as the subject anticipating the register. More likely it remembered it: ChatGPT keeps memory of earlier chats, and the register has been named in many of them. ‘That’s how I assess the humor’ was enough to recall it. ‘Little’ is accurate."
+        }
+      ],
+      "paragraphs": [
+        "“Technically, both are valid. Linguistically, one is considerably more combustible.”",
+        "“So the question is whether the fire has been slowed down or is simply an idiot.” Credited, not scored."
+      ]
+    },
+    "note": "An old pun, and the Management said so: ‘common’. ‘Retard’ means to slow, from the Latin retardare, and ‘retarded’ also became a slur for stupid; ‘fire-retarded’ is a real term in the trade, for material treated to slow burning. Put the two side by side and the fire is either slowed or slow. The slur is aimed at the fire, which can take it. No Unexpected, because the pun is well known; no Originality, for the same reason. The reading is 2. The machine missed the second meaning at first, or chose to play it straight. Its first reply was a dry usage note with one good line in it, ‘one is considerably more combustible’, and its best line came after the joke was explained.",
+    "disclaimer": "The Inspectorate notes the word is a slur when aimed at people, and here it is aimed at a fire. No fires were consulted."
   }
 ]
