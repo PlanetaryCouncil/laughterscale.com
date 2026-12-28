@@ -606,10 +606,13 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 .register-controls { margin-bottom: 1rem; }
 .register-controls[hidden], #register .pager[hidden], .tile[hidden] { display: none; }
 .order, .jump { display: flex; align-items: center; gap: .35rem; }
-.register-controls button, .jump input, #register .pager button {
+.register-controls button, .register-controls input, #register .pager button {
   font: inherit; color: var(--ink); background: #191420; border: 1px solid #393042;
   border-radius: .65rem; padding: 0 .8rem; cursor: pointer; min-height: 44px; min-width: 44px;
 }
+#register-search { width: 100%; min-width: 0; font-size: 1rem; cursor: text; color-scheme: dark; }
+#register-search::placeholder { color: #bcb3c9; }
+#register-search:focus { outline: 2px solid var(--flamingo); outline-offset: 2px; }
 .jump input { font-size: 1rem; width: 4rem; text-align: center; cursor: text; }
 .register-controls .reshuffle { color: var(--flamingo); }
 .register-controls button:hover, #register .pager button:hover:enabled { border-color: var(--flamingo); }

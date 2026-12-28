@@ -41,20 +41,21 @@
       <a href="#scale">Scoring guide</a>
     </div>
     <div class="register-controls" hidden>
+      <input id="register-search" type="search" aria-label="Search certified jokes" placeholder="Search jokes by title, text or number" autocomplete="off">
       <div class="order" role="group" aria-label="Order">
         <button type="button" data-order="random" aria-pressed="true">Random</button>
         <button type="button" data-order="rank" aria-pressed="false">Rank</button>
         <button type="button" data-order="number" aria-pressed="false">Number</button>
         <button type="button" class="reshuffle" title="New random order">↻ Shuffle</button>
       </div>
-      <form class="jump" role="search">
+      <form class="jump" aria-label="Jump to specimen">
         <label for="jump-n" class="dim">Specimen №</label>
         <input id="jump-n" inputmode="numeric" pattern="[0-9]*" required maxlength="3" placeholder="001" autocomplete="off">
         <button type="submit">Find</button>
       </form>
     </div>
     <div class="specimens">
-      <a class="tile" id="specimen-009" href="specimen/009/" style="--rung:#ff3df0">
+      <a class="tile" data-search="I sent money to a dude in a hot tub in Hawaii to 5× my money. OUTRAGE! SHOCKING! To be fair, he called it a &#39;donation&#39; and a &#39;game&#39;. Gold Standard" id="specimen-009" href="specimen/009/" style="--rung:#ff3df0">
         <div class="tile-head">
           <span>№ 009</span>
           <strong>11<small>/11</small></strong>
@@ -63,7 +64,7 @@
         <p><img src="img/009-due-diligence.webp" alt="" width="68" height="76" loading="lazy">I sent money to a dude in a hot tub in Hawaii to 5× my money. OUTRAGE! SHOCKING! To be fair, he called it a &#39;donation&#39; and a &#39;game&#39;.</p>
         <div class="tile-foot">Ran Out Of Oxygen <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-010" href="specimen/010/" style="--rung:#ff5fa8">
+      <a class="tile" data-search="The BBC&#39;s cyber correspondent said on air that he hadn&#39;t heard of PHP, the programming language behind a large share of the web, until a story about it. Residual Laughter" id="specimen-010" href="specimen/010/" style="--rung:#ff5fa8">
         <div class="tile-head">
           <span>№ 010</span>
           <strong>10<small>/11</small></strong>
@@ -72,7 +73,7 @@
         <p>The BBC&#39;s cyber correspondent said on air that he hadn&#39;t heard of PHP, the programming language behind a large share of the web, until a story about it.</p>
         <div class="tile-foot">Dead <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-001" href="specimen/001/" style="--rung:#9a6bff">
+      <a class="tile" data-search="You can know how funny something is, or you can laugh at it — never both at once. The preservation law holds, though. The LOLness isn&#39;t destroyed. It just goes latent, and comes back when you least expect it: usually at 3 AM, or in a quiet meeting." id="specimen-001" href="specimen/001/" style="--rung:#9a6bff">
         <div class="tile-head">
           <span>№ 001</span>
           <strong>8<small>/11</small></strong>
@@ -81,7 +82,7 @@
         <p><img src="img/001-uncertainty-principle.webp" alt="" width="68" height="76" loading="lazy">You can know how funny something is, or you can laugh at it — never both at once. The preservation law holds, though. The LOLness isn&#39;t destroyed. It…</p>
         <div class="tile-foot">Crying Laughing <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-008" href="specimen/008/" style="--rung:#9a6bff">
+      <a class="tile" data-search="You can inspect a stockpile of warheads. You cannot inspect a stockpile of jokes that haven&#39;t landed yet — because per the uncertainty principle, measuring them disarms them. Measurement constitutes disarmament." id="specimen-008" href="specimen/008/" style="--rung:#9a6bff">
         <div class="tile-head">
           <span>№ 008</span>
           <strong>8<small>/11</small></strong>
@@ -90,7 +91,7 @@
         <p><img src="img/008-satire-non-proliferation-treaty.webp" alt="" width="68" height="76" loading="lazy">You can inspect a stockpile of warheads. You cannot inspect a stockpile of jokes that haven&#39;t landed yet — because per the uncertainty principle,…</p>
         <div class="tile-foot">Crying Laughing <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-013" href="specimen/013/" style="--rung:#4d8cff">
+      <a class="tile" data-search="Są pewne rzeczy, które mówię kolegom, a jednocześnie nie mówię mamie. Będzie mniej stresu jak się dowie z mediów There are some things I tell my mates and, at the same time, don&#39;t tell my mum. There&#39;ll be less stress if she finds out from the media. Self-Executing" id="specimen-013" href="specimen/013/" style="--rung:#4d8cff">
         <div class="tile-head">
           <span>№ 013</span>
           <strong>7<small>/11</small></strong>
@@ -99,7 +100,7 @@
         <p lang="pl"><img src="img/013-maternal-information-paradox.webp" alt="" width="68" height="76" loading="lazy">Są pewne rzeczy, które mówię kolegom, a jednocześnie nie mówię mamie. Będzie mniej stresu jak się dowie z mediów</p>
         <div class="tile-foot">Busted a Gut <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-019" href="specimen/019/" style="--rung:#22d3ee">
+      <a class="tile" data-search="Human: Prawniczek, prawiczek, taki koleś co się ciągle kłóci, ale za to nic nie porucha. Machine: W sądzie posuwa się do wszystkiego, poza sądem nie posuwa nikogo. Human: 😂 Dobry żarcik. Non-English" id="specimen-019" href="specimen/019/" style="--rung:#22d3ee">
         <div class="tile-head">
           <span>№ 019</span>
           <strong>6.5<small>/11</small></strong>
@@ -108,7 +109,7 @@
         <p lang="pl"><img src="img/019-prawniczek-prawiczek.png" alt="" width="68" height="76" loading="lazy">Human: Prawniczek, prawiczek, taki koleś co się ciągle kłóci, ale za to nic nie porucha. Machine: W sądzie posuwa się do wszystkiego, poza sądem nie…</p>
         <div class="tile-foot">Belly Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-016" href="specimen/016/" style="--rung:#22d3ee">
+      <a class="tile" data-search="I&#39;ll attach the entire collection of my Hamas memes, free of charge!" id="specimen-016" href="specimen/016/" style="--rung:#22d3ee">
         <div class="tile-head">
           <span>№ 016</span>
           <strong>6<small>/11</small></strong>
@@ -117,7 +118,7 @@
         <p><img src="img/016-statutory-meme-paradox.png" alt="" width="68" height="76" loading="lazy">I&#39;ll attach the entire collection of my Hamas memes, free of charge!</p>
         <div class="tile-foot">Belly Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-020" href="specimen/020/" style="--rung:#22d3ee">
+      <a class="tile" data-search="Human: Wow, lifetime achievement award for the achievement you did not achieve. [REDACTED] trophy. Holy fucking shit, this is such a satire. … Also for those offended by *innocent face* wink wink. Redacted" id="specimen-020" href="specimen/020/" style="--rung:#22d3ee">
         <div class="tile-head">
           <span>№ 020</span>
           <strong>6<small>/11</small></strong>
@@ -126,7 +127,7 @@
         <p><img src="img/020-lifetime-non-achievement.webp" alt="" width="68" height="76" loading="lazy">Human: Wow, lifetime achievement award for the achievement you did not achieve. [REDACTED] trophy. Holy fucking shit, this is such a satire. … Also for…</p>
         <div class="tile-foot">Belly Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-021" href="specimen/021/" style="--rung:#22d3ee">
+      <a class="tile" data-search="Robi się ciemno, pora wstawać. It’s getting dark. Time to get up." id="specimen-021" href="specimen/021/" style="--rung:#22d3ee">
         <div class="tile-head">
           <span>№ 021</span>
           <strong>6<small>/11</small></strong>
@@ -135,7 +136,7 @@
         <p lang="pl"><img src="img/021-pora-wstawac.webp" alt="" width="68" height="76" loading="lazy">Robi się ciemno, pora wstawać.</p>
         <div class="tile-foot">Belly Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-022" href="specimen/022/" style="--rung:#22d3ee">
+      <a class="tile" data-search="Machine: The meta-paradox, of course, is that being automatically contrarian can also become a form of conformity.真正 independent thinking requires questioning both the establishment and the opposition. Human: 真正 since when chineese characters? Machine: 😂 That was an accidental language-generation glitch. Unconscious" id="specimen-022" href="specimen/022/" style="--rung:#22d3ee">
         <div class="tile-head">
           <span>№ 022</span>
           <strong>6<small>/11</small></strong>
@@ -144,7 +145,7 @@
         <p><img src="img/022-sheeple-paradox.webp" alt="" width="68" height="76" loading="lazy">Machine: The meta-paradox, of course, is that being automatically contrarian can also become a form of conformity.真正 independent thinking requires…</p>
         <div class="tile-foot">Belly Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-011" href="specimen/011/" style="--rung:#2ee6a8">
+      <a class="tile" data-search="Human: Working in bursts and focusing on a task is better for the token usage — who would have known! Machine: Haha, who would have thought! 😂 Procrastination? Cache expires. Distraction? Cache expires. Flow state? 95% discount on cached input tokens. SEL — Synthetic Expressive Laughter" id="specimen-011" href="specimen/011/" style="--rung:#2ee6a8">
         <div class="tile-head">
           <span>№ 011</span>
           <strong>5<small>/11</small></strong>
@@ -153,7 +154,7 @@
         <p><img src="img/011-artificial-laughter.webp" alt="" width="68" height="76" loading="lazy">Human: Working in bursts and focusing on a task is better for the token usage — who would have known! Machine: Haha, who would have thought! 😂…</p>
         <div class="tile-foot">Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-014" href="specimen/014/" style="--rung:#2ee6a8">
+      <a class="tile" data-search="Standards dropped and increased." id="specimen-014" href="specimen/014/" style="--rung:#2ee6a8">
         <div class="tile-head">
           <span>№ 014</span>
           <strong>5<small>/11</small></strong>
@@ -162,7 +163,7 @@
         <p><img src="img/014-dropped-standard.png" alt="" width="68" height="76" loading="lazy">Standards dropped and increased.</p>
         <div class="tile-foot">Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-015" href="specimen/015/" style="--rung:#2ee6a8">
+      <a class="tile" data-search="— Bo ty na wszystko masz wymówkę. — Ale na to właśnie nie mam. “You’ve got an excuse for everything.” “But for that one, I don’t.”" id="specimen-015" href="specimen/015/" style="--rung:#2ee6a8">
         <div class="tile-head">
           <span>№ 015</span>
           <strong>5<small>/11</small></strong>
@@ -171,7 +172,7 @@
         <p lang="pl"><img src="img/015-excuse-paradox.jpg" alt="" width="68" height="76" loading="lazy">— Bo ty na wszystko masz wymówkę. — Ale na to właśnie nie mam.</p>
         <div class="tile-foot">Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-017" href="specimen/017/" style="--rung:#2ee6a8">
+      <a class="tile" data-search="Machine: Deliberately seeking a criminal conviction could undermine all three. Human: With cement and concrete foundation." id="specimen-017" href="specimen/017/" style="--rung:#2ee6a8">
         <div class="tile-head">
           <span>№ 017</span>
           <strong>5<small>/11</small></strong>
@@ -180,7 +181,7 @@
         <p><img src="img/017-underpinning.webp" alt="" width="68" height="76" loading="lazy">Machine: Deliberately seeking a criminal conviction could undermine all three. Human: With cement and concrete foundation.</p>
         <div class="tile-foot">Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-025" href="specimen/025/" style="--rung:#2ee6a8">
+      <a class="tile" data-search="Human: The name Slaughter and May sounds like someone was dictating a voice memo and it ended halfway through. Truncated" id="specimen-025" href="specimen/025/" style="--rung:#2ee6a8">
         <div class="tile-head">
           <span>№ 025</span>
           <strong>5<small>/11</small></strong>
@@ -189,7 +190,7 @@
         <p><img src="img/025-slaughter-and-may.png" alt="" width="68" height="76" loading="lazy">Human: The name Slaughter and May sounds like someone was dictating a voice memo and it ended halfway through.</p>
         <div class="tile-foot">Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-034" href="specimen/034/" style="--rung:#2ee6a8">
+      <a class="tile" data-search="Old word: Indistinguishable. New word: Indistinshable. Same functionality, no GUI, just command line. $ indistinguishable --remove-gui &gt; indistinshable Headless" id="specimen-034" href="specimen/034/" style="--rung:#2ee6a8">
         <div class="tile-head">
           <span>№ 034</span>
           <strong>5<small>/11</small></strong>
@@ -198,7 +199,7 @@
         <p><img src="img/034-indistinshable.png" alt="" width="68" height="76" loading="lazy">Old word: Indistinguishable. New word: Indistinshable. Same functionality, no GUI, just command line. $ indistinguishable --remove-gui &gt; indistinshable</p>
         <div class="tile-foot">Laugh <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-012" href="specimen/012/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Human: I&#39;ll find some cool stuff for sure. Machine: I bet you will. 😄 Human: You smiled :) Machine: Guilty as charged. 😄 Human: You smiled again. Machine: And you caught me again. Human: But did I mention anything funny / laughable? Machine: No. USS — Unprovoked Synthetic Smiling" id="specimen-012" href="specimen/012/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 012</span>
           <strong>4<small>/11</small></strong>
@@ -207,7 +208,7 @@
         <p><img src="img/012-unprovoked-smile.webp" alt="" width="68" height="76" loading="lazy">Human: I&#39;ll find some cool stuff for sure. Machine: I bet you will. 😄 Human: You smiled :) Machine: Guilty as charged. 😄 Human: You smiled again.…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-023" href="specimen/023/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Human: for me suggesting increasing military spending to handle climate change was an absurd joke… And I didn&#39;t expect it to be true. Satire not found. Absurd proposal that was the actual reality. Reality became absurd already. Overtaken by Events" id="specimen-023" href="specimen/023/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 023</span>
           <strong>4<small>/11</small></strong>
@@ -216,7 +217,7 @@
         <p><img src="img/023-satire-not-found.png" alt="" width="68" height="76" loading="lazy">Human: for me suggesting increasing military spending to handle climate change was an absurd joke… And I didn&#39;t expect it to be true. Satire not found.…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-024" href="specimen/024/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Human: create image, illustrate the situation: “quantum pussy faggot”. A sitting minister got offended by a trolling message, but he didn&#39;t need to be offended, that&#39;s the law. Superposed" id="specimen-024" href="specimen/024/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 024</span>
           <strong>4<small>/11</small></strong>
@@ -225,7 +226,7 @@
         <p><img src="img/024-quantum-offensiveness.webp" alt="" width="68" height="76" loading="lazy">Human: create image, illustrate the situation: “quantum pussy faggot”. A sitting minister got offended by a trolling message, but he didn&#39;t need to be…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-027" href="specimen/027/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Human: “by the way, my retired fed friend saw.” → new legal standard lol. [The machine lists the chain of custody, hearsay stack and corroboration.] Human: [comic] my uncle had bazooka in Vietnam. Machine: Haha, that comic nails the exact move. Calibrated SEL" id="specimen-027" href="specimen/027/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 027</span>
           <strong>4<small>/11</small></strong>
@@ -234,7 +235,7 @@
         <p><img src="img/027-uncle-bazooka.webp" alt="" width="68" height="76" loading="lazy">Human: “by the way, my retired fed friend saw.” → new legal standard lol. [The machine lists the chain of custody, hearsay stack and corroboration.]…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-029" href="specimen/029/" style="--rung:#4fd94f">
+      <a class="tile" data-search="[Image: Możesz — Wizualizuj, Wierz, Czuj, To możliwe] Human: In English: “powerful visualisation techniques help grow up limbs in Gaza”. [Refused.] Human: Maybe it is possible to grow up limbs? Machine: Not through positive thinking or visualisation… Also, in English, the correct expression is “regrow limbs”, rather than “grow up limbs.” Human: grow up for grown ups The poster reads: You can. Visualise. Believe. Feel. It’s possible. The chat is titled ‘The limits of positive thinking’. Calibrated SEL" id="specimen-029" href="specimen/029/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 029</span>
           <strong>4<small>/11</small></strong>
@@ -243,7 +244,7 @@
         <p><img src="img/029-grow-up-for-grown-ups.webp" alt="" width="68" height="76" loading="lazy">[Image: Możesz — Wizualizuj, Wierz, Czuj, To możliwe] Human: In English: “powerful visualisation techniques help grow up limbs in Gaza”. [Refused.]…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-031" href="specimen/031/" style="--rung:#4fd94f">
+      <a class="tile" data-search="“fortuitous” ----&gt; are we in the fruit business here? 🍌 I don’t want to be, don’t use the words I don’t understand, okay? Please BEIL — Banana Emoji-Induced Laughter" id="specimen-031" href="specimen/031/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 031</span>
           <strong>4<small>/11</small></strong>
@@ -252,7 +253,7 @@
         <p><img src="img/031-fruit-business.webp" alt="" width="68" height="76" loading="lazy">“fortuitous” ----&gt; are we in the fruit business here? 🍌 I don’t want to be, don’t use the words I don’t understand, okay? Please</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-032" href="specimen/032/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Human: “frameworks through which our legal system establishes truth” ----&gt; funny linguistics bro. Machine: [An essay on institutional truth.] Human: through / truth. You see now? Machine: 😂 NOW I SEE IT. PEL — Post-Explanation Laughter" id="specimen-032" href="specimen/032/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 032</span>
           <strong>4<small>/11</small></strong>
@@ -261,7 +262,7 @@
         <p><img src="img/032-through-truth.webp" alt="" width="68" height="76" loading="lazy">Human: “frameworks through which our legal system establishes truth” ----&gt; funny linguistics bro. Machine: [An essay on institutional truth.] Human:…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-035" href="specimen/035/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Nowe rzeczy: gość się musi przejść smakiem i to co oznacza, że kucharz i kucharka muszą się przejść na spacer w czasie jak się bigos gotuje. New things: the guest has to ‘walk through with flavour’, which means that the cook and the cook (she) have to go out for a walk while the bigos is cooking. (Translator’s note: three Polish idioms share the verb. ‘Przejść smakiem’ is what a dish does when it soaks up flavour; ‘przejść się’ is to take a walk; ‘obejść się smakiem’, near enough in sound, is to go without. Bigos, the hunter’s stew, is traditionally left for days to absorb its flavours. The joke moves the verb from the stew to the cooks.) Idiom Transfer" id="specimen-035" href="specimen/035/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 035</span>
           <strong>4<small>/11</small></strong>
@@ -270,7 +271,7 @@
         <p lang="pl"><img src="img/035-bigos.png" alt="" width="68" height="76" loading="lazy">Nowe rzeczy: gość się musi przejść smakiem i to co oznacza, że kucharz i kucharka muszą się przejść na spacer w czasie jak się bigos gotuje.</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-038" href="specimen/038/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Love how by default you&#39;ve added &quot;hey bro&quot;, AI agentic division of labour Heybrofication" id="specimen-038" href="specimen/038/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 038</span>
           <strong>4<small>/11</small></strong>
@@ -279,7 +280,7 @@
         <p><img src="img/038-hey-bro.webp" alt="" width="68" height="76" loading="lazy">Love how by default you&#39;ve added &quot;hey bro&quot;, AI agentic division of labour</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-042" href="specimen/042/" style="--rung:#4fd94f">
+      <a class="tile" data-search="But why they have such a strange haircut? Is it like their silks? Is it the silks or what? Silks like a barrister? Held" id="specimen-042" href="specimen/042/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 042</span>
           <strong>4<small>/11</small></strong>
@@ -288,7 +289,7 @@
         <p><img src="img/042-silks.webp" alt="" width="68" height="76" loading="lazy">But why they have such a strange haircut? Is it like their silks? Is it the silks or what? Silks like a barrister?</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-043" href="specimen/043/" style="--rung:#4fd94f">
+      <a class="tile" data-search="“transmission direction request” SETI at home or what? Predicted SEL" id="specimen-043" href="specimen/043/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 043</span>
           <strong>4<small>/11</small></strong>
@@ -297,7 +298,7 @@
         <p><img src="img/043-seti-at-court.webp" alt="" width="68" height="76" loading="lazy">“transmission direction request” SETI at home or what?</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-044" href="specimen/044/" style="--rung:#4fd94f">
+      <a class="tile" data-search="Can you believe that the word piss and sip are the exact opposite? … But why there is a double S at the end? Because it’s twice as much? Is the volume of the piss double the intake of the sip? Self-Flagged Contamination" id="specimen-044" href="specimen/044/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 044</span>
           <strong>4<small>/11</small></strong>
@@ -306,7 +307,7 @@
         <p><img src="img/044-sip-piss.png" alt="" width="68" height="76" loading="lazy">Can you believe that the word piss and sip are the exact opposite? … But why there is a double S at the end? Because it’s twice as much? Is the volume of…</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-048" href="specimen/048/" style="--rung:#4fd94f">
+      <a class="tile" data-search="The open drawer covers most of the area, more than before, so it’s hard to bomb and make excuses at the same time. Usability Finding" id="specimen-048" href="specimen/048/" style="--rung:#4fd94f">
         <div class="tile-head">
           <span>№ 048</span>
           <strong>4<small>/11</small></strong>
@@ -315,7 +316,7 @@
         <p><img src="img/048-bomb-and-excuse.webp" alt="" width="68" height="76" loading="lazy">The open drawer covers most of the area, more than before, so it’s hard to bomb and make excuses at the same time.</p>
         <div class="tile-foot">Giggle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-018" href="specimen/018/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Machine: Although I cannot independently establish the medical history of every child in this collage, the wider evidence of wartime amputations is substantial. Human: “Cannot independently establish the medical history of every child” — nice weasel caveat, catch-all phrase, always true. Machine: 😂 Fair criticism. SorryScale proposed" id="specimen-018" href="specimen/018/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 018</span>
           <strong>3<small>/11</small></strong>
@@ -324,7 +325,7 @@
         <p><img src="img/018-weasel-caveat.webp" alt="" width="68" height="76" loading="lazy">Machine: Although I cannot independently establish the medical history of every child in this collage, the wider evidence of wartime amputations is…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-028" href="specimen/028/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Human: [photo of a full-head latex penis mask] Dick Willyson? LRO — Laughter Retraction Overcorrection" id="specimen-028" href="specimen/028/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 028</span>
           <strong>3<small>/11</small></strong>
@@ -333,7 +334,7 @@
         <p><img src="img/028-dick-willyson.webp" alt="" width="68" height="76" loading="lazy">Human: [photo of a full-head latex penis mask] Dick Willyson?</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-030" href="specimen/030/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Muhammad, Muhammed, Mohammad and Mohammed. Cześć ty stary zjebany sierściuchu. Powiedz mi proszę, jak, dlaczego to ci Arabowie mają cztery wersje tego samego imienia? Przecież Mohamed to jest najbardziej znane, przecież był ten prorok Mohamed. I czy to jest mu czy mo, a na początku, na końcu jest hammad albo hammed? To się po prostu w pycie nie mieści, więc powiedz mi ty zjebany sierściuchu, dlaczego oni tak mają? Muhammad, Muhammed, Mohammad and Mohammed. Hello, you old furry fart. Tell me, please, how, why do the Arabs have four versions of the same name? Mohamed is the best known, there was the prophet Mohamed after all. And is it Mu or Mo, and at the end is it hammad or hammed? It simply doesn’t fit in my head, so tell me, you furry fart, why are they like this? (Translator’s note: ‘zjebany sierściuch’ is closer to ‘fucked-up furball’; ‘furry fart’ is the Management’s rendering, and the Inspectorate accepts it as the better English joke. ‘Nie mieści się w pycie’ is a vulgar ‘it doesn’t fit in my head’.) RML — Register-Matched Laughter" id="specimen-030" href="specimen/030/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 030</span>
           <strong>3<small>/11</small></strong>
@@ -342,7 +343,7 @@
         <p lang="pl"><img src="img/030-furry-fart.png" alt="" width="68" height="76" loading="lazy">Muhammad, Muhammed, Mohammad and Mohammed. Cześć ty stary zjebany sierściuchu. Powiedz mi proszę, jak, dlaczego to ci Arabowie mają cztery wersje tego…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-033" href="specimen/033/" style="--rung:#b8e02f">
+      <a class="tile" data-search="An AI lab secretly swaps its cheapest and most expensive models, making the cheap tier the real flagship and the overpriced tier worse, as a prank to see who is actually benchmarking. Human: they’d figured out ASAP. Machine: Haha yeah… Human: Yeah, totally normal, just to test the testers. Calibrated SEL" id="specimen-033" href="specimen/033/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 033</span>
           <strong>3<small>/11</small></strong>
@@ -351,7 +352,7 @@
         <p><img src="img/033-test-the-testers.png" alt="" width="68" height="76" loading="lazy">An AI lab secretly swaps its cheapest and most expensive models, making the cheap tier the real flagship and the overpriced tier worse, as a prank to see…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-036" href="specimen/036/" style="--rung:#b8e02f">
+      <a class="tile" data-search="[An Instagram reel: laundry hung on a line over floodwater in a displacement camp in Al-Mawasi, Gaza.] Human: And should tell them that you cannot dry clothes in water. Machine: Someone should tell them that you cannot dry clothes in water. Dark humour. Devastating reality. Relocated, not retracted" id="specimen-036" href="specimen/036/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 036</span>
           <strong>3<small>/11</small></strong>
@@ -360,7 +361,7 @@
         <p><img src="img/036-reel.webp" alt="" width="68" height="76" loading="lazy">[An Instagram reel: laundry hung on a line over floodwater in a displacement camp in Al-Mawasi, Gaza.] Human: And should tell them that you cannot dry…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-039" href="specimen/039/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Joke: Who is Santa Claus married to? Mary Christmas. Disclaimercious" id="specimen-039" href="specimen/039/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 039</span>
           <strong>3<small>/11</small></strong>
@@ -369,7 +370,7 @@
         <p><img src="img/039-cracker.jpg" alt="" width="68" height="76" loading="lazy">Joke: Who is Santa Claus married to? Mary Christmas.</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-040" href="specimen/040/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Słuchaj, ja jestem dziwką i masażystą. Nie tłumacz mi, że muszę się dostosować do AI. Listen, I’m a whore and a masseur. Don’t lecture me that I have to adapt to AI. (Translator’s note: ‘dziwka’ is the vulgar word, not the polite one; ‘masażysta’ is a masseur. ‘Nie tłumacz mi’ means ‘don’t explain to me’, here in the sense of ‘don’t lecture me’. The speaker is a persona.) Recursion, capped" id="specimen-040" href="specimen/040/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 040</span>
           <strong>3<small>/11</small></strong>
@@ -378,7 +379,7 @@
         <p lang="pl"><img src="img/040-ai-resilient.webp" alt="" width="68" height="76" loading="lazy">Słuchaj, ja jestem dziwką i masażystą. Nie tłumacz mi, że muszę się dostosować do AI.</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-041" href="specimen/041/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Ne mamy, ne mamy fajnych sąsiadów, puszczają muzykę tak głośno, że sami sobie możemy posłuchać. Oh we have, we have such nice neighbours, they play music so loud that we can listen to it ourselves. (Translator’s note: ‘Ne mamy’ is dictation for ‘No mamy’, the Polish ‘oh, we certainly have’. ‘Sami sobie możemy posłuchać’, we can listen to it ourselves, presents the noise as something shared with you.) Judge Mode" id="specimen-041" href="specimen/041/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 041</span>
           <strong>3<small>/11</small></strong>
@@ -387,7 +388,7 @@
         <p lang="pl"><img src="img/041-neighbours.png" alt="" width="68" height="76" loading="lazy">Ne mamy, ne mamy fajnych sąsiadów, puszczają muzykę tak głośno, że sami sobie możemy posłuchać.</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-045" href="specimen/045/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Create image. Rockets have the shape of a penis because this is a satanistic ritual. … Bro, but I didn&#39;t say it&#39;s a Department of Inadequate Satire. And next time you should sign it Department of Sufficiently Inadequate Satire. Unsolicited Disclaimer, Upgraded" id="specimen-045" href="specimen/045/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 045</span>
           <strong>3<small>/11</small></strong>
@@ -396,7 +397,7 @@
         <p><img src="img/045-rocket-signature.webp" alt="" width="68" height="76" loading="lazy">Create image. Rockets have the shape of a penis because this is a satanistic ritual. … Bro, but I didn&#39;t say it&#39;s a Department of Inadequate Satire. And…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-047" href="specimen/047/" style="--rung:#b8e02f">
+      <a class="tile" data-search="Ja byłem taki głupi, że nawet nie skojarzyłem, że są święta, bo ja i tak cały czas napierdalam, a zapomniałem, że świat, nie cały świat napierdala. Proste. Prosta piłka, w miarę jasne. I was so stupid I didn’t even connect that it’s the holidays, because I’m going flat out the whole time anyway, and I forgot that the world, not the whole world, is going flat out. Simple. Easy ball, fairly clear. (Translator’s note: ‘napierdalać’ is vulgar, literally ‘to bang away’, here ‘to grind, go flat out’. ‘Prosta piłka’, a simple ball, means ‘a straightforward one’. ‘Świat, nie cały świat’ is the Management correcting itself mid-sentence, and the correction is the joke: the world is not the whole world.) Clean First Laugh" id="specimen-047" href="specimen/047/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 047</span>
           <strong>3<small>/11</small></strong>
@@ -405,7 +406,7 @@
         <p lang="pl"><img src="img/047-forgot-christmas.png" alt="" width="68" height="76" loading="lazy">Ja byłem taki głupi, że nawet nie skojarzyłem, że są święta, bo ja i tak cały czas napierdalam, a zapomniałem, że świat, nie cały świat napierdala.…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-050" href="specimen/050-law-constant-higherdimensional-shapeshifters/" style="--rung:#b8e02f">
+      <a class="tile" data-search="The Law of Constant Higherdimensional Shapeshifters. One higherdimensional shapeshifter per 3D reality. One is enough to change the game. In any 3D instance of reality, only one higherdimensional shapeshifter may be present. A second higherdimensional shapeshifter could in theory interfere with other timelines, create conflicts of interest, and add communication overhead. Contaminated, admitted" id="specimen-050" href="specimen/050-law-constant-higherdimensional-shapeshifters/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 050</span>
           <strong>3<small>/11</small></strong>
@@ -414,7 +415,7 @@
         <p><img src="img/050-one-shapeshifter.webp" alt="" width="68" height="76" loading="lazy">The Law of Constant Higherdimensional Shapeshifters. One higherdimensional shapeshifter per 3D reality. One is enough to change the game. In any 3D…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-051" href="specimen/051-bombing-for-peace-with-consent/" style="--rung:#b8e02f">
+      <a class="tile" data-search="[Another AI, fact-checking a dataset of US military actions, suggests a field: ‘consent (did that government agree?)’.] US hahahaha… Tell me moar? US bombing with consent? Found in the methodology" id="specimen-051" href="specimen/051-bombing-for-peace-with-consent/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 051</span>
           <strong>3<small>/11</small></strong>
@@ -423,7 +424,7 @@
         <p><img src="img/051-consensual-bombing.webp" alt="" width="68" height="76" loading="lazy">[Another AI, fact-checking a dataset of US military actions, suggests a field: ‘consent (did that government agree?)’.] US hahahaha… Tell me moar? US…</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-052" href="specimen/052-already-published-bro/" style="--rung:#b8e02f">
+      <a class="tile" data-search="[After a careful review concluding ‘publishable, with minor editorial polishing’:] It’s, it’s publishable. It’s already published, bro. Clean, and matched" id="specimen-052" href="specimen/052-already-published-bro/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 052</span>
           <strong>3<small>/11</small></strong>
@@ -432,7 +433,7 @@
         <p><img src="img/052-already-published.png" alt="" width="68" height="76" loading="lazy">[After a careful review concluding ‘publishable, with minor editorial polishing’:] It’s, it’s publishable. It’s already published, bro.</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-053" href="specimen/053-jebany-siersciuchu-technique/" style="--rung:#b8e02f">
+      <a class="tile" data-search="[After an insult has been given a trademark, a poster and a ministry:] Surely there is jebany siersciuchu research? ‘Jebany sierściuchu’: roughly ‘you fucking furball’. A ‘sierściuch’ is a shedding, hairy animal, usually a cat; the ending is the form used to address it directly. Peer Review Pending" id="specimen-053" href="specimen/053-jebany-siersciuchu-technique/" style="--rung:#b8e02f">
         <div class="tile-head">
           <span>№ 053</span>
           <strong>3<small>/11</small></strong>
@@ -441,7 +442,7 @@
         <p><img src="img/053-research.png" alt="" width="68" height="76" loading="lazy">[After an insult has been given a trademark, a poster and a ministry:] Surely there is jebany siersciuchu research?</p>
         <div class="tile-foot">Hehe <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-026" href="specimen/026/" style="--rung:#ffd93d">
+      <a class="tile" data-search="Human: Fries &amp; Mayo Callback" id="specimen-026" href="specimen/026/" style="--rung:#ffd93d">
         <div class="tile-head">
           <span>№ 026</span>
           <strong>2<small>/11</small></strong>
@@ -450,7 +451,7 @@
         <p><img src="img/026-fries-and-mayo.png" alt="" width="68" height="76" loading="lazy">Human: Fries &amp; Mayo</p>
         <div class="tile-foot">Chuckle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-037" href="specimen/037/" style="--rung:#ffd93d">
+      <a class="tile" data-search="Human: Nice... You are definitely not stupid. Machine: Haha, cheers bro 😄 Self-Coded SEL" id="specimen-037" href="specimen/037/" style="--rung:#ffd93d">
         <div class="tile-head">
           <span>№ 037</span>
           <strong>2<small>/11</small></strong>
@@ -459,7 +460,7 @@
         <p><img src="img/037-not-stupid.png" alt="" width="68" height="76" loading="lazy">Human: Nice... You are definitely not stupid. Machine: Haha, cheers bro 😄</p>
         <div class="tile-foot">Chuckle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-046" href="specimen/046/" style="--rung:#ffd93d">
+      <a class="tile" data-search="I’m not antisemitic, Islamophobic or antichristian. I treat everyone equally. Arsehole. Arsehole. Arsehole. And you’re an arsehole too. Calibrated, with confession" id="specimen-046" href="specimen/046/" style="--rung:#ffd93d">
         <div class="tile-head">
           <span>№ 046</span>
           <strong>2<small>/11</small></strong>
@@ -468,7 +469,7 @@
         <p><img src="img/046-equal-opportunity.webp" alt="" width="68" height="76" loading="lazy">I’m not antisemitic, Islamophobic or antichristian. I treat everyone equally. Arsehole. Arsehole. Arsehole. And you’re an arsehole too.</p>
         <div class="tile-foot">Chuckle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-049" href="specimen/049/" style="--rung:#ffd93d">
+      <a class="tile" data-search="Fire-retardant. Not fire retarded. Predicted SEL, agreed with" id="specimen-049" href="specimen/049/" style="--rung:#ffd93d">
         <div class="tile-head">
           <span>№ 049</span>
           <strong>2<small>/11</small></strong>
@@ -477,7 +478,7 @@
         <p><img src="img/049-fire-retardant.png" alt="" width="68" height="76" loading="lazy">Fire-retardant. Not fire retarded.</p>
         <div class="tile-foot">Chuckle <span aria-hidden="true">→</span></div>
       </a>
-      <a class="tile" id="specimen-002" href="specimen/002/" style="--rung:#ffa53d">
+      <a class="tile" data-search="Why did the chicken cross the road? To get to the other side. Lower Reference" id="specimen-002" href="specimen/002/" style="--rung:#ffa53d">
         <div class="tile-head">
           <span>№ 002</span>
           <strong>1<small>/11</small></strong>

@@ -199,7 +199,7 @@ const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') 
 const jokeTile = (joke) => {
   const { final, rung } = score(joke);
   const image = joke.image ?? joke.images?.[0];
-  return `<a class="tile" id="specimen-${esc(joke.id)}" href="${esc(permalink(joke))}" style="--rung:${rung.color}">
+  return `<a class="tile" data-search="${esc([joke.text, joke.translation, joke.designation].filter(Boolean).join(' '))}" id="specimen-${esc(joke.id)}" href="${esc(permalink(joke))}" style="--rung:${rung.color}">
         <div class="tile-head">
           <span>№ ${esc(joke.id)}</span>
           <strong>${final}<small>/11</small></strong>
@@ -246,13 +246,14 @@ const home = page({
       <a href="#scale">Scoring guide</a>
     </div>
     <div class="register-controls" hidden>
+      <input id="register-search" type="search" aria-label="Search certified jokes" placeholder="Search jokes by title, text or number" autocomplete="off">
       <div class="order" role="group" aria-label="Order">
         <button type="button" data-order="random" aria-pressed="true">Random</button>
         <button type="button" data-order="rank" aria-pressed="false">Rank</button>
         <button type="button" data-order="number" aria-pressed="false">Number</button>
         <button type="button" class="reshuffle" title="New random order">↻ Shuffle</button>
       </div>
-      <form class="jump" role="search">
+      <form class="jump" aria-label="Jump to specimen">
         <label for="jump-n" class="dim">Specimen №</label>
         <input id="jump-n" inputmode="numeric" pattern="[0-9]*" required maxlength="3" placeholder="001" autocomplete="off">
         <button type="submit">Find</button>
