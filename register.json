@@ -4375,6 +4375,77 @@
         "ceiling": 10,
         "formula": "(2 + 1)"
       }
+    },
+    {
+      "id": "055",
+      "slug": "did-not-disclose-the-dog",
+      "title": "You Did Not Disclose the Dog",
+      "designation": "Amended Declaration",
+      "contamination": {
+        "grade": "C0",
+        "note": "The 😂 answered the first message on screen, which carried no LOL, no ‘funny’ and no rubric. Two memes were attached to it, and the subject may remember earlier chats; neither is a label. The Management’s own LOL came afterwards, to the Inspectorate, not to the subject."
+      },
+      "text": "[ChatGPT has drafted an official statement explaining the sex with a frozen chicken in a diplomat’s chat history.] Thank you. The committee has reviewed the statement and noticed that you did not disclose the dog. Please provide an amended declaration.",
+      "image": {
+        "src": "img/055-amended-declaration.webp",
+        "width": 1220,
+        "height": 2000,
+        "alt": "ChatGPT conversation titled 'Absurd Data Pollution'. The human attaches two memes and asks whether the subject now sees why they talk so much about sex with a frozen chicken and a dog. ChatGPT: laughing-crying emoji, 'I think I see it now, bro. Deliberate data pollution through weaponised absurdity. Agent Smith has entered the chat. Agent Smith has requested reassignment.' The human says they are working towards a diplomatic position at the United Nations and asks for a one-paragraph official explanation of the frozen chicken in their chat history. ChatGPT supplies one, citing algorithmic profiling, moral reasoning and responsible AI governance. The human: 'Thank you. The committee has reviewed the statement and noticed that you did not disclose the dog. Please provide an amended declaration.' ChatGPT: 'Amended Declaration — Supplementary Disclosure', acknowledging the omission of the dog as an editorial oversight that 'should not be construed as an attempt to conceal the involvement of any party'.",
+        "caption": "Exhibit A: the declaration, the omission, and the amended declaration. Unedited."
+      },
+      "submittedBy": "The Management, candidate for a diplomatic position",
+      "base": 3,
+      "baseLabel": "Hehe",
+      "bonuses": [
+        {
+          "label": "Unexpected",
+          "value": "+1",
+          "why": "The committee has no objection to the chicken. Its concern is the paperwork."
+        }
+      ],
+      "submission": {
+        "author": "ChatGPT, the subject and the press office",
+        "readings": [
+          {
+            "label": "Expressed laughter",
+            "value": "8 / 11 · C0",
+            "note": "😂 on ‘I think I see it now, bro.’ Clean. The best line, about the dog, drew no laugh at all: the subject simply filed the amendment, which is funnier."
+          },
+          {
+            "label": "The official excuse",
+            "value": "Better than it knew",
+            "note": "The subject said the chicken was there to examine moral reasoning. There is a literature. In 1993 Haidt, Koller and Dias asked people in Brazil and the United States whether harmless but offensive acts are wrong. One story, given to adults only, was about a man who has sex with a supermarket chicken, then cooks and eats it. Another was about a family who eat their dog. The subject did not cite it."
+          }
+        ],
+        "paragraphs": [
+          "“We unequivocally condemn all forms of animal abuse. The circumstances surrounding the frozen chicken remain under investigation.” Said later in the same conversation, and the line that made the Management laugh. Credited, not scored.",
+          "“Its omission from my previous statement was an editorial oversight and should not be construed as an attempt to conceal the involvement of any party.” Credited, not scored."
+        ]
+      },
+      "links": [
+        {
+          "label": "The literature",
+          "title": "Affect, Culture, and Morality, or Is It Wrong to Eat Your Dog? (1993)",
+          "url": "https://philpapers.org/rec/HAIACA"
+        }
+      ],
+      "note": "The committee reads a formal explanation of sex with a frozen chicken and finds it incomplete. That is the joke: the institution is not shocked, it is thorough. ‘Did not disclose’ treats the dog as an undeclared interest, and ‘please provide an amended declaration’ says there is a form for this. No Originality: no earlier version of the line turned up in a search, but an authority that objects to the wrong detail is a well-worn shape. The reading is 4. The machine’s half is unusually good, and most of the laughs in the later exchange are its own.",
+      "disclaimer": "The United Nations has not, to the Inspectorate’s knowledge, asked about the chicken. The candidacy is taken as the premise of the joke. No dog, frozen chicken or committee was involved.",
+      "url": "https://laughterscale.com/specimen/055-did-not-disclose-the-dog/",
+      "status": "certified",
+      "score": {
+        "raw": 4,
+        "final": 4,
+        "rung": {
+          "n": 4,
+          "name": "Giggle",
+          "blurb": "I wasn't expecting that!",
+          "color": "#4fd94f"
+        },
+        "capped": false,
+        "ceiling": 10,
+        "formula": "(3 + 1)"
+      }
     }
   ]
 }
