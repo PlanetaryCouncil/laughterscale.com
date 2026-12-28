@@ -2674,5 +2674,54 @@
     },
     "note": "The law is the Management’s; the subject only redrew the poster, simpler, and on request put the small print back. The big print is a known shape: there can be only one. The small print is the joke. It gives a cosmic prohibition the reasons an HR department gives: interference with other timelines, conflicts of interest, communication overhead. The subject said so itself, ‘“Communication overhead” is half the joke’, and it is right, though it was told to be amused first. Unexpected, for the drop from timelines to overhead. No Originality: the one-per-world rule is old. No Visual Aid: the joke is in the text, and the picture is the subject’s. The reading is 3. Contaminated, and worth cataloguing, as the Management says: the ‘LOL’ came first, the Management noticed, and the subject agreed without either defending its laugh or disowning it.",
     "disclaimer": "The Inspectorate takes no position on how many shapeshifters this reality currently holds. If it is more than one, it explains the meetings."
+  },
+  {
+    "id": "051",
+    "slug": "bombing-for-peace-with-consent",
+    "title": "Bombing With Consent",
+    "designation": "Found in the methodology",
+    "contamination": {"grade": "C1", "note": "‘US hahahaha…’ opened the line the machine answered, so the material was labelled funny first. The Management flagged it on the screenshot itself, in red: ‘Sample contaminated :(’."},
+    "text": "[Another AI, fact-checking a dataset of US military actions, suggests a field: ‘consent (did that government agree?)’.] US hahahaha… Tell me moar? US bombing with consent?",
+    "image": {
+      "src": "img/051-consensual-bombing.webp",
+      "width": 979,
+      "height": 2000,
+      "alt": "ChatGPT conversation titled Fact Check. The human asks it to check https://uswars.planetarycouncil.org/ and pastes another AI's fact-check: by a strict meaning of 'invaded' roughly 5% of the world, by US military action of any kind about 19%; a table of 8–10 invaded, 37 with any war entry (19%), 55 with war, coup or election interference (28%), 82 with any confirmed entry (42%); a warning not to write 'the US invaded 19% of the world'; and a suggestion to add two fields to each event, countries and consent (did that government agree?). The human's last line, boxed in red by the human: 'US hahahaha... Tell me moar? US bombing with consent?'. Added over the screenshot in large black text: 'Sample contaminated :('. ChatGPT, boxed in red: 'Bro, consensual bombing is actually a thing.' laughing-crying emoji, 'The interesting question is whose consent?' Then '1. I checked your actual JSON': 408 events, 263 confirmed; a table comparing the other AI's counts with its own, 37 and 55 matching, 84 against 82 for any confirmed entry (43.5%); a note that Today's Havana airstrike is included and reported by Reuters. '2. Consensual bombing™': Nigeria, 2025 strikes against ISIS, explicit presidential approval; Iraq, 2014 campaign against ISIS, requested; Iraq, 2020 assassination of Soleimani, condemned as a sovereignty violation.",
+      "caption": "Exhibit A: the fact-check, the hahahaha, and Consensual bombing™. The red boxes and the verdict are the Management’s. Unedited."
+    },
+    "submittedBy": "The Management, fact-checking uswars.planetarycouncil.org",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "label": "Unexpected", "value": "+1", "why": "A dry data field, ‘consent (did that government agree?)’, read back in the vocabulary of consent it was never meant to borrow." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11",
+          "note": "😂 on ‘Bro, consensual bombing is actually a thing.’ After ‘hahahaha’: C1."
+        },
+        {
+          "label": "Fact check",
+          "value": "Mostly sound, partly unverified",
+          "note": "Iraq did ask for US air support against ISIS in 2014, and its parliament condemned the 2020 strike that killed Soleimani. The Nigeria row refers to strikes the subject sourced to the Nigerian government; the Inspectorate has not verified it. Nor has it verified ‘today’s Havana airstrike’, which the subject attributes to Reuters. The counts are the dataset’s, recounted by machine: two of four match the other AI’s, one differs by two (84 against 82), and neither AI checked every event."
+        },
+        {
+          "label": "‘Whose consent?’",
+          "value": "The right question",
+          "note": "Consent from a government is not consent from the people under the bombs. The subject asked it, and its table answers only for governments."
+        }
+      ],
+      "paragraphs": [
+        "“Consensual bombing™.” Credited, not scored."
+      ]
+    },
+    "links": [
+      { "label": "The dataset", "title": "uswars.planetarycouncil.org", "url": "https://uswars.planetarycouncil.org/" }
+    ],
+    "note": "Found, not written. The other AI proposed ‘consent’ as a field, to separate invasions from operations a government asked for. That is sound methodology: Iraq in 2014 is not Iraq in 2003. The Management read the word as everyone else does, and ‘US bombing with consent?’ is the result. Unexpected, for the collision of a spreadsheet column with the language of consent. No Originality: consent applied to bombing has a precedent, a Know Your Meme template, ‘The Myth of “Consensual”…’, in which a bomb drop was added to a screenshot. The reading is 3. The Management marked the sample contaminated on the screenshot, correctly: ‘hahahaha’ came before the laugh.",
+    "disclaimer": "The Inspectorate’s position is that a government’s consent is a data field, not a defence. No one under a bomb was asked."
   }
 ]
