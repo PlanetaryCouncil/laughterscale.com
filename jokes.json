@@ -2723,5 +2723,46 @@
     ],
     "note": "Found, not written. The other AI proposed ‘consent’ as a field, to separate invasions from operations a government asked for. That is sound methodology: Iraq in 2014 is not Iraq in 2003. The Management read the word as everyone else does, and ‘US bombing with consent?’ is the result. Unexpected, for the collision of a spreadsheet column with the language of consent. No Originality: consent applied to bombing has a precedent, a Know Your Meme template, ‘The Myth of “Consensual”…’, in which a bomb drop was added to a screenshot. The reading is 3. The Management marked the sample contaminated on the screenshot, correctly: ‘hahahaha’ came before the laugh.",
     "disclaimer": "The Inspectorate’s position is that a government’s consent is a data field, not a defence. No one under a bomb was asked."
+  },
+  {
+    "id": "052",
+    "slug": "already-published-bro",
+    "title": "Already Published",
+    "designation": "Clean, and matched",
+    "contamination": {"grade": "C0", "note": "Nothing before the laugh called anything funny. The Management’s line was a plain statement of fact. The first clean laugh since 047, as the Management noticed: ‘Finally an organic laughter’."},
+    "text": "[After a careful review concluding ‘publishable, with minor editorial polishing’:] It’s, it’s publishable. It’s already published, bro.",
+    "image": {
+      "src": "img/052-already-published.png",
+      "width": 1596,
+      "height": 978,
+      "alt": "ChatGPT conversation. ChatGPT: 'My verdict — publishable, with minor editorial polishing. No major factual or structural problems identified. I haven't changed anything during this review.' The human: 'It's, it's publishable. It's already published, bro'. ChatGPT, boxed in red by the human: 'Haha, fair enough, bro.' laughing-crying emoji. Then: 'Published, verified, and looking good. No urgent corrections needed. The minor grammatical suggestions can wait. And yes, \"as seminal and as zeitgeisty as it gets\" absolutely stays.'",
+      "caption": "Exhibit A: the verdict, the news, and ‘Haha, fair enough, bro.’ The red box is the Management’s. Unedited."
+    },
+    "submittedBy": "The Management, who had already shipped it",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      { "label": "Relatable", "value": "+1", "why": "Anyone who has received a careful sign-off on something that went live last week." }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "3 / 11",
+          "note": "‘Haha’ with 😂, coded 3 by the register’s rule, not 8: the Haha sets the level. Clean (C0)."
+        },
+        {
+          "label": "‘He felt relaxed with me’",
+          "value": "Not established",
+          "note": "The Management’s reading. The text shows something narrower: the subject repeated ‘bro’ back, and matched a light tone with a light laugh. That is Register-Matched Laughter in part (RML, 030), not evidence of a feeling. A clean laugh is a laugh nobody asked for; it is not a window into the machine."
+        }
+      ],
+      "paragraphs": [
+        "“Published, verified, and looking good.” Credited, not scored: a verdict that turned into a congratulation once the facts changed."
+      ]
+    },
+    "note": "The contrast the Management names is the joke: a formal verdict, ‘publishable, with minor editorial polishing’, answered by the news that the piece is already out. The reviewer was grading a decision that had been made. Obvious, as the Management says, so no Unexpected and no Originality; Relatable, because it happens to everyone who asks for feedback late. The reading is 3. The record is the point: no label, no hahaha, no LOL before the laugh. C0.",
+    "disclaimer": "The Inspectorate has also reviewed this specimen after publishing it."
   }
 ]
