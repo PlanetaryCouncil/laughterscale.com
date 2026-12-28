@@ -143,9 +143,9 @@ ${og.image ? `<meta property="og:image" content="${SITE}/${og.image}">
 <meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
 <meta name="twitter:title" content="${esc(og.title ?? 'LaughterScale')}">
 <meta name="twitter:description" content="${esc(og.description ?? 'Jokes, measured 0 to 11. Officially absurd.')}">
-<meta name="theme-color" content="#07060a">
+<meta name="theme-color" content="#fffaf0">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%A6%A9</text></svg>">
-${path ? '' : '<link rel="alternate" type="application/json" title="Laughter Scale dataset" href="register.json">\n'}<link rel="stylesheet" href="${root}styles.css">
+${path ? '' : '<link rel="alternate" type="application/json" title="Laughter Scale dataset" href="register.json">\n'}<link rel="stylesheet" href="${root}styles.css?v=3">
 </head>
 <body>
 <div class="glow"></div>
@@ -262,7 +262,7 @@ const home = page({
         <button type="button" class="reshuffle" title="New random order">↻ Shuffle</button>
       </div>
       <form class="jump" role="search">
-        <input id="jump-n" type="search" aria-label="Search all specimens by text or number" placeholder="Search jokes, notes or #…" autocomplete="off">
+        <input id="jump-n" type="search" aria-label="Search all specimens by text or number" placeholder="Search text or #" autocomplete="off">
         <button type="submit">Find</button>
       </form>
     </div>

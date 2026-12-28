@@ -1,13 +1,13 @@
-/* LaughterScale — dark neon, matching the JRA house artwork. */
+/* LaughterScale — sunny paper and rainbow readings. */
 
 :root {
-  --ink: #f4efe6;
-  --dim: #9a8f82;
-  --bg: #07060a;
-  --panel: #100d16;
-  --line: #241d2e;
-  --gold: #f6c445;
-  --flamingo: #ff5fa8;
+  --ink: #261943;
+  --dim: #615572;
+  --bg: #fffaf0;
+  --panel: #fff;
+  --line: #ddd4e5;
+  --gold: #934006;
+  --flamingo: #bc125f;
   --measure: 68rem;
 }
 
@@ -28,8 +28,8 @@ body {
   inset: -20% -20% auto -20%;
   height: 70vh;
   background:
-    radial-gradient(50% 60% at 30% 0%, rgba(255, 95, 168, 0.16), transparent 70%),
-    radial-gradient(45% 55% at 75% 10%, rgba(154, 107, 255, 0.14), transparent 70%);
+    radial-gradient(50% 60% at 30% 0%, #ffde86, transparent 70%),
+    radial-gradient(45% 55% at 75% 10%, #ffcae3, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -71,7 +71,7 @@ h1 {
   line-height: 0.95;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  background: linear-gradient(96deg, #f6c445, #fff3c4 32%, #ffd9e8 58%, #c86bff);
+  background: linear-gradient(100deg, #db4310 8%, #c51263 48%, #6528c7 90%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -97,6 +97,11 @@ h1 {
   letter-spacing: 0.04em;
   color: var(--dim);
   background: rgba(255, 255, 255, 0.02);
+}
+
+/* Darker variants keep coloured lettering legible on light paper. */
+.rung, .tile, .specimen {
+  --rung-ink: color-mix(in srgb, var(--rung) 38%, #180b33);
 }
 
 /* ---------- the scale ---------- */
@@ -128,8 +133,7 @@ h1 {
   font-size: 1.7rem;
   font-weight: 800;
   line-height: 1;
-  color: var(--rung);
-  text-shadow: 0 0 18px color-mix(in srgb, var(--rung) 55%, transparent);
+  color: var(--rung-ink);
 }
 
 .rung-name {
@@ -138,7 +142,7 @@ h1 {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--rung) 78%, white);
+  color: var(--rung-ink);
 }
 
 .rung-blurb {
@@ -230,7 +234,7 @@ blockquote {
   margin: 0;
   font-size: clamp(1.05rem, 2.6vw, 1.3rem);
   line-height: 1.55;
-  color: #fdf8ef;
+  color: var(--ink);
 }
 
 .exhibit { margin: 1.3rem 0 0; max-width: 32rem; }
@@ -282,7 +286,7 @@ blockquote {
   height: 2.2rem;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(16, 13, 22, 0.88);
+  background: var(--panel);
   color: var(--ink);
   font-size: 1.3rem;
   line-height: 1;
@@ -304,10 +308,10 @@ blockquote {
   border-left: 2px solid var(--rung);
   background: color-mix(in srgb, var(--rung) 8%, transparent);
   font-size: 0.86rem;
-  color: #c9bfb2;
+  color: #493d60;
 }
 
-.ceiling b { color: var(--rung); }
+.ceiling b { color: var(--rung-ink); }
 
 .attrib {
   margin-top: 0.9rem;
@@ -335,8 +339,7 @@ blockquote {
   font-size: 3.4rem;
   font-weight: 800;
   line-height: 1;
-  color: var(--rung);
-  text-shadow: 0 0 26px color-mix(in srgb, var(--rung) 50%, transparent);
+  color: var(--rung-ink);
 }
 
 .badge-num sup { font-size: 0.45em; }
@@ -348,7 +351,7 @@ blockquote {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--rung) 75%, white);
+  color: var(--rung-ink);
 }
 
 .math {
@@ -390,7 +393,7 @@ blockquote {
   border-top: 1px dashed var(--line);
   font-size: 0.92rem;
   line-height: 1.6;
-  color: #c9bfb2;
+  color: #493d60;
 }
 
 .submission {
@@ -400,11 +403,11 @@ blockquote {
   border-radius: 0.6rem;
   font-size: 0.9rem;
   line-height: 1.6;
-  color: #c9bfb2;
+  color: #493d60;
 }
 
 .submission-head b, .readings dt {
-  color: var(--rung);
+  color: var(--rung-ink);
   font-family: ui-sans-serif, system-ui, sans-serif;
   font-size: 0.7rem;
   font-weight: 700;
@@ -425,7 +428,7 @@ blockquote {
   margin-top: 0.9rem;
   font-size: 0.9rem;
   line-height: 1.6;
-  color: #c9bfb2;
+  color: #493d60;
 }
 
 .reply b {
@@ -478,7 +481,7 @@ blockquote {
   color: var(--dim);
 }
 
-.disclaimer b { color: #b8ada0; }
+.disclaimer b { color: var(--ink); }
 
 .creed {
   margin: 1.2rem 0 0;
@@ -509,7 +512,7 @@ blockquote {
 .specimen.withdrawn .badge { opacity: 0.55; }
 .specimen.withdrawn .badge-num { text-decoration: line-through; text-decoration-thickness: 2px; }
 .lede:has(+ .lede) { margin-bottom: 0.8rem; }
-.translation { margin: -0.4rem 0 1rem; font-size: 0.92rem; line-height: 1.55; color: #c9bfb2; font-style: italic; }
+.translation { margin: -0.4rem 0 1rem; font-size: 0.92rem; line-height: 1.55; color: #493d60; font-style: italic; }
 .translation .dim { font-style: normal; }
 
 /* ---------- permalinks, sharing, specimen pages ---------- */
@@ -602,18 +605,21 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 }
 .register-heading { margin-bottom: .7rem; }
 .register-heading h2 { margin: 0; letter-spacing: .1em; color: var(--ink); }
-.register-count { font-weight: 400; letter-spacing: normal; text-transform: none; color: #bcb3c9; margin-left: .35rem; }
+.register-count { font-weight: 400; letter-spacing: normal; text-transform: none; color: var(--dim); margin-left: .35rem; }
 .register-controls { margin-bottom: 1rem; }
 .register-controls[hidden], #register .pager[hidden], .tile[hidden] { display: none; }
 .order, .jump { display: flex; align-items: center; gap: .35rem; }
 .register-controls button, .jump input, #register .pager button {
-  font: inherit; color: var(--ink); background: #191420; border: 1px solid #393042;
+  font: inherit; color: var(--ink); background: var(--panel); border: 1px solid #bcb0ca;
   border-radius: .65rem; padding: 0 .8rem; cursor: pointer; min-height: 44px; min-width: 44px;
 }
-.jump { flex: 1 1 18rem; max-width: 30rem; }
-.jump input { font-size: 1rem; flex: 1; width: 0; cursor: text; }
+/* Keep the search form on its own row at every viewport width. */
+.jump { flex: 0 0 100%; min-width: 0; }
+.register-controls .jump button { flex: none; white-space: nowrap; background: #6734cc; color: white; border-color: #6734cc; padding-inline: 1rem; font-weight: 700; }
+.jump input::placeholder { color: var(--dim); opacity: 1; }
+.jump input { font-size: 1rem; flex: 1 1 auto; min-width: 0; width: 100%; border-color: #917fa8; cursor: text; }
 .jump input:focus-visible { outline: 2px solid var(--flamingo); }
-.tile mark { background: var(--gold); color: var(--bg); }
+.tile mark { background: #ffdf49; color: var(--ink); }
 .empty { text-align: center; padding: 1rem 0; }
 .register-controls .reshuffle { color: var(--flamingo); }
 .register-controls button:hover, #register .pager button:hover:enabled { border-color: var(--flamingo); }
@@ -625,24 +631,24 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 #register .specimens { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .85rem; }
 .tile {
   display: flex; flex-direction: column; padding: 1rem 1.1rem .8rem;
-  background: linear-gradient(145deg, color-mix(in srgb, var(--rung) 8%, #14101c), #100e17 70%);
-  border: 1px solid color-mix(in srgb, var(--rung) 27%, #241d2e);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--rung) 17%, white), white 80%);
+  border: 1px solid color-mix(in srgb, var(--rung) 55%, #ddd4e5);
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--rung) 45%, white);
   border-radius: 1rem; text-decoration: none; color: var(--ink);
 }
 .tile:is(:hover,:focus-visible,:target) { border-color: var(--rung); box-shadow: 0 0 0 1px var(--rung); }
 .tile-head, .tile-foot { display: flex; align-items: center; justify-content: space-between; font: 600 .8rem/1.2 system-ui,sans-serif; }
-.tile-head { color: #c0b7cc; font-variant-numeric: tabular-nums; }
-.tile-head strong { color: var(--rung); font-size: 1.5rem; line-height: 1; }
+.tile-head { color: var(--dim); font-variant-numeric: tabular-nums; }
+.tile-head strong { background: var(--rung); color: #1c1032; padding: .24rem .65rem; border-radius: 2rem; font-size: 1.5rem; line-height: 1; }
 .tile-head small { font-size: .82rem; margin-left: .1rem; }
 .tile h3 { margin: .45rem 0; font-size: 1.25rem; line-height: 1.16; letter-spacing: -.025em; }
-.tile p { margin: 0 0 .75rem; font-size: 1.06rem; line-height: 1.4; color: #e5dfec; }
+.tile p { margin: 0 0 .75rem; font-size: 1.06rem; line-height: 1.4; color: var(--ink); }
 .tile img { float: right; object-fit: cover; object-position: top; margin: .25rem 0 .25rem .7rem; border-radius: .4rem; }
-.tile-foot { margin-top: auto; color: var(--rung); }
+.tile-foot { margin-top: auto; color: var(--rung-ink); }
 .tile-foot span { font-size: 1.2rem; }
 @media (max-width: 44rem) {
-  .order, .jump { width: 100%; }
+  .order { width: 100%; }
   .order button { flex: auto; padding: 0 .2rem; font-size: clamp(.74rem, 3.5vw, .85rem); }
-  .jump { max-width: none; }
   #register .pager { gap: .25rem; }
   .scale { grid-template-columns: repeat(3, minmax(0,1fr)); }
   .rung-name { font-size: .65rem; }
