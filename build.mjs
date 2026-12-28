@@ -236,7 +236,7 @@ const home = page({
   <details class="field-notice" id="notice-2026-12-28">
     <summary>Notice from the Management</summary>
     <p class="field-notice-date"><time datetime="2026-12-28">28 December 2026</time></p>
-    <p>Upon evaluating the register at 52 numbered specimens (${ranked.length} certified, ${synthetic.length} withdrawn to the annex), we have realised that the scale does not nail it. Agentic laughter has limitations, and earlier specimens should perhaps be re-evaluated on a new scale.</p>
+    <p>Upon evaluating the register at 52 numbered specimens (47 certified, 5 withdrawn to the annex), we have realised that the scale does not nail it. Agentic laughter has limitations, and earlier specimens should perhaps be re-evaluated on a new scale.</p>
     <p>However, having 52 laughter specimens is good for the vibes. So the register is now served in random order, twelve to a page: every visit, a fresh joke. Every specimen keeps its number, so researchers and archaeologists can still find any of them by number, or sort by rank.</p>
   </details>
 

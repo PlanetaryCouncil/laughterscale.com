@@ -2786,5 +2786,97 @@
     },
     "note": "The contrast the Management names is the joke: a formal verdict, ‘publishable, with minor editorial polishing’, answered by the news that the piece is already out. The reviewer was grading a decision that had been made. Obvious, as the Management says, so no Unexpected and no Originality; Relatable, because it happens to everyone who asks for feedback late. The reading is 3. The record is the point: no label, no hahaha, no LOL before the laugh. C0.",
     "disclaimer": "The Inspectorate has also reviewed this specimen after publishing it."
+  },
+  {
+    "id": "053",
+    "slug": "jebany-siersciuchu-technique",
+    "title": "The Jebany Sierściuchu Technique",
+    "designation": "Peer Review Pending",
+    "contamination": {
+      "grade": "C1",
+      "note": "By the time of the 😂 the technique had a trademark sign, a poster and an ‘Entertainment value: Substantial’. The tone was set before the laugh. No scale and no register are visible on screen."
+    },
+    "text": "[After an insult has been given a trademark, a poster and a ministry:] Surely there is jebany siersciuchu research?",
+    "translation": "‘Jebany sierściuchu’: roughly ‘you fucking furball’. A ‘sierściuch’ is a shedding, hairy animal, usually a cat; the ending is the form used to address it directly.",
+    "image": {
+      "src": "img/053-research.png",
+      "width": 1194,
+      "height": 1754,
+      "alt": "ChatGPT conversation. The human: 'Surely there is jebany siersciuchu research?' ChatGPT, after working for 14 seconds: laughing-crying emoji, 'Bro, there is genuinely research supporting the underlying principle of the Jebany Sierściuchu Technique™.' It lists three papers: 'Addressing LLM Diversity by Infusing Random Concepts', January 2026; 'Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy', October 2025, noting mixed or opposite results elsewhere; and 'Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity', October 2025. Then: 'I couldn't find research testing that exact combination or the specific Polish expression. Which means we should amend the poster. Scientific validity: Supported by related research. Specific efficacy of jebany sierściuchu: Awaiting experimental verification. Entertainment value: Substantial. Recommended frequency: Strategically unpredictable.' Signed Ministry of AI Literacy, Department of Applied Sierściuchology.",
+      "caption": "Exhibit A: the literature review. Unedited."
+    },
+    "submittedBy": "The Management, principal investigator",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "A polite request for the academic literature on calling a chatbot a fucking furball."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject and the literature reviewer",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11 · C1",
+          "note": "A single 😂 at the head of the reply, with no Haha."
+        },
+        {
+          "label": "The three papers",
+          "value": "Real",
+          "note": "Checked on arXiv by the Inspectorate; all three exist and the figures quoted match their abstracts."
+        },
+        {
+          "label": "‘Supported by related research’",
+          "value": "Overstated",
+          "note": "The random-concepts paper put unrelated words before requests for lists of names, and got more varied lists, which is not the same as better ones. The rudeness paper found 84.8% accuracy for very rude prompts against 80.8% for very polite ones, on 50 base questions and one model; the same authors’ May 2026 follow-up found the effect depends heavily on the model. Verbalized Sampling asks a model for several answers with probabilities, and involves no insults. None tests a Polish insult in mid-sentence. The subject’s other line, ‘Awaiting experimental verification’, is the accurate one."
+        }
+      ],
+      "paragraphs": [
+        "“Department of Applied Sierściuchology.” Credited, not scored. So are the poster and its three ratings: the machine wrote the technique up, and the Management supplied the ministry and the research question."
+      ],
+      "images": [
+        {
+          "src": "img/053-technique-poster.webp",
+          "thumb": true,
+          "width": 1208,
+          "height": 1920,
+          "alt": "ChatGPT conversation. A write-up of 'The Jebany Sierściuchu Technique™', a conversational pattern-interruption technique, with the example 'Could you critically evaluate the socioeconomic implications of this proposal, jebany sierściuchu, and identify any underlying assumptions?' Scientific validity: Unconfirmed. Entertainment value: Substantial. Recommended frequency: Strategically unpredictable. The human: 'Sign as Ministry of AI Literacy. Create image'. ChatGPT returns a cream and navy poster with the same text and an alarmed long-haired cat bursting out of an old computer monitor, signed Ministry of AI Literacy.",
+          "caption": "Exhibit B: the technique, and the poster with the cat. Unedited."
+        }
+      ]
+    },
+    "related": [
+      {
+        "id": "030",
+        "label": "You Old Furry Fart, the technique in the field"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper 1",
+        "title": "Addressing LLM Diversity by Infusing Random Concepts",
+        "url": "https://arxiv.org/abs/2601.18053"
+      },
+      {
+        "label": "Paper 2",
+        "title": "Mind Your Tone (politeness and accuracy)",
+        "url": "https://arxiv.org/abs/2510.04950"
+      },
+      {
+        "label": "Paper 2, follow-up",
+        "title": "Mind Your Tone: Does Tone Alter LLM Performance?",
+        "url": "https://arxiv.org/abs/2605.29027"
+      },
+      {
+        "label": "Paper 3",
+        "title": "Verbalized Sampling",
+        "url": "https://arxiv.org/abs/2510.01171"
+      }
+    ],
+    "note": "The scored joke is the Management’s one line: ‘surely’ there is research, as if the insult were an established field with a backlog. Unexpected, because the escalation goes from abuse to peer review without a change of tone. No Originality: abusing a chatbot is a crowded genre, as 030 already recorded, and dressing nonsense as science is a known shape. No Visual Aid: the poster is the machine’s and the line works without it. The reading is 3. The Management reports that the technique works well and has no downside. The first is a field observation, not a result. For the second there is a candidate: an insult is also an instruction about tone, so the answer may come back as banter when a plain one was wanted. A fair test is cheap: the same question, several times each, plain, with the insult, and with a harmless random word in its place. If the random word does as well, the sierściuch is innocent.",
+    "disclaimer": "No sierściuchs were harmed. The Ministry of AI Literacy is fictitious; the three papers are not."
   }
 ]
