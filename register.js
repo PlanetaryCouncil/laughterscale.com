@@ -32,19 +32,29 @@
     save();
     order.forEach((c, i) => { wrap.appendChild(c); c.hidden = Math.floor(i / PER) !== page; });
     const from = page * PER + 1, to = Math.min(order.length, from + PER - 1);
-    count.textContent = `Specimens ${from}–${to} of ${order.length}, ${mode === 'random' ? 'in random order' : mode === 'rank' ? 'by rank' : 'by number'}.`;
+    count.textContent = `${from}–${to} of ${order.length}`;
     controls.querySelectorAll('[data-order]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.order === mode)));
     let h = `<button type="button" data-page="${page - 1}" ${page ? '' : 'disabled'} aria-label="Previous page">‹</button>`;
     for (let p = 0; p < pages(); p++) h += `<button type="button" data-page="${p}" ${p === page ? 'aria-current="page"' : ''}>${p + 1}</button>`;
     h += `<button type="button" data-page="${page + 1}" ${page < pages() - 1 ? '' : 'disabled'} aria-label="Next page">›</button>`;
     pager.innerHTML = h;
   };
-  const set = (m) => { mode = m; order = sorted(); page = 0; draw(); };
+  // A stale deep link would undo a page or sort change on reload.
+  const clearTarget = () => {
+    const url = new URL(location.href);
+    url.hash = '';
+    url.searchParams.delete('order');
+    history.replaceState(null, '', url);
+  };
+  const set = (m) => { clearTarget(); mode = m; order = sorted(); page = 0; draw(); };
   const goTo = (id, scroll) => {
     const i = order.findIndex((c) => num(c) === id);
     if (i < 0) return false;
     page = Math.floor(i / PER); draw();
-    if (scroll) order[i].scrollIntoView({ block: 'start' });
+    if (scroll) {
+      order[i].focus({ preventScroll: true });
+      order[i].scrollIntoView({ block: 'start' });
+    }
     return true;
   };
   controls.hidden = false; pager.hidden = false;
@@ -61,7 +71,7 @@
   });
   pager.addEventListener('click', (e) => {
     const b = e.target.closest('[data-page]'); if (!b || b.disabled) return;
-    page = Number(b.dataset.page); draw(); reg.scrollIntoView({ block: 'start' });
+    clearTarget(); page = Number(b.dataset.page); draw(); reg.scrollIntoView({ block: 'start' });
   });
   const input = controls.querySelector('#jump-n');
   controls.querySelector('.jump').addEventListener('submit', (e) => {

@@ -145,7 +145,7 @@ ${og.image ? `<meta property="og:image" content="${SITE}/${og.image}">
 <meta name="twitter:description" content="${esc(og.description ?? 'Jokes, measured 0 to 11. Officially absurd.')}">
 <meta name="theme-color" content="#07060a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%A6%A9</text></svg>">
-<link rel="stylesheet" href="${root}styles.css">
+${path ? '' : '<link rel="alternate" type="application/json" title="Laughter Scale dataset" href="register.json">\n'}<link rel="stylesheet" href="${root}styles.css">
 </head>
 <body>
 <div class="glow"></div>
@@ -195,23 +195,83 @@ ${body}
 </html>
 `;
 
+const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
+const jokeTile = (joke) => {
+  const { final, rung } = score(joke);
+  const image = joke.image ?? joke.images?.[0];
+  return `<a class="tile" id="specimen-${esc(joke.id)}" href="${esc(permalink(joke))}" style="--rung:${rung.color}">
+        <div class="tile-head">
+          <span>№ ${esc(joke.id)}</span>
+          <strong>${final}<small>/11</small></strong>
+        </div>
+        <h3>${esc(joke.title)}</h3>
+        <p${joke.lang ? ` lang="${esc(joke.lang)}"` : ''}>${image ? `<img src="${esc(image.src)}" alt="" width="68" height="76" loading="lazy">` : ''}${esc(clip(joke.text, 155))}</p>
+        <div class="tile-foot">${esc(rung.name)} <span aria-hidden="true">→</span></div>
+      </a>`;
+};
+
+// Keep original fields and distinguish withdrawn self-assessments from certified scores.
+const dataset = {
+  version: 1,
+  site: SITE,
+  scale: SCALE,
+  specimens: jokes.map((joke) => ({
+    ...joke,
+    url: `${SITE}/${permalink(joke)}`,
+    status: joke.withdrawn ? 'withdrawn' : 'certified',
+    score: score(joke),
+  })),
+};
+writeFileSync(new URL('./register.json', import.meta.url), JSON.stringify(dataset, null, 2) + '\n');
+
 const home = page({
   title: 'LaughterScale — Measure the impact. Feel the effect.',
   description: 'An independent laboratory for comedic performance. Jokes measured 0 to 11, certified by the Joke Regulation Authority, Inspectorate of Satire.',
   body: `
-  <header class="masthead">
-    <p class="eyebrow">Independent Laboratory for Comedic Performance</p>
+  <header class="brand">
     <h1>The Laughter Scale</h1>
-    <p class="tagline">Measure the impact. Feel the effect.</p>
-    <p class="stamp">${ranked.length} specimens certified &middot; highest reading ${best} LOL units${best < 11 ? ' &middot; position 11 remains vacant' : ''}</p>
+    <div aria-hidden="true">${SCALE.map(r => `<i style="background:${r.color}"></i>`).join('')}</div>
   </header>
 
-  <aside class="field-notice" id="notice-2026-12-28" aria-label="Notice from the Management">
-    <p class="field-notice-date"><time datetime="2026-12-28">Monday 28 December 2026</time> &middot; Notice from the Management</p>
+  <details class="field-notice" id="notice-2026-12-28">
+    <summary>Notice from the Management</summary>
+    <p class="field-notice-date"><time datetime="2026-12-28">28 December 2026</time></p>
     <p>Upon evaluating the register at 52 numbered specimens (${ranked.length} certified, ${synthetic.length} withdrawn to the annex), we have realised that the scale does not nail it. Agentic laughter has limitations, and earlier specimens should perhaps be re-evaluated on a new scale.</p>
     <p>However, having 52 laughter specimens is good for the vibes. So the register is now served in random order, twelve to a page: every visit, a fresh joke. Every specimen keeps its number, so researchers and archaeologists can still find any of them by number, or sort by rank.</p>
-  </aside>
+  </details>
 
+  <section class="register" id="register">
+    <div class="register-heading">
+      <h2>The register <span class="register-count" aria-live="polite">${ranked.length} jokes</span></h2>
+      <a href="#scale">Scoring guide</a>
+    </div>
+    <div class="register-controls" hidden>
+      <div class="order" role="group" aria-label="Order">
+        <button type="button" data-order="random" aria-pressed="true">Random</button>
+        <button type="button" data-order="rank" aria-pressed="false">Rank</button>
+        <button type="button" data-order="number" aria-pressed="false">Number</button>
+        <button type="button" class="reshuffle" title="New random order">↻ Shuffle</button>
+      </div>
+      <form class="jump" role="search">
+        <label for="jump-n" class="dim">Specimen №</label>
+        <input id="jump-n" inputmode="numeric" pattern="[0-9]*" required maxlength="3" placeholder="001" autocomplete="off">
+        <button type="submit">Find</button>
+      </form>
+    </div>
+    <div class="specimens">
+      ${ranked.map(jokeTile).join('\n      ')}
+    </div>
+    <nav class="pager" aria-label="Register pages" hidden></nav>
+    <nav class="resources" aria-label="Community and data">
+      <a href="https://t.me/PlanetaryCouncil">Planetary Council on Telegram</a>
+      <a href="https://github.com/PlanetaryCouncil/laughterscale.com">GitHub</a>
+      <a href="register.json" download>Download JSON ↓</a>
+    </nav>
+    <script src="register.js" defer></script>
+    ${synthetic.length ? `<p class="annex-link"><a href="synthetic.html">Annex: ${synthetic.length} synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>` : ''}
+  </section>
+
+  <h2 id="scale">The scale · 0 to 11</h2>
   <section class="scale" aria-label="The scale, 0 to 11">
     ${SCALE.map(
       (r) => `<div class="rung" style="--rung:${r.color}">
@@ -258,32 +318,6 @@ const home = page({
     <p class="dim">Readings are field notes from one register, in one place, mostly in English and Polish, taken cold from screenshots without the live timing. They are calibrated, not universal.</p>
   </section>
 
-  <section class="register" id="register">
-    <h2>The register</h2>
-    <p class="lede">Certified specimens, served in random order, twelve to a page. Every visit, a fresh joke; every specimen keeps its number. Readings may decrease as you keep measuring.</p>
-    <div class="register-controls" hidden>
-      <div class="order" role="group" aria-label="Order">
-        <span class="dim">Order</span>
-        <button type="button" data-order="random" aria-pressed="true">Random</button>
-        <button type="button" data-order="rank" aria-pressed="false">By rank</button>
-        <button type="button" data-order="number" aria-pressed="false">By number</button>
-        <button type="button" class="reshuffle" title="New random order">Shuffle again</button>
-      </div>
-      <form class="jump" role="search">
-        <label for="jump-n" class="dim">Specimen №</label>
-        <input id="jump-n" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="001" autocomplete="off">
-        <button type="submit">Find</button>
-      </form>
-    </div>
-    <p class="register-count dim" aria-live="polite"></p>
-    <div class="specimens">
-      ${ranked.map((j) => jokeCard(j)).join('\n      ')}
-    </div>
-    <nav class="pager" aria-label="Register pages" hidden></nav>
-    <script src="register.js" defer></script>
-    ${synthetic.length ? `<p class="annex-link"><a href="synthetic.html">Annex: ${synthetic.length} synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>` : ''}
-  </section>
-
   <section class="vacancy">
     ${holder
       ? `<h2>Position 11 &mdash; Filled</h2>
@@ -291,7 +325,6 @@ const home = page({
     <p>Further applications will be held to the same standard.</p>`
       : `<h2>Position 11 &mdash; Vacant</h2>
     <p>No specimen has yet achieved <b>He Ran Out Of Oxygen And Died</b>. The Inspectorate does not expect to fill this position and is not accepting speculative applications.</p>`}
-    <p class="dim">Submissions: <a href="mailto:jokes@laughterscale.com">jokes@laughterscale.com</a></p>
   </section>
 `,
 });
@@ -433,7 +466,6 @@ const annex = page({
 });
 
 // One page per specimen, so each can be linked and previewed on its own.
-const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
 const specimenPage = (joke, list, listName, listHref) => {
   const { final, rung } = score(joke);
   const i = list.indexOf(joke);

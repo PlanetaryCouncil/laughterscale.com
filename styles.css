@@ -20,7 +20,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font: 400 17px/1.65 ui-serif, Georgia, 'Times New Roman', serif;
-  overflow-x: hidden;
+  overflow-wrap: anywhere;
 }
 
 .glow {
@@ -585,37 +585,63 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 .contamination { font-size: 0.85rem; margin: 0.6rem 0; padding: 0.5rem 0.7rem; border-left: 3px solid rgba(127,127,127,0.5); }
 .contamination .c-grade { font-weight: 700; margin-right: 0.3rem; }
 
-/* Dated notice from the Management */
-.field-notice {
-  max-width: 44rem;
-  margin: 0 auto clamp(2rem, 5vw, 3rem);
-  padding: 1rem 1.25rem;
-  border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
-  border-left: 4px solid var(--gold);
-  border-radius: 10px;
-  background: color-mix(in srgb, var(--gold) 6%, var(--panel));
-  line-height: 1.6;
-}
+/* Front page */
+.brand { text-align: center; }
+.brand h1 { font-size: clamp(1.48rem, 8vw, 4.7rem); text-transform: none; letter-spacing: -.05em; line-height: 1.15; }
+.brand div { display: flex; gap: 3px; max-width: 25rem; width: 70%; margin: .85rem auto 0; }
+.brand i { flex: 1; height: 5px; border-radius: 4px; }
+.field-notice { margin: .45rem auto 1.2rem; max-width: 42rem; }
+.field-notice summary { text-align: center; cursor: pointer; color: var(--gold); font: 500 .85rem/44px system-ui,sans-serif; }
 .field-notice p { margin: 0 0 .6rem; }
-.field-notice p:last-child { margin-bottom: 0; }
-.field-notice-date { color: var(--gold); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
-
-/* Register: random order, twelve to a page */
-.register-controls[hidden], .pager[hidden], .specimens > [hidden] { display: none !important; }
-.register-controls { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; justify-content: space-between; margin: 0 0 .5rem; }
-.register-controls .order, .register-controls .jump { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
-.register-controls button, .pager button {
-  font: inherit; font-size: .85rem; color: var(--ink); background: var(--panel);
-  border: 1px solid var(--line); border-radius: 999px; padding: .35rem .8rem; cursor: pointer; min-height: 2.25rem;
+.field-notice-date { color: var(--dim); font-size: .85rem; }
+#register, #scale, .tile, #contamination { scroll-margin-top: 1rem; }
+#register { margin-bottom: 3rem; }
+.register-heading, .register-controls, .resources, #register .pager {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .5rem; font: 500 .85rem/1.4 system-ui,sans-serif;
 }
-.register-controls button:hover, .pager button:hover:not([disabled]) { border-color: var(--flamingo); }
-.register-controls [aria-pressed="true"], .pager [aria-current="page"] { background: var(--flamingo); border-color: var(--flamingo); color: var(--bg); font-weight: 600; }
-.register-controls .reshuffle { border-style: dashed; }
-.register-controls input {
-  font: inherit; width: 4.5rem; padding: .35rem .6rem; min-height: 2.25rem; text-align: center;
-  color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px;
+.register-heading { margin-bottom: .7rem; }
+.register-heading h2 { margin: 0; letter-spacing: .1em; color: var(--ink); }
+.register-count { font-weight: 400; letter-spacing: normal; text-transform: none; color: #bcb3c9; margin-left: .35rem; }
+.register-controls { margin-bottom: 1rem; }
+.register-controls[hidden], #register .pager[hidden], .tile[hidden] { display: none; }
+.order, .jump { display: flex; align-items: center; gap: .35rem; }
+.register-controls button, .jump input, #register .pager button {
+  font: inherit; color: var(--ink); background: #191420; border: 1px solid #393042;
+  border-radius: .65rem; padding: 0 .8rem; cursor: pointer; min-height: 44px; min-width: 44px;
 }
-.register-count { font-size: .85rem; margin: 0 0 1rem; }
-.pager { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin: 1.5rem 0 .5rem; }
-.pager button { min-width: 2.25rem; }
-.pager button[disabled] { opacity: .35; cursor: default; }
+.jump input { font-size: 1rem; width: 4rem; text-align: center; cursor: text; }
+.register-controls .reshuffle { color: var(--flamingo); }
+.register-controls button:hover, #register .pager button:hover:enabled { border-color: var(--flamingo); }
+.register-controls [aria-pressed="true"], #register .pager [aria-current="page"] { background: var(--flamingo); color: var(--bg); font-weight: 700; }
+#register .pager, .resources { flex-direction: row; justify-content: center; margin-top: 1.3rem; }
+#register .pager button:disabled { opacity: .4; cursor: default; }
+.resources { gap: .5rem 1.3rem; }
+.resources a { padding: .6rem 0; }
+#register .specimens { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .85rem; }
+.tile {
+  display: flex; flex-direction: column; padding: 1rem 1.1rem .8rem;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--rung) 8%, #14101c), #100e17 70%);
+  border: 1px solid color-mix(in srgb, var(--rung) 27%, #241d2e);
+  border-radius: 1rem; text-decoration: none; color: var(--ink);
+}
+.tile:is(:hover,:focus-visible,:target) { border-color: var(--rung); box-shadow: 0 0 0 1px var(--rung); }
+.tile-head, .tile-foot { display: flex; align-items: center; justify-content: space-between; font: 600 .8rem/1.2 system-ui,sans-serif; }
+.tile-head { color: #c0b7cc; font-variant-numeric: tabular-nums; }
+.tile-head strong { color: var(--rung); font-size: 1.5rem; line-height: 1; }
+.tile-head small { font-size: .82rem; margin-left: .1rem; }
+.tile h3 { margin: .45rem 0; font-size: 1.25rem; line-height: 1.16; letter-spacing: -.025em; }
+.tile p { margin: 0 0 .75rem; font-size: 1.06rem; line-height: 1.4; color: #e5dfec; }
+.tile img { float: right; object-fit: cover; object-position: top; margin: .25rem 0 .25rem .7rem; border-radius: .4rem; }
+.tile-foot { margin-top: auto; color: var(--rung); }
+.tile-foot span { font-size: 1.2rem; }
+@media (max-width: 44rem) {
+  .order, .jump { width: 100%; }
+  .order button { flex: auto; padding: 0 .2rem; font-size: clamp(.74rem, 3.5vw, .85rem); }
+  .jump label { margin-right: auto; color: #bcb3c9; }
+  .jump input { width: 5rem; }
+  #register .pager { gap: .25rem; }
+  .scale { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .rung-name { font-size: .65rem; }
+  .rung-blurb { font-size: .78rem; }
+}
