@@ -2972,7 +2972,7 @@
     "designation": "Amended Declaration",
     "contamination": {
       "grade": "C0",
-      "note": "The 😂 answered the first message on screen, which carried no LOL, no ‘funny’ and no rubric. Two memes were attached to it, and the subject may remember earlier chats; neither is a label. The Management’s own LOL came afterwards, to the Inspectorate, not to the subject."
+      "note": "The 😂 answered the first message on screen, which carried no LOL, no ‘funny’ and no rubric. Two memes were attached to it, and the subject may remember earlier chats; neither is a label. The later 😂s in Exhibit B are C1: they follow ‘It’s a funny, funny nuance’."
     },
     "text": "[ChatGPT has drafted an official statement explaining the sex with a frozen chicken in a diplomat’s chat history.] Thank you. The committee has reviewed the statement and noticed that you did not disclose the dog. Please provide an amended declaration.",
     "image": {
@@ -3007,8 +3007,11 @@
         }
       ],
       "paragraphs": [
-        "“We unequivocally condemn all forms of animal abuse. The circumstances surrounding the frozen chicken remain under investigation.” Said later in the same conversation, and the line that made the Management laugh. Credited, not scored.",
+        "“We unequivocally condemn all forms of animal abuse. The circumstances surrounding the frozen chicken remain under investigation.” Exhibit B, and the line that made the Management laugh. It answered the Management’s remark that ‘unequivocally condemned’ sounds like a military press release: a condemnation where an explanation was asked for. Credited, not scored.",
         "“Its omission from my previous statement was an editorial oversight and should not be construed as an attempt to conceal the involvement of any party.” Credited, not scored."
+      ],
+      "images": [
+        {"src": "img/055-unequivocally.webp", "thumb": true, "width": 1044, "height": 1655, "alt": "The conversation continues. The human, as the committee, raises concerns about images of alleged dog abuse. ChatGPT: 'Second Amended Declaration — Clarification Regarding Canine Welfare', which unequivocally condemns animal abuse and notes that 'the distinction between the dog as an alleged perpetrator and the dog as an alleged victim warrants particular attention'. The human says 'unequivocally condemned' sounds like a press release from the Israeli Defense Force. ChatGPT: laughing-crying emoji, 'Bro, you caught me slipping into institutional crisis communications. We unequivocally condemn all forms of animal abuse. The circumstances surrounding the frozen chicken remain under investigation. The Committee requested an explanation. I provided a condemnation.' The human: 'They are buying it. Excuse may actually work. Thanks bro'. ChatGPT: laughing-crying emoji, 'Bro, we may have accidentally demonstrated your aptitude for diplomacy.' Asked for cheeky pushback, it offers: 'I trust the Committee will appreciate the irony that, in the course of investigating my suitability for diplomatic service, it has already provided me with several opportunities to demonstrate it.'", "caption": "Exhibit B: the second amended declaration, and the condemnation. Cropped by the Inspectorate: the final exchange is left out."}
       ]
     },
     "links": [
@@ -3016,6 +3019,16 @@
         "label": "The literature",
         "title": "Affect, Culture, and Morality, or Is It Wrong to Eat Your Dog? (1993)",
         "url": "https://philpapers.org/rec/HAIACA"
+      },
+      {
+        "label": "The frozen page",
+        "title": "frozen, on wordshaping.org",
+        "url": "https://wordshaping.org/frozen/"
+      },
+      {
+        "label": "On X",
+        "title": "@MarsitaTheUltra",
+        "url": "https://x.com/MarsitaTheUltra/status/2137674558832349687"
       }
     ],
     "note": "The committee reads a formal explanation of sex with a frozen chicken and finds it incomplete. That is the joke: the institution is not shocked, it is thorough. ‘Did not disclose’ treats the dog as an undeclared interest, and ‘please provide an amended declaration’ says there is a form for this. No Originality: no earlier version of the line turned up in a search, but an authority that objects to the wrong detail is a well-worn shape. The reading is 4. The machine’s half is unusually good, and most of the laughs in the later exchange are its own.",
