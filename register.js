@@ -6,8 +6,41 @@
   if (!cards.length) return;
   const PER = 12;
   const num = (c) => c.id.replace('specimen-', '');
-  cards.forEach((c, i) => { c.dataset.rank = i; });
   const controls = reg.querySelector('.register-controls');
+  const input = controls.querySelector('input[type=search]');
+  const index = JSON.parse(reg.querySelector('#search-index').textContent);
+  const annex = [...reg.querySelector('#withdrawn').content.children];
+  const empty = reg.querySelector('.empty');
+  const params = new URLSearchParams(location.search);
+  input.value = params.get('q') || '';
+  const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+    .replace(/ł/g, 'l').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+  const excerpts = new Map([...cards, ...annex].map(card => [card, card.querySelector('p').cloneNode(true)]));
+  const filter = () => {
+    const query = fold(input.value);
+    const number = query.match(/^(?:#|№|specimen\s*#?)?\s*(\d{1,3})$/);
+    const pool = sorted(Boolean(query));
+    order = pool.filter(card => {
+      const id = num(card);
+      const excerpt = excerpts.get(card).cloneNode(true);
+      card.querySelector('p').replaceWith(excerpt);
+      if (!query) return true;
+      if (number) return id === number[1].padStart(3, '0');
+      const field = index[id].find(text => fold(text).includes(query));
+      if (!field) return false;
+      if (field === card.querySelector('h3').textContent) return true;
+      const start = fold(field).indexOf(query);
+      const end = start + query.length;
+      const mark = document.createElement('mark');
+      mark.textContent = field.slice(start, end);
+      excerpt.removeAttribute('lang');
+      excerpt.lastChild.replaceWith(
+        (start > 60 ? '…' : '') + field.slice(Math.max(0, start - 60), start),
+        mark, field.slice(end, end + 90) + (field.length > end + 90 ? '…' : '')
+      );
+      return true;
+    });
+  };
   const pager = reg.querySelector('.pager');
   const count = reg.querySelector('.register-count');
   const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -19,20 +52,26 @@
   const byId = new Map(cards.map((c) => [num(c), c]));
   const same = Array.isArray(saved.random) && saved.random.length === cards.length && saved.random.every((id) => byId.has(id));
   let random = same ? saved.random.map((id) => byId.get(id)) : shuffle([...cards]);
-  let mode = new URLSearchParams(location.search).get('order') || saved.mode;
+  let mode = params.get('order') || saved.mode;
   if (!['random', 'rank', 'number'].includes(mode)) mode = 'random';
-  let order = [], page = same && mode === saved.mode && Number.isInteger(saved.page) ? saved.page : 0;
-  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ random: random.map(num), mode, page })); } catch (e) {} };
-  const sorted = () => mode === 'random' ? random
-    : mode === 'rank' ? [...cards].sort((a, b) => a.dataset.rank - b.dataset.rank)
-    : [...cards].sort((a, b) => num(a).localeCompare(num(b)));
+  let order = [], page = same && mode === saved.mode && input.value === (saved.q || '') && Number.isInteger(saved.page) ? saved.page : 0;
+  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ random: random.map(num), mode, page, q: input.value })); } catch (e) {} };
+  const sorted = includeAnnex => {
+    const pool = [...(mode === 'random' ? random : cards)];
+    if (includeAnnex) pool.push(...annex);
+    if (mode === 'number') pool.sort((a, b) => num(a).localeCompare(num(b)));
+    return pool;
+  };
   const pages = () => Math.ceil(order.length / PER);
   const draw = () => {
     page = Math.max(0, Math.min(page, pages() - 1));
     save();
+    for (const card of wrap.children) card.hidden = true;
+    empty.hidden = order.length > 0;
+    pager.hidden = pages() < 2;
     order.forEach((c, i) => { wrap.appendChild(c); c.hidden = Math.floor(i / PER) !== page; });
     const from = page * PER + 1, to = Math.min(order.length, from + PER - 1);
-    count.textContent = `${from}–${to} of ${order.length}`;
+    count.textContent = order.length <= PER ? `${order.length} ${order.length === 1 ? "match" : "matches"}` : `${from}–${to} of ${order.length}`;
     controls.querySelectorAll('[data-order]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.order === mode)));
     let h = `<button type="button" data-page="${page - 1}" ${page ? '' : 'disabled'} aria-label="Previous page">‹</button>`;
     for (let p = 0; p < pages(); p++) h += `<button type="button" data-page="${p}" ${p === page ? 'aria-current="page"' : ''}>${p + 1}</button>`;
@@ -44,10 +83,19 @@
     const url = new URL(location.href);
     url.hash = '';
     url.searchParams.delete('order');
+    if (input.value.trim()) url.searchParams.set('q', input.value.trim());
+    else url.searchParams.delete('q');
     history.replaceState(null, '', url);
   };
-  const set = (m) => { clearTarget(); mode = m; order = sorted(); page = 0; draw(); };
+  const set = (m) => { clearTarget(); mode = m; filter(); page = 0; draw(); };
   const goTo = (id, scroll) => {
+    if (byId.has(id) && input.value) {
+      input.value = '';
+      const url = new URL(location.href);
+      url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+      filter();
+    }
     const i = order.findIndex((c) => num(c) === id);
     if (i < 0) return false;
     page = Math.floor(i / PER); draw();
@@ -58,7 +106,7 @@
     return true;
   };
   controls.hidden = false; pager.hidden = false;
-  order = sorted(); draw();
+  filter(); draw();
   const fromHash = () => { const m = location.hash.match(/^#specimen-(\d+)$/); if (m) goTo(m[1], true); };
   fromHash();
   addEventListener('hashchange', fromHash);
@@ -73,15 +121,16 @@
     const b = e.target.closest('[data-page]'); if (!b || b.disabled) return;
     clearTarget(); page = Number(b.dataset.page); draw(); reg.scrollIntoView({ block: 'start' });
   });
-  const input = controls.querySelector('#jump-n');
+  input.addEventListener('input', () => set(mode));
   controls.querySelector('.jump').addEventListener('submit', (e) => {
     e.preventDefault();
-    const id = input.value.trim().padStart(3, '0');
-    if (goTo(id, true)) { history.replaceState(null, '', `#specimen-${id}`); input.setCustomValidity(''); }
-    else {
-      input.setCustomValidity(`No certified specimen ${id}. Withdrawn ones are in the annex.`);
-      input.reportValidity();
+    if (order.length === 1) {
+      const card = order[0];
+      card.focus({ preventScroll: true });
+      card.scrollIntoView({ block: 'start' });
+    } else {
+      input.blur();
+      reg.scrollIntoView({ block: 'start' });
     }
   });
-  input.addEventListener('input', () => input.setCustomValidity(''));
 })();

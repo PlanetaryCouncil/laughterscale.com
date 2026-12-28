@@ -196,12 +196,21 @@ ${body}
 `;
 
 const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
+// Preserve field boundaries so a match can be shown in its original context.
+const searchText = (value) => {
+  if (typeof value === 'string') return [value.replace(/\s+/g, ' ').trim()];
+  if (!value || typeof value !== 'object') return [];
+  return Object.entries(value).flatMap(([key, item]) =>
+    ['src', 'url', 'slug', 'lang', 'id'].includes(key) ? [] : searchText(item));
+};
+const searchIndex = Object.fromEntries(jokes.map(j => [j.id, searchText(j)]));
+
 const jokeTile = (joke) => {
   const { final, rung } = score(joke);
   const image = joke.image ?? joke.images?.[0];
   return `<a class="tile" id="specimen-${esc(joke.id)}" href="${esc(permalink(joke))}" style="--rung:${rung.color}">
         <div class="tile-head">
-          <span>№ ${esc(joke.id)}</span>
+          <span>№ ${esc(joke.id)}${joke.withdrawn ? ' · Withdrawn' : ''}</span>
           <strong>${final}<small>/11</small></strong>
         </div>
         <h3>${esc(joke.title)}</h3>
@@ -253,11 +262,13 @@ const home = page({
         <button type="button" class="reshuffle" title="New random order">↻ Shuffle</button>
       </div>
       <form class="jump" role="search">
-        <label for="jump-n" class="dim">Specimen №</label>
-        <input id="jump-n" inputmode="numeric" pattern="[0-9]*" required maxlength="3" placeholder="001" autocomplete="off">
+        <input id="jump-n" type="search" aria-label="Search all specimens by text or number" placeholder="Search jokes, notes or #…" autocomplete="off">
         <button type="submit">Find</button>
       </form>
     </div>
+    <script id="search-index" type="application/json">${JSON.stringify(searchIndex).replace(/</g, '\\u003c')}</script>
+    <template id="withdrawn">${synthetic.map(jokeTile).join('')}</template>
+    <p class="empty" hidden>No matches. Try a shorter phrase or a specimen number.</p>
     <div class="specimens">
       ${ranked.map(jokeTile).join('\n      ')}
     </div>
@@ -267,7 +278,7 @@ const home = page({
       <a href="https://github.com/PlanetaryCouncil/laughterscale.com">GitHub</a>
       <a href="register.json" download>Download JSON ↓</a>
     </nav>
-    <script src="register.js" defer></script>
+    <script src="register.js?v=2" defer></script>
     ${synthetic.length ? `<p class="annex-link"><a href="synthetic.html">Annex: ${synthetic.length} synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>` : ''}
   </section>
 
