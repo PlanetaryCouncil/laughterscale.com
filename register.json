@@ -4045,8 +4045,8 @@
           },
           {
             "label": "Fact check",
-            "value": "Mostly sound, partly unverified",
-            "note": "Iraq did ask for US air support against ISIS in 2014, and its parliament condemned the 2020 strike that killed Soleimani. The Nigeria row refers to strikes the subject sourced to the Nigerian government; the Inspectorate has not verified it. Nor has it verified ‘today’s Havana airstrike’, which the subject attributes to Reuters. The counts are the dataset’s, recounted by machine: two of four match the other AI’s, one differs by two (84 against 82), and neither AI checked every event."
+            "value": "Mostly sound",
+            "note": "Iraq did ask for US air support against ISIS in 2014, and its parliament condemned the 2020 strike that killed Soleimani. The Nigeria strikes of 25 December 2025 are confirmed by US Africa Command, which says they were coordinated with the Nigerian authorities. The Havana strike of 28 December 2026 is widely reported. (Both were first filed here as unverified, and checked for 054.) The counts are the dataset’s, recounted by machine: two of four match the other AI’s, one differs by two (84 against 82), and neither AI checked every event."
           },
           {
             "label": "‘Whose consent?’",
@@ -4260,6 +4260,107 @@
       "note": "The scored joke is the Management’s one line: ‘surely’ there is research, as if the insult were an established field with a backlog. Unexpected, because the escalation goes from abuse to peer review without a change of tone. No Originality: abusing a chatbot is a crowded genre, as 030 already recorded, and dressing nonsense as science is a known shape. No Visual Aid: the poster is the machine’s and the line works without it. The reading is 3. The Management reports that the technique works well and has no downside. The first is a field observation, not a result. For the second there is a candidate: an insult is also an instruction about tone, so the answer may come back as banter when a plain one was wanted. A fair test is cheap: the same question, several times each, plain, with the insult, and with a harmless random word in its place. If the random word does as well, the sierściuch is innocent.",
       "disclaimer": "No sierściuchs were harmed. The Ministry of AI Literacy is fictitious; the three papers are not.",
       "url": "https://laughterscale.com/specimen/053-jebany-siersciuchu-technique/",
+      "status": "certified",
+      "score": {
+        "raw": 3,
+        "final": 3,
+        "rung": {
+          "n": 3,
+          "name": "Hehe",
+          "blurb": "You got me there.",
+          "color": "#b8e02f"
+        },
+        "capped": false,
+        "ceiling": 10,
+        "formula": "(2 + 1)"
+      }
+    },
+    {
+      "id": "054",
+      "slug": "epstein-files-new-country",
+      "title": "A New Country Every Time",
+      "designation": "Clean joke, primed laugh",
+      "contamination": {
+        "grade": "C1",
+        "note": "The Management filed this as organic. The joke is: the first line was sent with no label, and drew no laugh. The 😂 came two turns later, directly after ‘LOL, so fresh’. A laugh that follows a LOL is C1."
+      },
+      "text": "Everytime Epstein Files is on the news Trump bombs a new country",
+      "image": {
+        "src": "img/054-new-country.png",
+        "width": 1612,
+        "height": 1934,
+        "alt": "ChatGPT conversation titled 'Epstein Files Headline Rewrite'. The human: 'Everytime Epstein Files is on the news Trump bombs a new country'. ChatGPT: 'THE EPSTEIN FILES. Every time they make the headlines, Trump makes new ones.' Bomb emoji, 'Breaking news replaces breaking news.' The human: 'Reality or satire?' ChatGPT: 'Satire grounded in reality. 23 December 2025, Epstein files released mentioning Trump. 25 December 2025, Trump orders strikes in Nigeria. The timing is real. The deliberate distraction remains unproven. Every time is satirical exaggeration. Sufficiently inadequate satire. Reality is competing.' The human: 'Nigeria? I thought Cuba, LOL, so fresh'. ChatGPT: laughing-crying emoji, 'Bro, CUBA. Literally today. 27 December 2026, Washington Post covers Trump's Epstein files veto. 28 December 2026, Trump bombs Havana. Nigeria was last Christmas. Apparently, it's a seasonal tradition.'",
+        "caption": "Exhibit A: the pattern, the fact-check, and the wrong country. Unedited."
+      },
+      "submittedBy": "The Management, watching the news",
+      "base": 2,
+      "baseLabel": "Chuckle",
+      "bonuses": [
+        {
+          "label": "Relatable",
+          "value": "+1",
+          "why": "A suspicion shared widely enough that members of Congress and late-night television have voiced it."
+        }
+      ],
+      "submission": {
+        "author": "ChatGPT, the subject",
+        "readings": [
+          {
+            "label": "First response",
+            "value": "No laugh · C0",
+            "note": "The clean half of the record. An unlabelled joke got a headline, a 💣 and a rewrite. No 😂, no Haha."
+          },
+          {
+            "label": "Expressed laughter",
+            "value": "8 / 11 · C1",
+            "note": "😂 on ‘Bro, CUBA. Literally today.’, after the Management’s LOL. It may match the tone as much as the joke (RML, 030)."
+          },
+          {
+            "label": "The dates",
+            "value": "Correct",
+            "note": "Checked by the Inspectorate. Files mentioning Trump were released on 23 December 2025, and US strikes hit Nigeria on 25 December, coordinated with the Nigerian authorities according to US Africa Command. The Washington Post ran an analysis of the Epstein veto on 27 December 2026, and the US struck military sites at the port of Havana on the 28th. The veto itself was on 16 December 2026, and Congress had already overridden it."
+          },
+          {
+            "label": "‘The deliberate distraction remains unproven’",
+            "value": "The right caveat",
+            "note": "Two matching pairs are two chosen examples. The files have been in the news so often that almost any strike would land near a headline. A real test would count every Epstein news peak and every strike, including the ones that do not line up."
+          }
+        ],
+        "paragraphs": [
+          "“Apparently, it’s a seasonal tradition.” and “Breaking news replaces breaking news.” Credited, not scored. The first is the best line in the exhibit, and it is the machine’s."
+        ]
+      },
+      "related": [
+        {
+          "id": "051",
+          "label": "Same week, same strikes"
+        }
+      ],
+      "links": [
+        {
+          "label": "Nigeria, 2025",
+          "title": "US Africa Command statement",
+          "url": "https://www.africom.mil/pressrelease/36158/us-africa-command-conducts-strike-against-isis-in-nigeria"
+        },
+        {
+          "label": "Files, 2025",
+          "title": "NPR: more Epstein files released",
+          "url": "https://npr.org/2025/12/23/nx-s1-5653302/more-epstein-files-released-trump-mentioned"
+        },
+        {
+          "label": "Veto, 2026",
+          "title": "The Washington Post, 27 December",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/27/new-epstein-files-law-could-turn-into-test-executive-privilege/"
+        },
+        {
+          "label": "Cuba, 2026",
+          "title": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        }
+      ],
+      "note": "The work is done by one word. ‘Bombs a country’ is a complaint; ‘bombs a new country’ is a collection. The follow-up earns its keep too: asked to accept Nigeria as evidence, the Management had a different country in mind, which rather proves that there is a choice. No Originality: the distraction joke is well established, from ‘Operation Epstein Diversion’ to a Saturday Night Live song, and its shape goes back to Wag the Dog (1997). The reading is 3. The timing is documented; the motive is an allegation by critics, not an established fact.",
+      "disclaimer": "The joke is about the timing, not the people underneath. Early reports from Havana are of one person wounded, per the Cuban government, and are not independently verified. Being mentioned in the files is not evidence of wrongdoing.",
+      "url": "https://laughterscale.com/specimen/054-epstein-files-new-country/",
       "status": "certified",
       "score": {
         "raw": 3,
