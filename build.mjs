@@ -206,6 +206,12 @@ const home = page({
     <p class="stamp">${ranked.length} specimens certified &middot; highest reading ${best} LOL units${best < 11 ? ' &middot; position 11 remains vacant' : ''}</p>
   </header>
 
+  <aside class="field-notice" id="notice-2026-12-28" aria-label="Notice from the Management">
+    <p class="field-notice-date"><time datetime="2026-12-28">Monday 28 December 2026</time> &middot; Notice from the Management</p>
+    <p>Upon evaluating the register at 52 numbered specimens (${ranked.length} certified, ${synthetic.length} withdrawn to the annex), we have realised that the scale does not nail it. Agentic laughter has limitations, and earlier specimens should perhaps be re-evaluated on a new scale.</p>
+    <p>However, having 52 laughter specimens is good for the vibes. So the register is now served in random order, twelve to a page: every visit, a fresh joke. Every specimen keeps its number, so researchers and archaeologists can still find any of them by number, or sort by rank.</p>
+  </aside>
+
   <section class="scale" aria-label="The scale, 0 to 11">
     ${SCALE.map(
       (r) => `<div class="rung" style="--rung:${r.color}">
@@ -252,12 +258,29 @@ const home = page({
     <p class="dim">Readings are field notes from one register, in one place, mostly in English and Polish, taken cold from screenshots without the live timing. They are calibrated, not universal.</p>
   </section>
 
-  <section class="register">
+  <section class="register" id="register">
     <h2>The register</h2>
-    <p class="lede">Certified specimens, ranked by measured reading. Readings may decrease as you keep measuring.</p>
+    <p class="lede">Certified specimens, served in random order, twelve to a page. Every visit, a fresh joke; every specimen keeps its number. Readings may decrease as you keep measuring.</p>
+    <div class="register-controls" hidden>
+      <div class="order" role="group" aria-label="Order">
+        <span class="dim">Order</span>
+        <button type="button" data-order="random" aria-pressed="true">Random</button>
+        <button type="button" data-order="rank" aria-pressed="false">By rank</button>
+        <button type="button" data-order="number" aria-pressed="false">By number</button>
+        <button type="button" class="reshuffle" title="New random order">Shuffle again</button>
+      </div>
+      <form class="jump" role="search">
+        <label for="jump-n" class="dim">Specimen №</label>
+        <input id="jump-n" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="001" autocomplete="off">
+        <button type="submit">Find</button>
+      </form>
+    </div>
+    <p class="register-count dim" aria-live="polite"></p>
     <div class="specimens">
       ${ranked.map((j) => jokeCard(j)).join('\n      ')}
     </div>
+    <nav class="pager" aria-label="Register pages" hidden></nav>
+    <script src="register.js" defer></script>
     ${synthetic.length ? `<p class="annex-link"><a href="synthetic.html">Annex: ${synthetic.length} synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>` : ''}
   </section>
 

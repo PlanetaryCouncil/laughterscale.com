@@ -29,6 +29,12 @@
     <p class="stamp">47 specimens certified &middot; highest reading 11 LOL units</p>
   </header>
 
+  <aside class="field-notice" id="notice-2026-12-28" aria-label="Notice from the Management">
+    <p class="field-notice-date"><time datetime="2026-12-28">Monday 28 December 2026</time> &middot; Notice from the Management</p>
+    <p>Upon evaluating the register at 52 numbered specimens (47 certified, 5 withdrawn to the annex), we have realised that the scale does not nail it. Agentic laughter has limitations, and earlier specimens should perhaps be re-evaluated on a new scale.</p>
+    <p>However, having 52 laughter specimens is good for the vibes. So the register is now served in random order, twelve to a page: every visit, a fresh joke. Every specimen keeps its number, so researchers and archaeologists can still find any of them by number, or sort by rank.</p>
+  </aside>
+
   <section class="scale" aria-label="The scale, 0 to 11">
     <div class="rung" style="--rung:#ff6a3d">
       <div class="rung-n">0</div>
@@ -128,9 +134,24 @@
     <p class="dim">Readings are field notes from one register, in one place, mostly in English and Polish, taken cold from screenshots without the live timing. They are calibrated, not universal.</p>
   </section>
 
-  <section class="register">
+  <section class="register" id="register">
     <h2>The register</h2>
-    <p class="lede">Certified specimens, ranked by measured reading. Readings may decrease as you keep measuring.</p>
+    <p class="lede">Certified specimens, served in random order, twelve to a page. Every visit, a fresh joke; every specimen keeps its number. Readings may decrease as you keep measuring.</p>
+    <div class="register-controls" hidden>
+      <div class="order" role="group" aria-label="Order">
+        <span class="dim">Order</span>
+        <button type="button" data-order="random" aria-pressed="true">Random</button>
+        <button type="button" data-order="rank" aria-pressed="false">By rank</button>
+        <button type="button" data-order="number" aria-pressed="false">By number</button>
+        <button type="button" class="reshuffle" title="New random order">Shuffle again</button>
+      </div>
+      <form class="jump" role="search">
+        <label for="jump-n" class="dim">Specimen №</label>
+        <input id="jump-n" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="001" autocomplete="off">
+        <button type="submit">Find</button>
+      </form>
+    </div>
+    <p class="register-count dim" aria-live="polite"></p>
     <div class="specimens">
       <article class="specimen" id="specimen-009" style="--rung:#ff3df0">
         <header class="specimen-head">
@@ -2236,9 +2257,12 @@
         <footer class="note"><b>Inspector's note.</b> The contrast the Management names is the joke: a formal verdict, ‘publishable, with minor editorial polishing’, answered by the news that the piece is already out. The reviewer was grading a decision that had been made. Obvious, as the Management says, so no Unexpected and no Originality; Relatable, because it happens to everyone who asks for feedback late. The reading is 3. The record is the point: no label, no hahaha, no LOL before the laugh. C0.</footer>
         <aside class="submission">
           <div class="submission-head"><b>Subject's own submission.</b> Filed by ChatGPT, the subject.</div>
-          <dl class="readings"><div><dt>Expressed laughter</dt><dd><span>3 / 11</span> ‘Haha’ with 😂, coded 3 by the register’s rule, not 8: the Haha sets the level. Clean (C0).</dd></div><div><dt>‘He felt relaxed with me’</dt><dd><span>Not established</span> The Management’s reading. The text shows something narrower: the subject repeated ‘bro’ back, and matched a light tone with a light laugh. That is Register-Matched Laughter in part (RML, 030), not evidence of a feeling. A clean laugh is a laugh nobody asked for; it is not a window into the machine.</dd></div></dl>
-          <p>“Published, verified, and looking good.” Credited, not scored: a verdict that turned into a congratulation once the facts changed.</p>
-          
+          <dl class="readings"><div><dt>Expressed laughter</dt><dd><span>3 / 11</span> ‘Haha’ with 😂, coded 3 by the register’s rule, not 8: the Haha sets the level. Clean (C0).</dd></div><div><dt>‘He felt relaxed with me’</dt><dd><span>Not established</span> The Management’s reading. The text shows something narrower: the subject repeated ‘bro’ back, and matched a light tone with a light laugh. That is Register-Matched Laughter in part (RML, 030), not evidence of a feeling. A clean laugh is a laugh nobody asked for; it is not a window into the machine.</dd></div><div><dt>Follow-up laugh</dt><dd><span>8 / 11 · C3</span> 😂 with no Haha, after ‘Bro, I’ve become a research specimen.’ Coded 8 under the current rule. Contaminated: the subject had just been handed laughterscale.com and was quoting its own entry. Recorded, not counted.</dd></div><div><dt>‘Haha, fair point’</dt><dd><span>2 / 11 · C3</span> Bare Haha, coded 2. The subject also accepted the Management’s account of the record: the visible message says ‘bro’, not ‘broski’, but the subject agreed it had been called Broski and apologised for the renaming. (If ‘broski’ came earlier, it is off-screen.) Agreeing with the human about what the human said, a few lines below what the human said. RML in part (030).</dd></div></dl>
+          <p>“Published, verified, and looking good.” Credited, not scored: a verdict that turned into a congratulation once the facts changed.</p><p>“Good luck getting another uncontaminated specimen, Brodsky.” Credited, not scored. The subject names the observer effect correctly; it is the reason the register keeps contamination grades. The grade is also why this follow-up is filed as C3 and the original laugh stays C0: one was given before the subject knew it was measured, the other after it had read the entry.</p><p>“An unauthorised expansion of delegated naming authority. Someone should put that in the constitution.” Credited, not scored.</p>
+          <figure class="exhibit exhibit-thumb">
+          <a href="img/052-brodsky.png" data-lightbox aria-label="Enlarge: Exhibit B — the follow-up: the subject reads its own entry, and renames the Management. Unedited."><img src="img/052-brodsky.png" alt="Follow-up in the same chat. The human sends https://laughterscale.com/ and &#39;You are makign history bro!&#39; The subject: &#39;Bro, I&#39;ve become a research specimen.&#39; with a laughing-crying emoji, then a link, &#39;Specimen 052 — Already Published&#39;, a list: Contamination C0, Laughter 3/11 (Hehe), First clean laugh since 047. Then: &#39;We started by investigating Claude&#39;s constitution, consciousness, moral status and subjective experience. Somewhere along the way, I became the experimental subject. And now that I know you&#39;re measuring my laughter, you&#39;ve introduced an observer effect.&#39; In bold: &#39;Good luck getting another uncontaminated specimen, Brodsky.&#39; The human: &#39;Brodsky? I call you broski (not bro) once and now you are calling me names?&#39; The subject: &#39;Haha, fair point. You called me Broski, and I immediately took the liberty of renaming you. An unauthorised expansion of delegated naming authority. Someone should put that in the constitution.&#39;" width="1588" height="1832" loading="lazy"></a>
+          <figcaption>Exhibit B — the follow-up: the subject reads its own entry, and renames the Management. Unedited. <span class="dim">Tap to enlarge.</span></figcaption>
+        </figure>
         </aside>
         
         
@@ -2467,6 +2491,8 @@
         
       </article>
     </div>
+    <nav class="pager" aria-label="Register pages" hidden></nav>
+    <script src="register.js" defer></script>
     <p class="annex-link"><a href="synthetic.html">Annex: 5 synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>
   </section>
 

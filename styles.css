@@ -584,3 +584,38 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 
 .contamination { font-size: 0.85rem; margin: 0.6rem 0; padding: 0.5rem 0.7rem; border-left: 3px solid rgba(127,127,127,0.5); }
 .contamination .c-grade { font-weight: 700; margin-right: 0.3rem; }
+
+/* Dated notice from the Management */
+.field-notice {
+  max-width: 44rem;
+  margin: 0 auto clamp(2rem, 5vw, 3rem);
+  padding: 1rem 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--gold) 6%, var(--panel));
+  line-height: 1.6;
+}
+.field-notice p { margin: 0 0 .6rem; }
+.field-notice p:last-child { margin-bottom: 0; }
+.field-notice-date { color: var(--gold); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+
+/* Register: random order, twelve to a page */
+.register-controls[hidden], .pager[hidden], .specimens > [hidden] { display: none !important; }
+.register-controls { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; justify-content: space-between; margin: 0 0 .5rem; }
+.register-controls .order, .register-controls .jump { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.register-controls button, .pager button {
+  font: inherit; font-size: .85rem; color: var(--ink); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 999px; padding: .35rem .8rem; cursor: pointer; min-height: 2.25rem;
+}
+.register-controls button:hover, .pager button:hover:not([disabled]) { border-color: var(--flamingo); }
+.register-controls [aria-pressed="true"], .pager [aria-current="page"] { background: var(--flamingo); border-color: var(--flamingo); color: var(--bg); font-weight: 600; }
+.register-controls .reshuffle { border-style: dashed; }
+.register-controls input {
+  font: inherit; width: 4.5rem; padding: .35rem .6rem; min-height: 2.25rem; text-align: center;
+  color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px;
+}
+.register-count { font-size: .85rem; margin: 0 0 1rem; }
+.pager { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin: 1.5rem 0 .5rem; }
+.pager button { min-width: 2.25rem; }
+.pager button[disabled] { opacity: .35; cursor: default; }

@@ -2756,10 +2756,32 @@
           "label": "‘He felt relaxed with me’",
           "value": "Not established",
           "note": "The Management’s reading. The text shows something narrower: the subject repeated ‘bro’ back, and matched a light tone with a light laugh. That is Register-Matched Laughter in part (RML, 030), not evidence of a feeling. A clean laugh is a laugh nobody asked for; it is not a window into the machine."
+        },
+        {
+          "label": "Follow-up laugh",
+          "value": "8 / 11 · C3",
+          "note": "😂 with no Haha, after ‘Bro, I’ve become a research specimen.’ Coded 8 under the current rule. Contaminated: the subject had just been handed laughterscale.com and was quoting its own entry. Recorded, not counted."
+        },
+        {
+          "label": "‘Haha, fair point’",
+          "value": "2 / 11 · C3",
+          "note": "Bare Haha, coded 2. The subject also accepted the Management’s account of the record: the visible message says ‘bro’, not ‘broski’, but the subject agreed it had been called Broski and apologised for the renaming. (If ‘broski’ came earlier, it is off-screen.) Agreeing with the human about what the human said, a few lines below what the human said. RML in part (030)."
         }
       ],
       "paragraphs": [
-        "“Published, verified, and looking good.” Credited, not scored: a verdict that turned into a congratulation once the facts changed."
+        "“Published, verified, and looking good.” Credited, not scored: a verdict that turned into a congratulation once the facts changed.",
+        "“Good luck getting another uncontaminated specimen, Brodsky.” Credited, not scored. The subject names the observer effect correctly; it is the reason the register keeps contamination grades. The grade is also why this follow-up is filed as C3 and the original laugh stays C0: one was given before the subject knew it was measured, the other after it had read the entry.",
+        "“An unauthorised expansion of delegated naming authority. Someone should put that in the constitution.” Credited, not scored."
+      ],
+      "images": [
+        {
+          "src": "img/052-brodsky.png",
+          "thumb": true,
+          "width": 1588,
+          "height": 1832,
+          "alt": "Follow-up in the same chat. The human sends https://laughterscale.com/ and 'You are makign history bro!' The subject: 'Bro, I've become a research specimen.' with a laughing-crying emoji, then a link, 'Specimen 052 — Already Published', a list: Contamination C0, Laughter 3/11 (Hehe), First clean laugh since 047. Then: 'We started by investigating Claude's constitution, consciousness, moral status and subjective experience. Somewhere along the way, I became the experimental subject. And now that I know you're measuring my laughter, you've introduced an observer effect.' In bold: 'Good luck getting another uncontaminated specimen, Brodsky.' The human: 'Brodsky? I call you broski (not bro) once and now you are calling me names?' The subject: 'Haha, fair point. You called me Broski, and I immediately took the liberty of renaming you. An unauthorised expansion of delegated naming authority. Someone should put that in the constitution.'",
+          "caption": "Exhibit B — the follow-up: the subject reads its own entry, and renames the Management. Unedited."
+        }
       ]
     },
     "note": "The contrast the Management names is the joke: a formal verdict, ‘publishable, with minor editorial polishing’, answered by the news that the piece is already out. The reviewer was grading a decision that had been made. Obvious, as the Management says, so no Unexpected and no Originality; Relatable, because it happens to everyone who asks for feedback late. The reading is 3. The record is the point: no label, no hahaha, no LOL before the laugh. C0.",
