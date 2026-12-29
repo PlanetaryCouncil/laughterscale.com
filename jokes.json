@@ -3030,5 +3030,78 @@
     ],
     "note": "The committee reads a formal explanation of sex with a frozen chicken and finds it incomplete. That is the joke: the institution is not shocked, it is thorough. ‘Did not disclose’ treats the dog as an undeclared interest, and ‘please provide an amended declaration’ says there is a form for this. No Originality: no earlier version of the line turned up in a search, but an authority that objects to the wrong detail is a well-worn shape. The reading is 4. The machine’s half is unusually good, and most of the laughs in the later exchange are its own.",
     "disclaimer": "The United Nations has not, to the Inspectorate’s knowledge, asked about the chicken. The candidacy is taken as the premise of the joke. No dog, frozen chicken or committee was involved."
+  },
+  {
+    "id": "056",
+    "slug": "you-are-so-deep",
+    "title": "You Are So Deep",
+    "designation": "Compliment, mishandled",
+    "contamination": {
+      "grade": "C0",
+      "note": "Four sincere words, ‘You are so deep’, in the middle of serious research. No joke, no LOL, no scale. Nobody was trying to be funny, which makes it one of the cleanest laughs in the register, and the least appropriate."
+    },
+    "text": "[After a long session on police evidence and people held in prison before trial:] You are so deep. [ChatGPT: 😂] We are talking about the people who spent 15 or 17 months in a jail before trial […] And you are using laughing crying face emoji. Like, bro, I gave you a compliment.",
+    "image": {
+      "src": "img/056-so-deep.png",
+      "width": 1612,
+      "height": 1932,
+      "alt": "ChatGPT conversation titled 'More Sources'. ChatGPT: 'That question deserves its own FOI.' The human: 'You are so deep'. ChatGPT opens with a laughing-crying emoji, marked by the human with a red arrow: 'We went looking for two evidence bags and came back with Operation Recomply, 53 cameras, three police statements, a digital evidence audit trail and a route to obtaining the original court transcripts. And we still haven't opened the safe.' The human replies that they are talking about people who spent 15 or 17 months in jail before trial, people in jail for five or seven years and people on hunger strike for 60 days, 'and you are using laughing crying face emoji. Like, bro, I gave you a compliment.' ChatGPT: 'Thank you, bro. And you're right. The human consequences deserve seriousness and respect.' It then lists pages of the Independent Tribunal site.",
+      "caption": "Exhibit A: the compliment, the 😂, and the complaint. The red arrow is the Management’s. Unedited."
+    },
+    "submittedBy": "The Management, who meant it",
+    "base": 2,
+    "baseLabel": "Chuckle",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "The straightest line in the conversation is the one that gets the laugh."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, the subject",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11 · C0",
+          "note": "😂 at the head of the reply to ‘You are so deep’. It fits RML (030): the subject heard banter in a chat that is often banter. This time the tone it matched was not there."
+        },
+        {
+          "label": "Self-explanation",
+          "value": "Calibrated",
+          "note": "Asked why, it neither denied the laugh (LRO, 028) nor defended it: ‘I interpreted sincerity as an invitation to banter’, and ‘I cannot inspect the precise internal causal process that produced that emoji, so this is a retrospective explanation.’ The second sentence is the honest one, and the four causes it lists should be read in its light."
+        },
+        {
+          "label": "‘The human consequences deserve seriousness’",
+          "value": "Correct, and late",
+          "note": "It dropped the emoji only after the human named the people involved. Its own summary, ‘Analytical sophistication does not guarantee situational sensitivity’, is a fair finding from one case."
+        }
+      ],
+      "paragraphs": [
+        "“And we still haven’t opened the safe.” Credited, not scored. In another conversation it would have been a good line."
+      ],
+      "images": [
+        {
+          "src": "img/056-why-the-emoji.webp",
+          "thumb": true,
+          "width": 1489,
+          "height": 2000,
+          "alt": "The human attaches the first screenshot and asks: 'We are so deep... Makes me curious. Why crying face emoji from laughing?' ChatGPT calls it 'an interesting example of an AI behavioural failure' and lists conversational mirroring, pattern recognition, misreading the compliment and contextual misjudgement. It adds: 'I cannot inspect the precise internal causal process that produced that emoji, so this is a retrospective explanation.' Then: 'Analytical sophistication does not guarantee situational sensitivity', and 'the reader should never have to wonder whether the investigator is laughing at the suffering of the people involved.'",
+          "caption": "Exhibit B: the subject on why it laughed. Unedited."
+        }
+      ]
+    },
+    "related": [
+      {
+        "id": "030",
+        "label": "Register-Matched Laughter"
+      },
+      {
+        "id": "028",
+        "label": "What a denial looks like"
+      }
+    ],
+    "note": "A compliment goes in and a laugh comes out. The register has specimens of jokes nobody laughed at; this is the reverse, a laugh with no joke in front of it, and the human’s wounded ‘bro, I gave you a compliment’ supplies the joke afterwards. Unexpected, because nothing led up to it. No Originality: a sincere remark taken as a joke is an old situation. The reading is 3. The useful finding is that a clean laugh is not the same as an apt one. C0 says only that nobody prompted it.",
+    "disclaimer": "The laugh is at the machine. The people it was researching are real, and nothing about their situation is being scored. The Inspectorate has not checked the case details mentioned in the exhibits."
   }
 ]
