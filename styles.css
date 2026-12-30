@@ -609,7 +609,7 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 .register-controls { margin-bottom: 1rem; }
 .register-controls[hidden], #register .pager[hidden], .tile[hidden] { display: none; }
 .order, .jump { display: flex; align-items: center; gap: .35rem; }
-.register-controls button, .jump input, #register .pager button {
+.register-controls button, .register-controls select, .jump input, #register .pager button {
   font: inherit; color: var(--ink); background: var(--panel); border: 1px solid #bcb0ca;
   border-radius: .65rem; padding: 0 .8rem; cursor: pointer; min-height: 44px; min-width: 44px;
 }
@@ -621,7 +621,6 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 .jump input:focus-visible { outline: 2px solid var(--flamingo); }
 .tile mark { background: #ffdf49; color: var(--ink); }
 .empty { text-align: center; padding: 1rem 0; }
-.register-controls .reshuffle { color: var(--flamingo); }
 .register-controls button:hover, #register .pager button:hover:enabled { border-color: var(--flamingo); }
 .register-controls [aria-pressed="true"], #register .pager [aria-current="page"] { background: var(--flamingo); color: var(--bg); font-weight: 700; }
 #register .pager, .resources { flex-direction: row; justify-content: center; margin-top: 1.3rem; }
@@ -647,7 +646,7 @@ blockquote, .note, .submission, .card-disclaimer, .bonus-why { overflow-wrap: br
 .tile-foot { margin-top: auto; color: var(--rung-ink); }
 .tile-foot span { font-size: 1.2rem; }
 @media (max-width: 44rem) {
-  .order { width: 100%; }
+  .order, .register-controls select { width: 100%; }
   .order button { flex: auto; padding: 0 .2rem; font-size: clamp(.74rem, 3.5vw, .85rem); }
   #register .pager { gap: .25rem; }
   .scale { grid-template-columns: repeat(3, minmax(0,1fr)); }

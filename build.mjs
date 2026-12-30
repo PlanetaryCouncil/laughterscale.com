@@ -145,7 +145,7 @@ ${og.image ? `<meta property="og:image" content="${SITE}/${og.image}">
 <meta name="twitter:description" content="${esc(og.description ?? 'Jokes, measured 0 to 11. Officially absurd.')}">
 <meta name="theme-color" content="#fffaf0">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%A6%A9</text></svg>">
-${path ? '' : '<link rel="alternate" type="application/json" title="Laughter Scale dataset" href="register.json">\n'}<link rel="stylesheet" href="${root}styles.css?v=3">
+${path ? '' : '<link rel="alternate" type="application/json" title="Laughter Scale dataset" href="register.json">\n'}<link rel="stylesheet" href="${root}styles.css?v=4">
 </head>
 <body>
 <div class="glow"></div>
@@ -205,12 +205,18 @@ const searchText = (value) => {
 };
 const searchIndex = Object.fromEntries(jokes.map(j => [j.id, searchText(j)]));
 
+const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+// The register's default order: newest first, by the date filed, then by number.
+const newest = (list) => [...list].sort((a, b) => b.filed.localeCompare(a.filed) || b.id.localeCompare(a.id));
+const tagsOf = (joke) => [...new Set((joke.bonuses ?? []).map((b) => b.label))];
+const allTags = [...new Set(ranked.flatMap(tagsOf))].sort();
+
 const jokeTile = (joke) => {
   const { final, rung } = score(joke);
   const image = joke.image ?? joke.images?.[0];
-  return `<a class="tile" id="specimen-${esc(joke.id)}" href="${esc(permalink(joke))}" style="--rung:${rung.color}">
+  return `<a class="tile" id="specimen-${esc(joke.id)}" href="${esc(permalink(joke))}" data-filed="${esc(joke.filed)}" data-score="${final}" data-tags="${esc(tagsOf(joke).join('|'))}" style="--rung:${rung.color}">
         <div class="tile-head">
-          <span>№ ${esc(joke.id)}${joke.withdrawn ? ' · Withdrawn' : ''}</span>
+          <span>№ ${esc(joke.id)} · <time datetime="${esc(joke.filed)}">${fmtDate(joke.filed)}</time>${joke.withdrawn ? ' · Withdrawn' : ''}</span>
           <strong>${final}<small>/11</small></strong>
         </div>
         <h3>${esc(joke.title)}</h3>
@@ -247,6 +253,7 @@ const home = page({
     <p class="field-notice-date"><time datetime="2026-12-28">28 December 2026</time></p>
     <p>Upon evaluating the register at 52 numbered specimens (47 certified, 5 withdrawn to the annex), we have realised that the scale does not nail it. Agentic laughter has limitations, and earlier specimens should perhaps be re-evaluated on a new scale.</p>
     <p>However, having 52 laughter specimens is good for the vibes. So the register is now served in random order, twelve to a page: every visit, a fresh joke. Every specimen keeps its number, so researchers and archaeologists can still find any of them by number, or sort by rank.</p>
+    <p><b>Update, <time datetime="2026-12-30">30 December 2026</time>:</b> random order turned out to be chaotic. The register now opens with the newest specimen first. Sorting by rating or number, and filtering by tag, are available. Random remains, for anyone who misses the chaos.</p>
   </details>
 
   <section class="register" id="register">
@@ -256,11 +263,15 @@ const home = page({
     </div>
     <div class="register-controls" hidden>
       <div class="order" role="group" aria-label="Order">
-        <button type="button" data-order="random" aria-pressed="true">Random</button>
-        <button type="button" data-order="rank" aria-pressed="false">Rank</button>
+        <button type="button" data-order="newest" aria-pressed="true">Newest</button>
+        <button type="button" data-order="rank" aria-pressed="false">Rating</button>
         <button type="button" data-order="number" aria-pressed="false">Number</button>
-        <button type="button" class="reshuffle" title="New random order">↻ Shuffle</button>
+        <button type="button" data-order="random" aria-pressed="false" title="Press again for a new random order">Random</button>
       </div>
+      <select class="tag-filter" aria-label="Filter by tag">
+        <option value="">All tags</option>
+        ${allTags.map((t) => `<option value="${esc(t)}">${esc(t)} (${ranked.filter((j) => tagsOf(j).includes(t)).length})</option>`).join('')}
+      </select>
       <form class="jump" role="search">
         <input id="jump-n" type="search" aria-label="Search all specimens by text or number" placeholder="Search text or #" autocomplete="off">
         <button type="submit">Find</button>
@@ -270,7 +281,7 @@ const home = page({
     <template id="withdrawn">${synthetic.map(jokeTile).join('')}</template>
     <p class="empty" hidden>No matches. Try a shorter phrase or a specimen number.</p>
     <div class="specimens">
-      ${ranked.map(jokeTile).join('\n      ')}
+      ${newest(ranked).map(jokeTile).join('\n      ')}
     </div>
     <nav class="pager" aria-label="Register pages" hidden></nav>
     <nav class="resources" aria-label="Community and data">
@@ -278,7 +289,7 @@ const home = page({
       <a href="https://github.com/PlanetaryCouncil/laughterscale.com">GitHub</a>
       <a href="register.json" download>Download JSON ↓</a>
     </nav>
-    <script src="register.js?v=2" defer></script>
+    <script src="register.js?v=3" defer></script>
     ${synthetic.length ? `<p class="annex-link"><a href="synthetic.html">Annex: ${synthetic.length} synthetic attempts</a> <span class="dim">Jokes written by AI, withdrawn from the register.</span></p>` : ''}
   </section>
 
@@ -509,7 +520,7 @@ const specimenPage = (joke, list, listName, listHref) => {
 `,
   });
 };
-for (const [list, name, href] of [[ranked, 'register', ''], [synthetic, 'annex', 'synthetic.html']]) {
+for (const [list, name, href] of [[newest(ranked), 'register', ''], [synthetic, 'annex', 'synthetic.html']]) {
   for (const joke of list) {
     const dir = new URL(`./${permalink(joke)}`, import.meta.url);
     mkdirSync(dir, { recursive: true });

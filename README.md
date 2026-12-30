@@ -27,6 +27,7 @@ i.e. `(base + adds) × mults`. Don't store the total in the data; it would drift
 ```json
 {
   "id": "008",
+  "filed": "2026-08-06",
   "title": "Short title",
   "text": "The joke itself.",
   "submittedBy": "Attribution",
@@ -69,8 +70,10 @@ itself are never certified.
 Valid bonuses: `Unexpected +1`, `Relatable +1`, `Timing +1`, `Originality +1`,
 `Visual Aid +1`, `Slant Rhyme +0.5`, `Audience Amplifier x2`, `Repeat Value x2`, `Legendary x3`.
 
-Specimens are sorted by score at build time — `id` is a permanent catalogue number,
-not a position.
+`"filed": "YYYY-MM-DD"` is required: the date the specimen joined the register. The front page
+opens newest first by this date, twelve to a page, and can also be sorted by rating, number or at
+random, searched, and filtered by tag (the bonus labels). For 001 to 056 the date comes from the
+git history. `id` is a permanent catalogue number, not a position.
 
 ## House rules
 
