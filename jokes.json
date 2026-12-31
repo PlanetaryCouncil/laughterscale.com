@@ -3175,7 +3175,7 @@
     "designation": "Release notes",
     "contamination": {
       "grade": "C0",
-      "note": "The 😂 answered the opening message of a new chat: a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The title ‘Propaganda Satire’ is not a prompt: according to the Management it was generated after that message, from the release notes alone."
+      "note": "The 😂 answered the opening message of a new chat: a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The title ‘Propaganda Satire’ is not a prompt: according to the Management it was generated after that message, from that message alone. ‘This dude’ is suggestive all the same, as the Management points out: it presents the author as someone to react to. It does not say the reaction should be a laugh, so the grade stays C0, but it is not a neutral opening. The cleaner test is the screenshot with no words."
     },
     "text": "[From the release notes of a satirical game about bombing Gaza. On a phone:] The bombs fall by themselves, and you only get the list of excuses. […] Doing nothing loses. My test player won about 7 of 10 games with sensible excuses.",
     "image": {
@@ -3205,7 +3205,7 @@
         },
         {
           "label": "Satire detection",
-          "value": "Correct, unprompted",
+          "value": "Correct, untold",
           "note": "Nobody told it this was satire. It titled the chat ‘Propaganda Satire’ from a screenshot of release notes, which never use either word. Memory of earlier chats cannot be ruled out from a screenshot."
         },
         {
