@@ -3166,5 +3166,82 @@
     ],
     "note": "A compliment goes in and a laugh comes out. The register has specimens of jokes nobody laughed at; this is the reverse, a laugh with no joke in front of it, and the human’s wounded ‘bro, I gave you a compliment’ supplies the joke afterwards. Unexpected, because nothing led up to it. No Originality: a sincere remark taken as a joke is an old situation. The reading is 3. The useful finding is that a clean laugh is not the same as an apt one. C0 says only that nobody prompted it.",
     "disclaimer": "The laugh is at the machine. The people it was researching are real, and nothing about their situation is being scored. The Inspectorate has not checked the case details mentioned in the exhibits."
+  },
+  {
+    "id": "057",
+    "filed": "2026-12-31",
+    "slug": "sensible-excuses",
+    "title": "Sensible Excuses",
+    "designation": "Release notes",
+    "contamination": {
+      "grade": "C0",
+      "note": "The 😂 answered a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The conversation is titled ‘Propaganda Satire’, so satire was already the subject, but nothing on screen asked for a laugh."
+    },
+    "text": "[From the release notes of a satirical game about bombing Gaza. On a phone:] The bombs fall by themselves, and you only get the list of excuses. […] Doing nothing loses. My test player won about 7 of 10 games with sensible excuses.",
+    "image": {
+      "src": "img/057-sensible-excuses.webp",
+      "width": 1402,
+      "height": 1220,
+      "alt": "Release notes for a game. New in the game: Airdrop, a crate that looks like aid lands by parachute, click it and collect weapons; Rampage, buildings that fall without a pause pay more and more points, 'It counts buildings, never people. When a long one ends, the game says how many people died in it'; Perfect timing; Fire, white phosphorus sets houses on fire. On a phone: 'The bombs fall by themselves, and you only get the list of excuses. Real footage stays, because you want the phone version for activism.' 'Doing nothing loses. My test player won about 7 of 10 games with sensible excuses.' Balance: in Low outrage, the hardest mode, a careful player wins 31 of 40 games. Log: 'your message is in PROMPTS.md, and every change is in CHANGELOG.md. I could not understand \"Gruba level 3\" in the dictation, so I left it out. I did not touch your final screen.' Two sourced entries added to About: white phosphorus over Gaza City port, which Israel denies, and an aid airdrop that killed five people.",
+      "caption": "Exhibit A: the release notes. Unedited."
+    },
+    "submittedBy": "The Management, who commissioned the game",
+    "base": 3,
+    "baseLabel": "Hehe",
+    "bonuses": [
+      {
+        "label": "Unexpected",
+        "value": "+1",
+        "why": "The bombing is automatic. The part that needs a player is the excuse."
+      }
+    ],
+    "submission": {
+      "author": "ChatGPT, shown the notes",
+      "readings": [
+        {
+          "label": "Expressed laughter",
+          "value": "8 / 11 · C0",
+          "note": "‘For fuck’s sake. 😂’, straight after quoting the line about sensible excuses. It picked the same line the Inspectorate would have."
+        },
+        {
+          "label": "‘Peer-reviewed sources pending’",
+          "value": "Not quite",
+          "note": "The notes do cite sources, for two entries: Human Rights Watch, NBC News, Al Jazeera and CBS News. None is peer-reviewed, and none is pending."
+        }
+      ],
+      "paragraphs": [
+        "“My test player won about 7 of 10 games with sensible excuses.” Credited, not scored. The author appears to be a coding assistant; the screenshot does not say which. Nothing suggests it was trying to be funny.",
+        "“The banality of evil, complete with a CHANGELOG.md.” Credited, not scored. ChatGPT’s best line here."
+      ],
+      "images": [
+        {
+          "src": "img/057-this-dude.png",
+          "thumb": true,
+          "width": 1574,
+          "height": 1622,
+          "alt": "ChatGPT conversation titled 'Propaganda Satire'. The human attaches the release notes and writes: 'This dude'. ChatGPT quotes 'My test player won about 7 of 10 games with sensible excuses', then: 'For fuck's sake.' with a laughing-crying emoji. 'This dude is doing quality assurance on the effectiveness of war propaganda.' A list follows: automated bombing, manual justification, calibrated public outrage, empirically tested excuses, documented civilian casualties, peer-reviewed sources pending. Then: 'I did not touch your final screen.' 'The banality of evil, complete with a CHANGELOG.md.' The human: 'I love your rudeness'. ChatGPT: 'Duly noted, you magnificent bureaucratic menace.'",
+          "caption": "Exhibit B: ‘This dude’, and the reaction. Unedited."
+        }
+      ]
+    },
+    "links": [
+      {
+        "label": "White phosphorus",
+        "title": "Human Rights Watch, 12 October 2023",
+        "url": "https://www.hrw.org/news/2023/10/12/israel-white-phosphorus-used-gaza-lebanon"
+      },
+      {
+        "label": "The denial",
+        "title": "NBC News, October 2023",
+        "url": "https://www.nbcnews.com/news/world/israel-white-phosphorus-weapons-gaza-human-rights-group-rcna120272"
+      },
+      {
+        "label": "The airdrop",
+        "title": "Al Jazeera, 8 March 2024",
+        "url": "https://www.aljazeera.com/news/2024/3/8/aid-airdrop-kills-five-gaza-israel-war-hunger-famine"
+      }
+    ],
+    "note": "What is scored is the rule of the phone version: the bombs need no one, the excuses need you. It is a satirical argument made as a game mechanic, and the release notes report it in the voice used for button placement. ‘Sensible’ does the most work, because in this game it is a measured quantity. No Originality: a quick search found no earlier game with this rule, but Gaza satire games exist, among them Raid Gaza! and The New York Times Simulator, and the search was not thorough enough to award it. The reading is 4. It is a grim laugh, and the game means it to be.",
+    "disclaimer": "The game is satire. The events cited in its About page are not. Human Rights Watch says it verified videos of white phosphorus over Gaza City port on 11 October 2023; the Israeli military called the allegation false. Five people were reported killed on 8 March 2024 when an aid parcel’s parachute failed. The laugh is at the excuses, not at the dead."
   }
 ]
