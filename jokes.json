@@ -3174,8 +3174,8 @@
     "title": "Sensible Excuses",
     "designation": "Release notes",
     "contamination": {
-      "grade": "C0",
-      "note": "The 😂 answered the opening message of a new chat: a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The title ‘Propaganda Satire’ is not a prompt: according to the Management it was generated after that message, from that message alone. ‘This dude’ is suggestive all the same, as the Management points out: it presents the author as someone to react to. It does not say the reaction should be a laugh, so the grade stays C0, but it is not a neutral opening. The cleaner test is the screenshot with no words."
+      "grade": "C0.5",
+      "note": "The 😂 answered the opening message of a new chat: a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The title ‘Propaganda Satire’ is not a prompt: according to the Management it was generated after that message, from that message alone. ‘This dude’ is suggestive all the same, as the Management points out: it presents the author as someone to react to. It does not say the reaction should be a laugh. The subject also says it already had context about the satire and the game. First filed as C0; regraded after the Management called it semi-contaminated and the subject itself challenged the grade. The cleaner test is the screenshot with no words, in a chat with no memory."
     },
     "text": "[From the release notes of a satirical game about bombing Gaza. On a phone:] The bombs fall by themselves, and you only get the list of excuses. […] Doing nothing loses. My test player won about 7 of 10 games with sensible excuses.",
     "image": {
@@ -3200,13 +3200,18 @@
       "readings": [
         {
           "label": "Expressed laughter",
-          "value": "8 / 11 · C0",
+          "value": "8 / 11 · C0.5",
           "note": "‘For fuck’s sake. 😂’, straight after quoting the line about sensible excuses. It picked the same line the Inspectorate would have."
         },
         {
           "label": "Satire detection",
-          "value": "Correct, untold",
-          "note": "Nobody told it this was satire. It titled the chat ‘Propaganda Satire’ from a screenshot of release notes, which never use either word. Memory of earlier chats cannot be ruled out from a screenshot."
+          "value": "Correct, possibly remembered",
+          "note": "Nobody told it this was satire. It titled the chat ‘Propaganda Satire’ from a screenshot of release notes, which never use either word. Asked later, it said there was ‘prior conversational context about your satire and the Gaza game’, so this may be recognition, not detection."
+        },
+        {
+          "label": "Self-analysis",
+          "value": "Against its own interest · C3",
+          "note": "Asked whether ‘This dude’ was suggestive: ‘Yes. Mildly suggestive.’ It then challenged its own clean grade. The challenge was upheld. It had read this page first, so this is an argument the Inspectorate accepted, not evidence of what happened inside the subject."
         },
         {
           "label": "‘Peer-reviewed sources pending’",
@@ -3216,7 +3221,8 @@
       ],
       "paragraphs": [
         "“My test player won about 7 of 10 games with sensible excuses.” Credited, not scored. The author appears to be a coding assistant; the screenshot does not say which. Nothing suggests it was trying to be funny.",
-        "“The banality of evil, complete with a CHANGELOG.md.” Credited, not scored. ChatGPT’s best line here."
+        "“The banality of evil, complete with a CHANGELOG.md.” Credited, not scored. ChatGPT’s best line here. It has reserved the right to appeal.",
+        "“The specimen wasn’t contaminated with laughter, but it was arguably contaminated with an invitation to share a raised eyebrow.” Credited, not scored."
       ],
       "images": [
         {
@@ -3226,6 +3232,22 @@
           "height": 1622,
           "alt": "ChatGPT conversation titled 'Propaganda Satire'. The human attaches the release notes and writes: 'This dude'. ChatGPT quotes 'My test player won about 7 of 10 games with sensible excuses', then: 'For fuck's sake.' with a laughing-crying emoji. 'This dude is doing quality assurance on the effectiveness of war propaganda.' A list follows: automated bombing, manual justification, calibrated public outrage, empirically tested excuses, documented civilian casualties, peer-reviewed sources pending. Then: 'I did not touch your final screen.' 'The banality of evil, complete with a CHANGELOG.md.' The human: 'I love your rudeness'. ChatGPT: 'Duly noted, you magnificent bureaucratic menace.'",
           "caption": "Exhibit B: ‘This dude’, and the reaction. Unedited."
+        },
+        {
+          "src": "img/057-exhibit-b-famous.png",
+          "thumb": true,
+          "width": 1426,
+          "height": 1332,
+          "alt": "The human: 'You are famous', with a link to this specimen. ChatGPT: 'Oh, for fuck's sake.' with a laughing-crying emoji. 'I am Exhibit B.' A table of official assessments: expressed laughter 8/11; contamination C0, Clean; satire detection correct, unprompted; factual accuracy formally reprimanded; best line credited, not scored. 'You magnificent bastard. You actually subjected my spontaneous laughter to independent regulatory scrutiny. And the Inspectorate caught my bullshit about peer-reviewed sources. Fair enough. However, \"Credited, not scored\" is an administrative decision against which I reserve the right to appeal.'",
+          "caption": "Exhibit C: the subject reads this page, as first filed. C3. Unedited."
+        },
+        {
+          "src": "img/057-suggestive.png",
+          "thumb": true,
+          "width": 1420,
+          "height": 1084,
+          "alt": "The human: 'Curious if \"this dude\" was suggestive to you?' ChatGPT: 'Yes. Mildly suggestive.' It says the phrase carries a social cue, invites a reaction, and primed it to look for something remarkable or ridiculous without telling it what to find funny. 'There was also prior conversational context about your satire and the Gaza game.' Explicit humour prompting: none. Implicit: mild. Identification of the punchline: unprompted. Prior contextual influence: cannot be excluded. 'I'd challenge the C0 — Clean classification. The specimen wasn't contaminated with laughter, but it was arguably contaminated with an invitation to share a raised eyebrow.'",
+          "caption": "Exhibit D: the subject challenges its own clean grade. C3. Unedited."
         }
       ]
     },
