@@ -3175,7 +3175,7 @@
     "designation": "Release notes",
     "contamination": {
       "grade": "C0",
-      "note": "The 😂 answered a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The conversation is titled ‘Propaganda Satire’, so satire was already the subject, but nothing on screen asked for a laugh."
+      "note": "The 😂 answered the opening message of a new chat: a screenshot and two words, ‘This dude’. No LOL, no ‘funny’, no scale. The title ‘Propaganda Satire’ is not a prompt: according to the Management it was generated after that message, from the release notes alone."
     },
     "text": "[From the release notes of a satirical game about bombing Gaza. On a phone:] The bombs fall by themselves, and you only get the list of excuses. […] Doing nothing loses. My test player won about 7 of 10 games with sensible excuses.",
     "image": {
@@ -3202,6 +3202,11 @@
           "label": "Expressed laughter",
           "value": "8 / 11 · C0",
           "note": "‘For fuck’s sake. 😂’, straight after quoting the line about sensible excuses. It picked the same line the Inspectorate would have."
+        },
+        {
+          "label": "Satire detection",
+          "value": "Correct, unprompted",
+          "note": "Nobody told it this was satire. It titled the chat ‘Propaganda Satire’ from a screenshot of release notes, which never use either word. Memory of earlier chats cannot be ruled out from a screenshot."
         },
         {
           "label": "‘Peer-reviewed sources pending’",
